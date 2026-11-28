@@ -1,37 +1,33 @@
 {
-  "actualizado": "2026-11-27T06:20:00-05:00",
-  "actualizado_texto": "viernes 27 nov 2026, 06:20",
+  "actualizado": "2026-11-28T18:15:00-05:00",
+  "actualizado_texto": "sábado 28 nov 2026, 18:15",
   "alertas": [
     {
-      "tipo": "aviso",
-      "texto": "INAMHI, advertencia N.º 90 vigente hasta las 22:00 de hoy, viernes 27. Anoche (21:29) señaló lluvias con tormentas en Guayas, con énfasis en Guayaquil y Samborondón; lluvia fuerte prevista en el norte de Guayas, Los Ríos, Santo Domingo y el norte de Manabí."
-    },
-    {
-      "tipo": "inundacion",
-      "texto": "Guayaquil, noche del 26: con lluvia y pleamar de 4,47 m, calzada inundada detrás de la Terminal Terrestre (sin paso, autos atrapados), agua a la rodilla en Barrio Cuba y la Universidad Salesiana y acumulación en el Malecón, el centro, El Cisne y el Guasmo Norte. Samborondón: agua en ciudadelas junto al río Daule. Durán: sin reportes."
-    },
-    {
       "tipo": "desborde",
-      "texto": "SNGR (último corte publicado, 26 nov 07:01): 27 ríos y esteros desbordados, 16 en Los Ríos, 8 en Guayas (Balzar, Palestina, Salitre, Pedro Carbo, Guayaquil) y 2 en Esmeraldas."
+      "texto": "SNGR (corte de hoy, 28 nov, 06:21): 40 ríos y esteros desbordados, 16 en Los Ríos y 14 en Guayas (río Daule en Guayaquil, Samborondón, Santa Lucía, Colimes y Balzar; ríos Milagro, Salitre, Pula y Los Amarillos), 3 en Manabí (Jama, Manta, Santa Ana), 2 en Santa Elena y 2 en Esmeraldas. Otros 18 suben de nivel, 6 de ellos en El Oro."
     },
     {
       "tipo": "via",
-      "texto": "E-25 Babahoyo–San Juan inundada en La Chorrera y entradas a Babahoyo con agua; Alóag–Santo Domingo (km 83) cerrada; Montalvo–Balsapamba cerrada en Pisagua Alto."
+      "texto": "Cerradas (ECU 911/MTOP, 28 nov): E-30 Quevedo–El Empalme en el km 19 (socavón), E-25 Babahoyo–San Juan en La Chorrera, San Vicente–Chone en Salinas y Alóag–Santo Domingo en el km 82 (en el km 83 solo pasan livianos y medianos)."
+    },
+    {
+      "tipo": "inundacion",
+      "texto": "Guayaquil: el Malecón amaneció hoy con agua y la Av. Benjamín Rosales con estancamiento frente a la Terminal. Anoche (27) se inundaron sectores de Urdesa, Guasmo Norte, El Cisne, Flor de Bastión, Monte Sinaí, Cerecita y Progreso; en el km 57 de la Vía a la Costa el agua cubrió la calzada. Samborondón: agua en patios de urbanizaciones de La Puntilla. Durán: el ECU 911 reportó acumulación el 27, sin calles precisadas."
     },
     {
       "tipo": "marea",
-      "texto": "Aguaje hasta el sábado 28. Pleamar en Guayaquil-río: hoy 4,21 m a las 08:55 y 4,41 m a las 21:36; sábado 4,11 m a las 09:44 y 4,36 m a las 22:24 (INOCAR)."
+      "texto": "Hoy, sábado 28, termina el aguaje: pleamar en Guayaquil-río de 4,36 m a las 22:24 (INOCAR). Evitar zonas bajas junto al Guayas, el Daule y el estero Salado entre las 20:30 y las 00:30."
+    },
+    {
+      "tipo": "aviso",
+      "texto": "INAMHI (pronóstico del sábado 28): sin lluvia fuerte en la Costa; lluvia normal a moderada en la tarde en cantones de El Oro, Guayas (Naranjal, Balao, Balzar, Pedro Carbo) y Manabí, y lloviznas en el resto. Domingo 29 hay elecciones: el CNE reubicó 21 recintos por las lluvias."
     }
   ],
   "marea": {
-    "titulo": "Aguaje hasta el 28 nov · pleamar de esta noche 4,41 m a las 21:36",
-    "altura": "4,41 m",
-    "texto": "pleamares en Guayaquil-río (INOCAR): hoy, viernes 27 nov, 4,21 m a las 08:55 y 4,41 m a las 21:36; sábado 28: 4,11 m a las 09:44 y 4,36 m a las 22:24 (último día de aguaje); domingo 29, horas estimadas. Anoche, con lluvia y pleamar de 4,47 m (20:49), se inundaron la parte posterior de la Terminal Terrestre, Barrio Cuba, el Malecón y sectores del sur de Guayaquil.",
+    "titulo": "Último día de aguaje (28 nov) · pleamar de esta noche 4,36 m a las 22:24",
+    "altura": "4,36 m",
+    "texto": "pleamares en Guayaquil-río (INOCAR): hoy, sábado 28 nov, 4,11 m a las 09:44 y 4,36 m a las 22:24; es el último día del aguaje. Domingo 29 y lunes 30, horas estimadas y alturas menores. Esta mañana, con la pleamar, el Malecón Simón Bolívar amaneció con agua y hubo estancamiento en la Av. Benjamín Rosales.",
     "horas": [
-      {
-        "dia": "Vie 27",
-        "hora": "08:55 y 21:36"
-      },
       {
         "dia": "Sáb 28",
         "hora": "09:44 y 22:24"
@@ -39,9 +35,13 @@
       {
         "dia": "Dom 29",
         "hora": "~10:30 y ~23:10"
+      },
+      {
+        "dia": "Lun 30",
+        "hora": "~11:15 y ~23:55"
       }
     ],
-    "nota": "Horas de la tabla de mareas predichas del INOCAR (Guayaquil-río), vía Vistazo, Metro Ecuador y Extra (26 nov); las del domingo 29 (~) son estimadas. Aguaje hasta el 28 nov. El nivel observado puede ser mayor por lluvia y caudal del río. Evitar zonas bajas y esteros unas 2 h antes y después de la pleamar, sobre todo si llueve.",
+    "nota": "Horas del sábado 28 de la tabla de mareas predichas del INOCAR (Guayaquil-río), vía Vistazo y Extra (26 y 28 nov); las del domingo 29 y lunes 30 (~) son estimadas. El aguaje termina hoy, 28 nov. El nivel observado puede ser mayor por lluvia y caudal del río. Evitar zonas bajas y esteros unas 2 h antes y después de la pleamar, sobre todo si llueve.",
     "zonas": [
       {
         "lat": -2.23,
@@ -74,7 +74,7 @@
         "titulo": "Puerto Bolívar y costa de El Oro"
       }
     ],
-    "zonas_texto": "Zona baja o cercana a esteros. Hay aguaje hasta el 28 nov, con pleamar de 4,41 m a las 21:36 de hoy y 4,36 m a las 22:24 del sábado; anoche, con 4,47 m y lluvia, hubo calles inundadas en el sur y centro de Guayaquil y ciudadelas con agua en Samborondón junto al río Daule. Precaución en el Suburbio, el Guasmo, Isla Trinitaria y riberas de Samborondón y Durán."
+    "zonas_texto": "Zona baja o cercana a esteros. Hoy, 28 nov, es el último día de aguaje, con pleamar de 4,36 m a las 22:24; desde el domingo 29 ya no hay aguaje y la marea baja de altura, aunque con lluvia o río crecido pueden volver a anegarse calles. Precaución esta noche en el Malecón, el Suburbio, el Guasmo, Isla Trinitaria y las riberas de Samborondón y Durán."
   },
   "tramos": [
     {
@@ -82,7 +82,7 @@
       "riesgo": "medio",
       "nombre": "Troncal Sur: Durán – Machala – Arenillas",
       "clientes": "AQ1 y Biomar",
-      "situacion": "INAMHI (advertencia N.º 90, hasta las 22:00 de hoy) prevé lluvia normal a moderada en El Oro y el sur de Guayas, sin cantones con lluvia fuerte. El último corte de la SNGR (26 nov) no incluye desbordes en Durán, Naranjal, Balao ni El Oro. Sin cierres reportados en la Troncal.",
+      "situacion": "SNGR (28 nov, 06:21): sin ríos desbordados en Durán, Naranjal, Balao ni El Oro, pero 5 ríos y 1 canal de El Oro suben de nivel; el río Milagro está desbordado. Varios sectores de Machala amanecieron inundados el 27 (Primicias). INAMHI: lluvia normal a moderada esta tarde en Balao, Naranjal y Pasaje. Sin cierres en la Troncal; vías interiores de El Oro (Las Lajas–Puyango, Saracay–Balsas) y Cuenca–Molleturo–Naranjal habilitadas parcialmente.",
       "recomendacion": "Salir y circular con precaución entre Durán, Taura, Naranjal, Balao y Tenguel y en Machala, Pasaje, El Guabo, Santa Rosa y Arenillas; reducir la velocidad con lluvia y no cruzar tramos con agua."
     },
     {
@@ -90,186 +90,319 @@
       "riesgo": "alto",
       "nombre": "Guayaquil, Samborondón y Durán",
       "clientes": "AQ1 y Biomar",
-      "situacion": "Guayaquil, noche del 26 (lluvia y pleamar de 4,47 m): calzada inundada por completo detrás de la Terminal Terrestre, sin paso y con autos atrapados (Teleamazonas); agua a la rodilla en Barrio Cuba y alrededores de la Universidad Salesiana; acumulación en el Malecón, Santa Elena y 10 de Agosto, la Décima y Bolivia, El Oro y la 44, El Cisne, Guasmo Norte y Av. Las Monjas (Segura EP). Congestión en el puente de la Unidad Nacional sentido Samborondón–Guayaquil (ECU 911). Samborondón: la marea inundó ciudadelas junto al río Daule (Extra), sin calles precisadas. Durán: sin calles anegadas reportadas. Pleamar hoy 4,41 m a las 21:36.",
-      "recomendacion": "Salir y circular con precaución; con lluvia y cerca de la pleamar (08:55 y 21:36 de hoy, 09:44 y 22:24 del sábado) evitar la parte posterior de la Terminal Terrestre, la Benjamín Rosales, el Malecón y el sur de Guayaquil, Entre Ríos y las riberas del Daule en Samborondón y El Recreo en Durán, y no cruzar calles con agua."
+      "situacion": "Guayaquil: esta mañana el Malecón Simón Bolívar amaneció con agua (acceso al parqueadero afectado) y hubo estancamiento en la Av. Benjamín Rosales frente a la Terminal; también agua en Loja y Panamá, 10 de Agosto y la Décima e Isla Trinitaria. Anoche (27): Av. Kennedy en el ingreso a Urdesa, La Atarazana, Guasmo Norte, El Cisne, Flor de Bastión, Monte Sinaí y Socio Vivienda. Samborondón: la SNGR reporta el río Daule desbordado en el cantón; agua en patios y calles internas de urbanizaciones de La Puntilla (27 y 28 nov). Durán: el ECU 911 reportó acumulación de agua el 27 en la mañana, sin calles precisadas. Pleamar hoy 4,36 m a las 22:24 (fin del aguaje).",
+      "recomendacion": "Salir y circular con precaución; esta noche, cerca de la pleamar de las 22:24, evitar el Malecón, la Av. Benjamín Rosales, el sur y suroeste de Guayaquil, las calles internas de La Puntilla en Samborondón y El Recreo en Durán, y no cruzar calles con agua."
     },
     {
       "id": "costa",
       "riesgo": "medio",
       "nombre": "Vía a la Costa y Ruta del Spondylus",
       "clientes": "Biomar (AQ1 hasta Chongón y Cerecita)",
-      "situacion": "El último corte de la SNGR (26 nov) no incluye desbordes en Santa Elena. Vía Puerto López–Salango–Manglaralto (Cinco Cerros): cerrada por deslave desde el 24 nov, sin reportes de reapertura. INAMHI: lluvia normal a moderada hoy en Santa Elena y Playas.",
-      "recomendacion": "Salir y circular con precaución en la Vía a la Costa, Playas, Posorja y la Ruta del Spondylus; hacia Puerto López prever rutas alternas por Cinco Cerros y reducir la velocidad con lluvia."
+      "situacion": "La noche del 27 el agua cubrió la calzada en el km 57 de la Vía a la Costa y se inundaron Cerecita y la Bajada de Progreso (El Comercio). SNGR (28 nov): ríos Salanguillo y Dos Bocas desbordados en Santa Elena. No hay reportes nuevos sobre el cierre por deslave en Cinco Cerros (Puerto López–Manglaralto, desde el 24 nov). INAMHI: lloviznas hoy en Santa Elena y Playas.",
+      "recomendacion": "Salir y circular con precaución en la Vía a la Costa (sobre todo entre Cerecita y Progreso), Playas, Posorja y la Ruta del Spondylus; hacia Puerto López prever rutas alternas por Cinco Cerros y reducir la velocidad con lluvia."
     },
     {
       "id": "manabi",
-      "riesgo": "medio",
+      "riesgo": "alto",
       "nombre": "Guayaquil – Manabí hasta Pedernales",
       "clientes": "AQ1 y Biomar",
-      "situacion": "INAMHI (advertencia N.º 90, hasta las 22:00 de hoy) previó lluvia fuerte en la noche y madrugada en Chone, El Carmen, Flavio Alfaro, Jama, Manga del Cura, Olmedo, Pedernales, Pichincha, San Vicente, Santa Ana y Sucre. La SNGR ubicó a Manabí entre las provincias con más afectaciones (26 nov), sin ríos desbordados en su corte de las 07:01.",
-      "recomendacion": "Salir y circular con precaución; reducir la velocidad con lluvia entre Jipijapa, Portoviejo, Bahía y Pedernales, prever demoras por socavones y no cruzar quebradas ni tramos con agua."
+      "situacion": "SNGR (28 nov): ríos Jama, Manta y Grande (Santa Ana) desbordados. Deslizamientos en San Vicente (Los 3 Ceibos) y en El Bálsamo (Sucre) con víctimas; vía San Vicente–Chone cerrada en el sector Salinas. En Manta se inundaron los barrios 5 de Junio, 4 de Noviembre, 8 de Enero y La Ensenadita (27 nov). Socavones en Rocafuerte–Tosagua y Canuto–Calceta.",
+      "recomendacion": "Salir y circular con precaución; evitar la vía San Vicente–Chone, reducir la velocidad entre Jipijapa, Portoviejo, Bahía, Jama y Pedernales, prever demoras por socavones y no cruzar quebradas ni tramos con agua."
     },
     {
       "id": "quevedo",
       "riesgo": "alto",
       "nombre": "Guayaquil – Quevedo – Santo Domingo",
       "clientes": "AQ1",
-      "situacion": "SNGR (26 nov, 07:01): desbordados el estero San Juan (Balzar), río Pula y estero Guabito (Palestina), ríos Salitre, Vinces y Pula (Salitre); en Los Ríos, ríos de Babahoyo, Montalvo, Quinsaloma, Urdaneta y Vinces. E-25 Babahoyo–San Juan inundada en La Chorrera y entradas a Babahoyo con agua. Mocache en emergencia por deslizamientos. Alóag–Santo Domingo (km 83) cerrada y nuevo deslizamiento en el km 65. INAMHI: lluvia fuerte en la madrugada en Balzar, Colimes, El Empalme, Palestina, Salitre, Santa Lucía, Quevedo, Buena Fe, Valencia, Mocache y Vinces.",
-      "recomendacion": "Salir y circular con precaución, prever demoras entre Daule, Balzar, Quevedo y Babahoyo, evitar la vía Alóag–Santo Domingo y la E-25 en La Chorrera, y no cruzar tramos con agua."
+      "situacion": "E-30 Quevedo–El Empalme cerrada en el km 19 por un socavón; E-25 Babahoyo–San Juan cerrada en La Chorrera (Babahoyo lleva cuatro días con agua). SNGR (28 nov): río Daule desbordado en Balzar, Colimes, Santa Lucía y Guayaquil; ríos Pula y estero Guabito en Palestina, Salitre, Vinces y Pula en Salitre; 16 ríos en Los Ríos. Alóag–Santo Domingo cerrada en el km 82, paso controlado en el km 83 solo para livianos y medianos; alterna Santo Domingo–Las Mercedes–Los Bancos.",
+      "recomendacion": "Salir y circular con precaución, evitar la E-30 Quevedo–El Empalme, la E-25 en La Chorrera y la vía Alóag–Santo Domingo, prever demoras entre Daule, Balzar y Quevedo, y no cruzar tramos con agua."
     }
   ],
   "desbordes": [
     {
-      "lat": -1.39,
-      "lon": -79.9,
-      "lugar": "San Juan del Cerrito (Balzar)",
-      "detalle": "Estero San Juan desbordado (ubicación aproximada)",
-      "fuente": "SNGR, corte 26 nov 07:01 (El Comercio, Primicias y Extra, 26 nov)"
-    },
-    {
-      "lat": -1.6,
-      "lon": -80.0,
-      "lugar": "Palestina (Palestina)",
-      "detalle": "Río Pula (varios sectores) y estero Guabito (Las Abras) desbordados (ubicación de la cabecera cantonal)",
-      "fuente": "SNGR, corte 26 nov 07:01 (El Comercio, Primicias y Extra, 26 nov)"
-    },
-    {
-      "lat": -1.83,
-      "lon": -79.82,
-      "lugar": "Salitre (Salitre)",
-      "detalle": "Ríos Salitre, Vinces y Pula desbordados en Las Ramas, General Vernaza (Dos Esteros) y Junquillal (ubicación de la cabecera cantonal)",
-      "fuente": "SNGR, corte 26 nov 07:01 (El Comercio, Primicias y Extra, 26 nov)"
-    },
-    {
-      "lat": -1.82,
-      "lon": -80.23,
-      "lugar": "Pedro Carbo (Pedro Carbo)",
-      "detalle": "Canal Sabanero desbordado (ubicación de la cabecera cantonal; sector no informado)",
-      "fuente": "SNGR, corte 26 nov 07:01 (El Comercio, Primicias y Extra, 26 nov)"
-    },
-    {
       "lat": -1.85,
       "lon": -79.55,
       "lugar": "Babahoyo (Babahoyo)",
-      "detalle": "Ríos San Pablo, Chilintomo, Babahoyo y La Clementina desbordados en Clemente Baquerizo, El Salto, Las Cañitas, La Puntilla y junto a la vía E-25 Jujan–Babahoyo (ubicación aproximada)",
-      "fuente": "SNGR, corte 26 nov 07:01 (El Comercio, Primicias y Extra, 26 nov)"
-    },
-    {
-      "lat": -1.6,
-      "lon": -79.83,
-      "lugar": "Macul y cabecera (Vinces)",
-      "detalle": "Río Macul desbordado en el recinto Macul y la cabecera cantonal (ubicación aproximada)",
-      "fuente": "SNGR, corte 26 nov 07:01 (El Comercio, Primicias y Extra, 26 nov)"
-    },
-    {
-      "lat": -1.56,
-      "lon": -79.47,
-      "lugar": "Catarama y Ricaurte (Urdaneta)",
-      "detalle": "Ríos Catarama, Salampe y Pijullo desbordados en La Asunción, Santa Martha, Salampe y Roblecito (ubicación aproximada)",
-      "fuente": "SNGR, corte 26 nov 07:01 (El Comercio, Primicias y Extra, 26 nov)"
-    },
-    {
-      "lat": -1.21,
-      "lon": -79.32,
-      "lugar": "Quinsaloma (Quinsaloma)",
-      "detalle": "Ríos Chipe y Calope desbordados en Chipe Minuape, San Gabriel, San Vicente y Fruta de Pan (ubicación de la cabecera cantonal)",
-      "fuente": "SNGR, corte 26 nov 07:01 (El Comercio, Primicias y Extra, 26 nov)"
+      "detalle": "Ríos San Pablo, Chilintomo, Babahoyo y La Clementina desbordados (ubicación aproximada)",
+      "fuente": "SNGR, corte 28 nov 06:21 (El Universo y FM Mundo, 28 nov)"
     },
     {
       "lat": -1.79,
       "lon": -79.29,
       "lugar": "Montalvo (Montalvo)",
-      "detalle": "Ríos La Esmeralda (La Nena Grande), Las Balsas, Tigre (Pisagua Alto) y San Pablo (La Maritza, Salvador Allende) desbordados (ubicación de la cabecera cantonal)",
-      "fuente": "SNGR, corte 26 nov 07:01 (El Comercio, Primicias y Extra, 26 nov)"
+      "detalle": "Ríos La Esmeralda, Las Balsas, Tigrera y San Pablo desbordados (ubicación de la cabecera cantonal)",
+      "fuente": "SNGR, corte 28 nov 06:21 (El Universo y FM Mundo, 28 nov)"
     },
     {
-      "lat": 0.85,
-      "lon": -78.98,
-      "lugar": "Arenales, San Francisco de Onzole (Eloy Alfaro)",
-      "detalle": "Río Onzole desbordado (ubicación aproximada de la parroquia)",
-      "fuente": "SNGR, corte 26 nov 07:01 (El Comercio, Primicias y Extra, 26 nov)"
+      "lat": -1.21,
+      "lon": -79.32,
+      "lugar": "Quinsaloma (Quinsaloma)",
+      "detalle": "Ríos Chipe y Calope desbordados (ubicación de la cabecera cantonal)",
+      "fuente": "SNGR, corte 28 nov 06:21 (El Universo y FM Mundo, 28 nov)"
     },
     {
-      "lat": 0.73,
-      "lon": -78.93,
-      "lugar": "San Miguel de Cayapas (Eloy Alfaro)",
-      "detalle": "Río Cayapas desbordado (ubicación aproximada)",
-      "fuente": "SNGR, corte 26 nov 07:01 (El Comercio, Primicias y Extra, 26 nov)"
+      "lat": -1.56,
+      "lon": -79.47,
+      "lugar": "Catarama (Urdaneta)",
+      "detalle": "Ríos Catarama, Salampe y Pijullo desbordados (ubicación aproximada)",
+      "fuente": "SNGR, corte 28 nov 06:21 (El Universo y FM Mundo, 28 nov)"
+    },
+    {
+      "lat": -1.6,
+      "lon": -79.83,
+      "lugar": "Macul y cabecera (Vinces)",
+      "detalle": "Río Macul desbordado en dos sectores (ubicación aproximada)",
+      "fuente": "SNGR, corte 28 nov 06:21 (El Universo y FM Mundo, 28 nov)"
+    },
+    {
+      "lat": -1.93,
+      "lon": -79.52,
+      "lugar": "Jujan (Jujan)",
+      "detalle": "Río Los Amarillos desbordado (ubicación de la cabecera cantonal)",
+      "fuente": "SNGR, corte 28 nov 06:21 (El Universo y FM Mundo, 28 nov)"
+    },
+    {
+      "lat": -1.36,
+      "lon": -79.91,
+      "lugar": "Balzar (Balzar)",
+      "detalle": "Ríos Puca y Daule desbordados (ubicación de la cabecera cantonal)",
+      "fuente": "SNGR, corte 28 nov 06:21 (El Universo y FM Mundo, 28 nov)"
+    },
+    {
+      "lat": -1.55,
+      "lon": -80.01,
+      "lugar": "Colimes (Colimes)",
+      "detalle": "Río Daule desbordado en dos sectores (ubicación de la cabecera cantonal)",
+      "fuente": "SNGR, corte 28 nov 06:21 (El Universo y FM Mundo, 28 nov)"
+    },
+    {
+      "lat": -1.71,
+      "lon": -80.0,
+      "lugar": "Santa Lucía (Santa Lucía)",
+      "detalle": "Río Daule desbordado (ubicación de la cabecera cantonal)",
+      "fuente": "SNGR, corte 28 nov 06:21 (El Universo y FM Mundo, 28 nov)"
+    },
+    {
+      "lat": -1.6,
+      "lon": -80.0,
+      "lugar": "Palestina (Palestina)",
+      "detalle": "Río Pula y estero Guabito desbordados (ubicación de la cabecera cantonal)",
+      "fuente": "SNGR, corte 28 nov 06:21 (El Universo y FM Mundo, 28 nov)"
+    },
+    {
+      "lat": -1.83,
+      "lon": -79.82,
+      "lugar": "Salitre (Salitre)",
+      "detalle": "Ríos Salitre, Vinces y Pula desbordados (ubicación de la cabecera cantonal)",
+      "fuente": "SNGR, corte 28 nov 06:21 (El Universo y FM Mundo, 28 nov)"
+    },
+    {
+      "lat": -2.13,
+      "lon": -79.59,
+      "lugar": "Milagro (Milagro)",
+      "detalle": "Río Milagro desbordado; calles anegadas en la ciudad (ubicación de la cabecera cantonal)",
+      "fuente": "SNGR, corte 28 nov 06:21 (El Universo y FM Mundo, 28 nov)"
+    },
+    {
+      "lat": -2.07,
+      "lon": -79.91,
+      "lugar": "Río Daule, norte de Guayaquil (Guayaquil)",
+      "detalle": "Río Daule desbordado en el cantón Guayaquil; la SNGR no informó el sector (ubicación aproximada)",
+      "fuente": "SNGR, corte 28 nov 06:21 (El Universo y FM Mundo, 28 nov)"
+    },
+    {
+      "lat": -2.11,
+      "lon": -79.875,
+      "lugar": "Ribera del Daule, La Puntilla (Samborondón)",
+      "detalle": "Río Daule desbordado en el cantón Samborondón; la SNGR no informó el sector (ubicación aproximada)",
+      "fuente": "SNGR, corte 28 nov 06:21 (El Universo y FM Mundo, 28 nov)"
+    },
+    {
+      "lat": -0.2,
+      "lon": -80.26,
+      "lugar": "Jama (Jama)",
+      "detalle": "Río Jama desbordado (ubicación de la cabecera cantonal)",
+      "fuente": "SNGR, corte 28 nov 06:21 (El Universo y FM Mundo, 28 nov)"
+    },
+    {
+      "lat": -0.96,
+      "lon": -80.72,
+      "lugar": "Manta (Manta)",
+      "detalle": "Río Manta desbordado; barrios inundados y dos escuelas afectadas (ubicación aproximada)",
+      "fuente": "SNGR, corte 28 nov 06:21 (El Universo y FM Mundo, 28 nov); Primicias, 27 nov"
+    },
+    {
+      "lat": -1.21,
+      "lon": -80.37,
+      "lugar": "Santa Ana (Santa Ana)",
+      "detalle": "Río Grande desbordado; zonas bajas inundadas (ubicación de la cabecera cantonal)",
+      "fuente": "SNGR, corte 28 nov 06:21 (El Universo y FM Mundo, 28 nov)"
+    },
+    {
+      "lat": -2.0,
+      "lon": -80.6,
+      "lugar": "Cantón Santa Elena (Santa Elena)",
+      "detalle": "Ríos Salanguillo y Dos Bocas desbordados; sector no informado (ubicación aproximada)",
+      "fuente": "SNGR, corte 28 nov 06:21 (El Universo y FM Mundo, 28 nov)"
+    },
+    {
+      "lat": 0.95,
+      "lon": -79.66,
+      "lugar": "Esmeraldas (Esmeraldas)",
+      "detalle": "Río Esmeraldas desbordado (ubicación aproximada)",
+      "fuente": "SNGR, corte 28 nov 06:21 (El Universo y FM Mundo, 28 nov)"
+    },
+    {
+      "lat": 0.63,
+      "lon": -79.54,
+      "lugar": "Viche (Quinindé)",
+      "detalle": "Río Viche desbordado (ubicación aproximada de la parroquia)",
+      "fuente": "SNGR, corte 28 nov 06:21 (El Universo y FM Mundo, 28 nov)"
     }
   ],
   "inundaciones": [
     {
-      "lat": -2.1925,
-      "lon": -79.8805,
-      "lugar": "Malecón Simón Bolívar, Santa Elena y 10 de Agosto y centro (Guayaquil)",
-      "detalle": "Noche del 26 nov (lluvia y pleamar de 4,47 m): acumulación en el Malecón, Santa Elena y 10 de Agosto y la Décima y Bolivia. En la mañana del 26, circulación restringida en Malecón y Roca (ubicación aproximada).",
-      "fuente": "Segura EP, monitoreo C5 20:30 (Extra 21:04 y Vistazo 23:18, 26 nov); ATM (El Comercio, 26 nov)"
+      "lat": -2.1915,
+      "lon": -79.8795,
+      "lugar": "Malecón Simón Bolívar y centro (Guayaquil)",
+      "detalle": "Mañana del 28 nov: el Malecón amaneció con agua sobre parte de la calzada y el acceso al parqueadero afectado; también agua en Loja y Panamá y en 10 de Agosto y la Décima (ubicación aproximada).",
+      "fuente": "Extra 09:59 y El Universo 10:52, 28 nov"
     },
     {
       "lat": -2.145,
       "lon": -79.89,
-      "lugar": "Parte posterior de la Terminal Terrestre y Av. Benjamín Rosales (Guayaquil)",
-      "detalle": "Noche del 26 nov: calzada inundada por completo por la marea alta (el río se desbordó en el sector); sin paso vehicular y autos atrapados, según ciudadanos; congestión desde el puente de la Unidad Nacional (ubicación aproximada).",
-      "fuente": "Teleamazonas 21:59, El Universo 22:40 y ECU 911 (Vistazo 23:18), 26 nov"
+      "lugar": "Av. Benjamín Rosales, Terminal Terrestre (Guayaquil)",
+      "detalle": "27 nov: carriles anegados y autos livianos varados frente a la Terminal; 28 nov en la mañana, estancamiento de agua (ubicación aproximada).",
+      "fuente": "Metro Ecuador 10:09, 27 nov; El Universo 10:52, 28 nov"
     },
     {
-      "lat": -2.226,
-      "lon": -79.889,
-      "lugar": "Barrio Cuba y Universidad Salesiana (Guayaquil)",
-      "detalle": "Noche del 26 nov: agua hasta la rodilla y vehículos con las llantas parcialmente sumergidas (ubicación aproximada).",
-      "fuente": "Bomberos de Guayaquil (El Universo, 26 nov, 22:40); Extra, 26 nov, 21:22"
+      "lat": -2.168,
+      "lon": -79.904,
+      "lugar": "Av. Kennedy, ingreso a Urdesa, y La Atarazana (Guayaquil)",
+      "detalle": "Noche del 27 nov: acumulación de agua en la Av. Kennedy en el ingreso a Urdesa, en Urdesa (Ortega Moreira) y en la Av. 2 de La Atarazana (ubicación aproximada).",
+      "fuente": "Municipio de Guayaquil, 19:00 (El Comercio vía Prensa Mercosur, 28 nov); El Universo, 28 nov"
     },
     {
-      "lat": -2.214,
-      "lon": -79.921,
-      "lugar": "El Cisne, El Oro y calle 44 y Guasmo Norte (Guayaquil)",
-      "detalle": "Noche del 26 nov: acumulación en El Cisne (2.º callejón 21 SO y calle 40 SO), El Oro y calle 44 y la cooperativa 5 de Agosto del Guasmo Norte; calles del Suburbio con agua (ubicación aproximada).",
-      "fuente": "Segura EP (Extra 21:04, 26 nov); Bomberos (El Universo 22:40, 26 nov)"
+      "lat": -2.225,
+      "lon": -79.915,
+      "lugar": "Guasmo Norte, El Cisne e Isla Trinitaria (Guayaquil)",
+      "detalle": "Noche del 27 y mañana del 28 nov: agua en la cooperativa 5 de Agosto (Guasmo Norte), El Cisne (2.º callejón 21 SO y calle 40 SO), El Oro y calle 46 e Isla Trinitaria (ubicación aproximada).",
+      "fuente": "Segura EP (Primicias 19:22, 27 nov); El Universo 10:52, 28 nov"
     },
     {
-      "lat": -1.86,
-      "lon": -79.52,
-      "lugar": "Babahoyo y vía E-25 en La Chorrera (Babahoyo)",
-      "detalle": "26 nov: vías de entrada y salida de la ciudad inundadas; la gente cruza en canoa en la E-25 Babahoyo–San Juan (ubicación aproximada).",
-      "fuente": "ECU 911 (Primicias y Extra, 26 nov)"
+      "lat": -2.1,
+      "lon": -79.98,
+      "lugar": "Flor de Bastión, Monte Sinaí y Socio Vivienda (Guayaquil)",
+      "detalle": "Noche del 27 nov: acumulación en La Ladrillera (Flor de Bastión), Av. Honorato Vázquez y Casuarina (Monte Sinaí) y Socio Vivienda 2 (ubicación aproximada).",
+      "fuente": "Municipio de Guayaquil y Segura EP (Primicias 19:22, 27 nov; Prensa Mercosur, 28 nov)"
     },
     {
-      "lat": -2.1355,
-      "lon": -79.863,
-      "lugar": "Entre Ríos y ciudadelas junto al río Daule, La Puntilla (Samborondón)",
-      "detalle": "Noche del 26 nov: la marea alta inundó ciudadelas privadas y patios junto al río Daule, según usuarios (no se nombraron calles). Último reporte con calles anegadas en Entre Ríos: 24 nov (ubicación aproximada).",
-      "fuente": "Extra, 26 nov, 21:04; El Comercio, 24 nov"
+      "lat": -2.36,
+      "lon": -80.29,
+      "lugar": "Cerecita y Bajada de Progreso (Guayaquil)",
+      "detalle": "Noche del 27 nov: vías inundadas en la comuna Bajada de Progreso, barrio Lindo de Cerecita, recinto San Isidro y El Manantial; un río se desbordó hacia Cerecita (ubicación aproximada).",
+      "fuente": "Segura EP (Primicias 19:22, 27 nov); El Comercio vía Prensa Mercosur, 28 nov"
+    },
+    {
+      "lat": -2.14,
+      "lon": -79.866,
+      "lugar": "La Puntilla, urbanizaciones de la Av. Samborondón (Samborondón)",
+      "detalle": "27 nov: calles internas y accesos de ciudadelas anegados por el agua de canales y riberas, y alrededores del Teatro Sánchez Aguilar con agua; 28 nov en la mañana, agua en jardines y patios de urbanizaciones (ubicación aproximada).",
+      "fuente": "ECU 911, Bomberos y Segura EP (Metro Ecuador 08:08, 27 nov); El Universo 10:52, 28 nov"
     },
     {
       "lat": -2.165,
       "lon": -79.828,
       "lugar": "El Recreo (Durán)",
-      "detalle": "Último reporte de calles anegadas: segunda etapa bajo el agua tras la tormenta del 13 nov. Sin calles anegadas reportadas del 24 al 26 nov; el último corte de la SNGR no incluye desbordes en Durán.",
-      "fuente": "Radiocentro, 13 nov 2026; SNGR (26 nov, 07:01); sin reportes nuevos al 27 nov, 06:20"
+      "detalle": "27 nov en la mañana: el ECU 911 reportó acumulación de agua en Durán, sin precisar calles. Último reporte con calles anegadas en El Recreo: segunda etapa bajo el agua tras la tormenta del 13 nov. La SNGR (28 nov) no reporta desbordes en Durán.",
+      "fuente": "ECU 911 (Primicias 08:14, 27 nov); Radiocentro, 13 nov; SNGR, 28 nov 06:21"
+    },
+    {
+      "lat": -1.87,
+      "lon": -79.99,
+      "lugar": "Laurel y La Aurora (Daule)",
+      "detalle": "27 nov: el río Daule rebasó el malecón de Laurel y entró a conjuntos de La Aurora; agua en las calles Guillermo Ronquillo y Ernesto Castro y en General Sucre y J. J. Olmedo (ubicación aproximada).",
+      "fuente": "ECU 911 (Primicias 08:14, 27 nov); FM Mundo, 27 nov"
+    },
+    {
+      "lat": -1.86,
+      "lon": -79.52,
+      "lugar": "Babahoyo y E-25 en La Chorrera (Babahoyo)",
+      "detalle": "27 nov: la ciudad lleva cuatro días con agua y se moviliza en canoas; en la E-25 (La Chorrera) hubo de 25 a 30 cm de agua sobre la vía (ubicación aproximada).",
+      "fuente": "ECU 911 (Primicias 13:32 y 18:07, 27 nov)"
+    },
+    {
+      "lat": -1.555,
+      "lon": -79.755,
+      "lugar": "Centro de Vinces (Vinces)",
+      "detalle": "27 nov: calles anegadas en la zona céntrica (ubicación aproximada).",
+      "fuente": "ECU 911 (FM Mundo, 27 nov)"
+    },
+    {
+      "lat": -0.955,
+      "lon": -80.73,
+      "lugar": "Barrios 4 de Noviembre, 5 de Junio y La Ensenadita (Manta)",
+      "detalle": "27 nov: barrios inundados por el desborde del río Manta; 13 personas evacuadas (ubicación aproximada).",
+      "fuente": "Primicias 09:39 y FM Mundo, 27 nov; Metro Ecuador, 28 nov"
+    },
+    {
+      "lat": -3.26,
+      "lon": -79.96,
+      "lugar": "Machala (Machala)",
+      "detalle": "27 nov: varios sectores amanecieron inundados; no se nombraron calles (ubicación de la ciudad).",
+      "fuente": "Primicias, 27 nov"
     }
   ],
   "vias": [
     {
       "lat": -0.32,
       "lon": -78.95,
-      "lugar": "Km 83, vía Alóag–Santo Domingo (Mejía/Santo Domingo)",
-      "detalle": "Sigue cerrada el 26 nov por deslizamientos de gran magnitud; la Prefectura trabaja con maquinaria, sin hora de reapertura. Nuevo deslizamiento en el km 65 (La Esperie) con viviendas afectadas. Desvíos: pesados por Las Mercedes–Los Bancos; livianos por Tinalandia–La Magdalena (ubicación aproximada).",
-      "fuente": "ECU 911 (Metro Ecuador 08:29 y Primicias 13:00, 26 nov)"
+      "lugar": "Km 82–83, vía Alóag–Santo Domingo (Mejía/Santo Domingo)",
+      "detalle": "28 nov: cerrada en el km 82 (Unión del Toachi–Santo Domingo) por inestabilidad del talud; en el km 83 paso controlado solo para livianos y medianos mientras retiran roca. Alterna: Santo Domingo–Las Mercedes–Los Bancos (ubicación aproximada).",
+      "fuente": "ECU 911/MTOP, corte 28 nov 09:07 (Primicias); KCH, 28 nov"
     },
     {
-      "lat": -1.75,
-      "lon": -79.2,
-      "lugar": "Pisagua Alto, vía E-491 Montalvo–Balsapamba (Montalvo)",
-      "detalle": "Vía cerrada por desborde del río Tigre y deslizamientos desde el 23 nov; el río sigue desbordado en Pisagua Alto (SNGR, 26 nov), sin reapertura reportada. Alternas: livianos Caluma–Telimbela–Guaranda; pesados Ventanas–Caluma–La Piedra–Guaranda o Riobamba–Pallatanga–Bucay (ubicación aproximada).",
-      "fuente": "ECU 911 (El Comercio y Extra, 23 nov); SNGR, corte 26 nov 07:01"
+      "lat": -1.03,
+      "lon": -79.58,
+      "lugar": "Km 19, vía E-30 Quevedo–El Empalme (Quevedo)",
+      "detalle": "Cerrada por un socavón de unos 5 m en la calzada (ubicación aproximada).",
+      "fuente": "ECU 911 (Primicias, 27 y 28 nov; KCH, 28 nov)"
     },
     {
       "lat": -1.86,
       "lon": -79.52,
       "lugar": "Vía E-25 Babahoyo–San Juan, La Chorrera (Babahoyo)",
-      "detalle": "26 nov: tramo inundado; pasan vehículos pesados y canoas. Entradas y salidas de Babahoyo con agua (ubicación aproximada).",
-      "fuente": "ECU 911 (Primicias 08:14 y Extra, 26 nov)"
+      "detalle": "Cerrada el 28 nov por agua en la calzada; el 27 volcó un camión con 25 a 30 cm de agua sobre la vía (ubicación aproximada).",
+      "fuente": "ECU 911/MTOP (Primicias y KCH, 28 nov); Primicias, 27 nov"
+    },
+    {
+      "lat": -1.76,
+      "lon": -79.24,
+      "lugar": "Puente La Guayaba, vía Montalvo–Caluma (Montalvo)",
+      "detalle": "Puente cerrado por daño estructural; también colapsó un puente sobre el río Cristal en la vía San Pedro–Montalvo (ubicación aproximada).",
+      "fuente": "ECU 911 (Primicias y KCH, 28 nov; Primicias, 27 nov)"
+    },
+    {
+      "lat": -0.64,
+      "lon": -80.25,
+      "lugar": "Vía San Vicente–Chone, sector Salinas (San Vicente)",
+      "detalle": "Cerrada (ubicación aproximada).",
+      "fuente": "ECU 911/MTOP (KCH, 28 nov)"
+    },
+    {
+      "lat": -0.87,
+      "lon": -80.37,
+      "lugar": "Vías Rocafuerte–Tosagua y Canuto–Calceta (Manabí)",
+      "detalle": "Socavones que afectan la circulación; vías habilitadas parcialmente (ubicación aproximada).",
+      "fuente": "ECU 911/MTOP (Primicias y KCH, 28 nov)"
+    },
+    {
+      "lat": -2.37,
+      "lon": -80.3,
+      "lugar": "Km 57, Vía a la Costa (Guayaquil)",
+      "detalle": "Noche del 27 nov: el agua cubrió la calzada y complicó la circulación en el tramo Guayaquil–Santa Elena (ubicación aproximada).",
+      "fuente": "El Comercio (vía Prensa Mercosur, 28 nov)"
     }
   ],
-  "fuentes": "SNGR (corte 26 nov 07:01 vía Primicias y El Comercio), INAMHI (advertencia N.º 90 vía El Universo y Teleamazonas, 26 nov), INOCAR (tabla de mareas Guayaquil-río vía Vistazo, Metro Ecuador y Extra, 26 nov), Segura EP, Bomberos y ECU 911 (Extra, El Universo, Teleamazonas y Vistazo, noche del 26 nov), ECU 911 (Primicias, 26 nov)"
+  "fuentes": "SNGR (corte 28 nov 06:21 vía El Universo y FM Mundo), INAMHI (pronóstico del 28 nov vía El Diario, El Comercio y Primicias), INOCAR (tabla de mareas Guayaquil-río vía Vistazo y Extra), ECU 911/MTOP (estado de vías, 28 nov 09:07, vía Primicias y KCH), Segura EP, Municipio de Guayaquil y ECU 911 (Primicias, Metro Ecuador, Extra, El Universo y Prensa Mercosur, 27–28 nov)"
 }
