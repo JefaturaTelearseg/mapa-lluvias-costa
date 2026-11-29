@@ -1,45 +1,65 @@
 {
-  "actualizado": "2026-11-29T06:20:00-05:00",
-  "actualizado_texto": "domingo 29 nov 2026, 06:20",
+  "actualizado": "2026-11-29T18:15:00-05:00",
+  "actualizado_texto": "domingo 29 nov 2026, 18:15",
   "alertas": [
     {
       "tipo": "marea",
-      "texto": "Terminó el aguaje: hoy, domingo 29, pleamares hacia las ~10:40 y ~23:15, algo más bajas que ayer. Con lluvia, aún pueden anegarse el Malecón, el sur de Guayaquil y las riberas del Daule y el Guayas."
+      "texto": "Sin aguaje, pero la pleamar de esta noche es alta: 4,32 m a las 20:45 (INOCAR). Entre las ~19:00 y ~22:30 pueden anegarse el Malecón, la Av. Benjamín Rosales, el sur de Guayaquil y las riberas de Samborondón y Durán."
     },
     {
       "tipo": "aviso",
-      "texto": "INAMHI (hoy, 07:00–19:00): lluvia moderada en Samborondón y llovizna en Guayaquil y Durán. Hoy hay elecciones (07:00–17:00): más tránsito cerca de los recintos."
+      "texto": "Desde las ~15:30 llovió en el sur, el centro y el norte de Guayaquil (Samanes, Pascuales) y en el centro de Durán; hasta las 15:35 no había calles anegadas reportadas. El INAMHI prevé lluvia más intensa esta noche en gran parte del Guayas."
     },
     {
       "tipo": "inundacion",
-      "texto": "Ayer, sábado 28 en la mañana, el Malecón Simón Bolívar amaneció con agua y hubo estancamiento en la Av. Benjamín Rosales frente a la Terminal, en 10 de Agosto y la Décima, Loja y Panamá e Isla Trinitaria. No hay reportes nuevos de calles anegadas desde la tarde del sábado."
+      "texto": "Esta mañana (29) hubo calles con agua por la marea en la Av. Benjamín Rosales frente a la Terminal, en la Av. 17 y Portete y en Floresta 2, según videos de ciudadanos."
     },
     {
       "tipo": "aviso",
-      "texto": "Samborondón: agua en patios y calles internas de urbanizaciones de La Puntilla (27 y 28 nov); la SNGR reporta el río Daule desbordado en el cantón. Durán: sin calles anegadas reportadas desde el 27 nov."
+      "texto": "Samborondón: lluvia moderada prevista hoy; el 28 en la mañana hubo agua en patios y calles internas de La Puntilla. Durán: llovió esta tarde en el centro, sin calles anegadas reportadas por ahora."
     }
   ],
   "marea": {
-    "titulo": "Sin aguaje (29 nov) · pleamar de hoy ~4,2 m (estimada) hacia las ~23:15",
-    "altura": "~4,2 m",
-    "texto": "pleamares en Guayaquil-río: el aguaje terminó el sábado 28 (4,36 m a las 22:24, INOCAR). Hoy, domingo 29, las pleamares son hacia las ~10:40 y ~23:15, con altura estimada de ~4,2 m, algo menor; el lunes 30 y el martes 1 siguen bajando. El sábado en la mañana el Malecón Simón Bolívar amaneció con agua.",
+    "titulo": "Sin aguaje · pleamar de esta noche 4,32 m a las 20:45 (INOCAR)",
+    "altura": "4,32 m",
+    "texto": "pleamares en Guayaquil-río hoy, domingo 29 (INOCAR): 10:36 con 4,01 m y 20:45 con 4,32 m. La de la noche es la más alta del día y coincide con la lluvia prevista. Esta mañana hubo agua en la Av. Benjamín Rosales, la Av. 17 y Portete y Floresta 2. El lunes 30 y el martes 1 las pleamares siguen siendo nocturnas y altas.",
     "horas": [
       {
         "dia": "Dom 29",
-        "hora": "~10:40 y ~23:15"
+        "hora": "10:36 y 20:45"
       },
       {
         "dia": "Lun 30",
-        "hora": "~11:35"
+        "hora": "~11:20 y ~21:35"
       },
       {
         "dia": "Mar 1",
-        "hora": "~00:15 y ~12:40"
+        "hora": "~12:05 y ~22:25"
       }
     ],
-    "nota": "Horas estimadas (~) a partir de tablas de mareas públicas para Guayaquil; la altura de hoy es una estimación a partir de la tabla del INOCAR del 28 nov (4,36 m) y no es un dato oficial. Ya no hay aguaje. El nivel observado puede ser mayor por lluvia y caudal del río. Evitar zonas bajas y esteros unas 2 h antes y después de la pleamar, sobre todo si llueve."
+    "nota": "Horas y alturas del domingo 29: INOCAR (vía Metro Ecuador, 29 nov 06:36). Horas del lunes y martes estimadas (~) a partir del avance diario de la marea; no son datos oficiales. Ya no hay aguaje. El nivel observado puede ser mayor por lluvia y caudal del río. Evitar zonas bajas y esteros unas 2 h antes y después de la pleamar, sobre todo si llueve."
   },
   "puntos": [
+    {
+      "lat": -2.2035,
+      "lon": -79.9105,
+      "lugar": "Av. 17 y Portete",
+      "canton": "Guayaquil",
+      "nivel": "acumulacion",
+      "detalle": "Calle anegada con la marea alta, según videos de ciudadanos; no se informó la altura (ubicación aproximada).",
+      "fuente": "Metro Ecuador, 29 nov 2026, 06:36",
+      "fecha": "29 nov, mañana"
+    },
+    {
+      "lat": -2.252,
+      "lon": -79.892,
+      "lugar": "Floresta 2",
+      "canton": "Guayaquil",
+      "nivel": "acumulacion",
+      "detalle": "Anegación con la marea alta, según videos de ciudadanos; no se informó la altura (ubicación aproximada).",
+      "fuente": "Metro Ecuador, 29 nov 2026, 06:36",
+      "fecha": "29 nov, mañana"
+    },
     {
       "lat": -2.1915,
       "lon": -79.8795,
@@ -61,94 +81,24 @@
       "fecha": "28 nov, mañana"
     },
     {
-      "lat": -2.1925,
-      "lon": -79.8802,
-      "lugar": "Av. 9 de Octubre y Malecón",
-      "canton": "Guayaquil",
-      "nivel": "acumulacion",
-      "detalle": "Presencia de agua por marea alta la noche del 27; no se informó la altura (ubicación aproximada).",
-      "fuente": "Segura EP (Primicias 19:22, 27 nov 2026)",
-      "fecha": "27 nov, noche"
-    },
-    {
       "lat": -2.2005,
       "lon": -79.9035,
       "lugar": "10 de Agosto y la Décima",
       "canton": "Guayaquil",
       "nivel": "acumulacion",
-      "detalle": "Presencia de agua con la marea alta el 27 y de nuevo la mañana del 28; no se informó la altura (ubicación aproximada).",
-      "fuente": "Segura EP (Primicias 09:06, 27 nov); El Universo 10:52, 28 nov 2026",
-      "fecha": "27 y 28 nov, mañana"
+      "detalle": "Presencia de agua con la marea alta la mañana del 28; no se informó la altura (ubicación aproximada).",
+      "fuente": "El Universo 10:52, 28 nov 2026",
+      "fecha": "28 nov, mañana"
     },
     {
       "lat": -2.145,
       "lon": -79.89,
       "lugar": "Av. Benjamín Rosales, frente a la Terminal Terrestre",
       "canton": "Guayaquil",
-      "nivel": "alto",
-      "detalle": "27 nov: varios carriles anegados, buses lentos y autos livianos varados en la calzada; 28 nov en la mañana, estancamiento de agua (ubicación aproximada).",
-      "fuente": "Metro Ecuador 10:09 y Segura EP (Qué Noticias 10:29), 27 nov; El Universo 10:52, 28 nov 2026",
-      "fecha": "27 y 28 nov, mañana"
-    },
-    {
-      "lat": -2.1945,
-      "lon": -79.8885,
-      "lugar": "10 de Agosto y Santa Elena",
-      "canton": "Guayaquil",
       "nivel": "acumulacion",
-      "detalle": "Acumulación de agua con la lluvia y la marea alta; no se informó la altura (ubicación aproximada).",
-      "fuente": "Segura EP (Primicias, 27 nov 2026, 19:22)",
-      "fecha": "27 nov, noche"
-    },
-    {
-      "lat": -2.168,
-      "lon": -79.904,
-      "lugar": "Av. Kennedy, ingreso a Urdesa",
-      "canton": "Guayaquil",
-      "nivel": "acumulacion",
-      "detalle": "Acumulación de agua con la lluvia y el aguaje; también en Urdesa (Enrique Ortega Moreira y pasaje 32) (ubicación aproximada).",
-      "fuente": "Segura EP (Primicias 19:22, 27 nov); Municipio de Guayaquil 19:00 (Prensa Mercosur, 28 nov); El Universo, 28 nov",
-      "fecha": "27 nov, noche"
-    },
-    {
-      "lat": -2.168,
-      "lon": -79.893,
-      "lugar": "Ciudadela La Atarazana, Av. 2",
-      "canton": "Guayaquil",
-      "nivel": "acumulacion",
-      "detalle": "Acumulación de agua; no se informó la altura (ubicación aproximada).",
-      "fuente": "Municipio de Guayaquil, 19:00 (El Comercio vía Prensa Mercosur, 28 nov 2026)",
-      "fecha": "27 nov, noche"
-    },
-    {
-      "lat": -2.245,
-      "lon": -79.885,
-      "lugar": "Guasmo Norte, cooperativa 5 de Agosto",
-      "canton": "Guayaquil",
-      "nivel": "acumulacion",
-      "detalle": "Acumulación de agua con la lluvia y el aguaje; no se informó la altura (ubicación aproximada).",
-      "fuente": "Segura EP (Primicias 19:22, 27 nov); El Universo, 28 nov 2026",
-      "fecha": "27 nov, noche"
-    },
-    {
-      "lat": -2.214,
-      "lon": -79.921,
-      "lugar": "El Cisne, 2.º callejón 21 SO y calle 40 SO",
-      "canton": "Guayaquil",
-      "nivel": "acumulacion",
-      "detalle": "Acumulación de agua; también en el puente de la G (ubicación aproximada).",
-      "fuente": "Segura EP (Primicias, 27 nov 2026, 19:22)",
-      "fecha": "27 nov, noche"
-    },
-    {
-      "lat": -2.208,
-      "lon": -79.927,
-      "lugar": "El Oro y calle 46",
-      "canton": "Guayaquil",
-      "nivel": "acumulacion",
-      "detalle": "Acumulación de agua; no se informó la altura (ubicación aproximada).",
-      "fuente": "Segura EP (Primicias, 27 nov 2026, 19:22)",
-      "fecha": "27 nov, noche"
+      "detalle": "28 nov en la mañana, estancamiento de agua; 29 nov en la mañana, calle anegada otra vez con la marea alta, según videos de ciudadanos; no se informó la altura (ubicación aproximada).",
+      "fuente": "El Universo 10:52, 28 nov; Metro Ecuador 06:36, 29 nov 2026",
+      "fecha": "29 nov, mañana"
     },
     {
       "lat": -2.235,
@@ -161,34 +111,14 @@
       "fecha": "28 nov, mañana"
     },
     {
-      "lat": -2.085,
-      "lon": -79.965,
-      "lugar": "La Ladrillera (Flor de Bastión)",
-      "canton": "Guayaquil",
-      "nivel": "acumulacion",
-      "detalle": "Acumulación de agua con la lluvia (ubicación aproximada).",
-      "fuente": "Segura EP (Primicias 19:22, 27 nov); Prensa Mercosur, 28 nov 2026",
-      "fecha": "27 nov, noche"
-    },
-    {
-      "lat": -2.105,
-      "lon": -79.985,
-      "lugar": "Monte Sinaí (Av. Honorato Vázquez y Casuarina) y Socio Vivienda 2",
-      "canton": "Guayaquil",
-      "nivel": "acumulacion",
-      "detalle": "Acumulación de agua en la Av. Honorato Vázquez, en la Av. Casuarina y en el callejón 18 I NO de Socio Vivienda 2 (ubicación aproximada).",
-      "fuente": "Municipio de Guayaquil, 19:00 (El Comercio vía Prensa Mercosur, 28 nov 2026)",
-      "fecha": "27 nov, noche"
-    },
-    {
       "lat": -2.14,
       "lon": -79.866,
       "lugar": "La Puntilla: urbanizaciones de la Av. Samborondón",
       "canton": "Samborondón",
-      "nivel": "alto",
-      "detalle": "27 nov: calles internas y accesos de ciudadelas colapsados por el agua que regresa de canales y riberas, y alrededores del Teatro Sánchez Aguilar con agua; 28 nov en la mañana, agua en jardines y patios de urbanizaciones. No se nombraron ciudadelas (ubicación aproximada).",
-      "fuente": "ECU 911, Bomberos y Segura EP (Metro Ecuador 08:08, 27 nov); El Universo 10:52, 28 nov 2026",
-      "fecha": "27 y 28 nov, mañana"
+      "nivel": "acumulacion",
+      "detalle": "28 nov en la mañana: agua en jardines, patios y calles internas de urbanizaciones con la marea. No se nombraron ciudadelas (ubicación aproximada).",
+      "fuente": "El Universo 10:52, 28 nov 2026",
+      "fecha": "28 nov, mañana"
     }
   ],
   "recurrentes": [
@@ -269,8 +199,8 @@
       "lon": -79.828,
       "lugar": "El Recreo, etapas 1 a 4",
       "canton": "Durán",
-      "detalle": "Se inunda con frecuencia. Último reporte con calles: segunda etapa bajo el agua (13 nov); antes, agua sobre las aceras en las etapas 1 a 4 (19 oct). El 27 nov el ECU 911 reportó acumulación de agua en Durán sin precisar calles; la SNGR (28 nov) no reporta desbordes en Durán.",
-      "fuente": "ECU 911 (Primicias, 27 nov); SNGR (El Universo, 28 nov); Radiocentro, 13 nov; Expreso y El Universo, 19 oct"
+      "detalle": "Se inunda con frecuencia. Último reporte con calles: segunda etapa bajo el agua (13 nov); antes, agua sobre las aceras en las etapas 1 a 4 (19 oct). El 29 nov en la tarde llovió en el centro de Durán, sin calles anegadas reportadas hasta las 15:35.",
+      "fuente": "El Universo y Metro Ecuador/Amaru, 29 nov; Radiocentro, 13 nov; Expreso y El Universo, 19 oct"
     },
     {
       "lat": -2.178,
@@ -293,8 +223,8 @@
       "lon": -79.8225,
       "lugar": "Centro de Durán",
       "canton": "Durán",
-      "detalle": "Sin calles anegadas reportadas del 11 al 25 nov en el centro. Último reporte con agua: noche del 1 nov, varias vías principales con acumulación; antes, calles Loja y Esmeraldas (29 oct).",
-      "fuente": "Amarú (Teleamazonas, 10 nov); El Telégrafo, 1 nov; SNGR (El Universo, 30 oct)"
+      "detalle": "29 nov en la tarde: lluvia en el centro de Durán, sin calles anegadas reportadas hasta las 15:35. Último reporte con agua: noche del 1 nov, varias vías principales con acumulación; antes, calles Loja y Esmeraldas (29 oct).",
+      "fuente": "El Universo 16:35 y Metro Ecuador/Amaru 16:12, 29 nov; El Telégrafo, 1 nov; SNGR (El Universo, 30 oct)"
     },
     {
       "lat": -2.19,
@@ -313,5 +243,5 @@
       "fuente": "El Universo, 9 nov"
     }
   ],
-  "fuentes": "Segura EP / C5GYE (Primicias, 27 nov), Municipio de Guayaquil (corte 19:00 del 27 nov vía El Comercio/Prensa Mercosur), ECU 911 y Bomberos (Metro Ecuador y Primicias, 27 nov), Extra y El Universo (28 nov), SNGR (corte 28 nov 06:21), INAMHI (pronóstico 29 nov vía El Universo y Teleamazonas), INOCAR (tabla de mareas Guayaquil-río del 28 nov) y tablas de mareas públicas (estimación 29 nov–1 dic)"
+  "fuentes": "INOCAR (pleamares del 29 nov vía Metro Ecuador), INAMHI (pronóstico del 29 nov vía El Comercio y Metro Ecuador), Metro Ecuador/Amaru y El Universo (lluvias de la tarde del 29 nov), Metro Ecuador (calles con agua por la marea, 29 nov 06:36), El Universo (28 nov), SNGR (29 nov) y estimación de horas de pleamar del 30 nov y 1 dic"
 }
