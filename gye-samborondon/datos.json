@@ -1,47 +1,43 @@
 {
-  "actualizado": "2026-11-28T18:15:00-05:00",
-  "actualizado_texto": "sábado 28 nov 2026, 18:15",
+  "actualizado": "2026-11-29T06:20:00-05:00",
+  "actualizado_texto": "domingo 29 nov 2026, 06:20",
   "alertas": [
     {
       "tipo": "marea",
-      "texto": "Hoy termina el aguaje: pleamar de 4,36 m a las 22:24. Evitar el Malecón, el sur de Guayaquil y las riberas del Daule y el Guayas entre las 20:30 y las 00:30."
-    },
-    {
-      "tipo": "inundacion",
-      "texto": "Esta mañana el Malecón Simón Bolívar amaneció con agua (acceso al parqueadero afectado) y hubo estancamiento en la Av. Benjamín Rosales frente a la Terminal; también agua en Loja y Panamá, la Décima y 10 de Agosto e Isla Trinitaria."
-    },
-    {
-      "tipo": "inundacion",
-      "texto": "Noche del 27: acumulación en la Av. Kennedy (ingreso a Urdesa), La Atarazana, Guasmo Norte, El Cisne, Flor de Bastión, Monte Sinaí y Socio Vivienda 2."
+      "texto": "Terminó el aguaje: hoy, domingo 29, pleamares hacia las ~10:40 y ~23:15, algo más bajas que ayer. Con lluvia, aún pueden anegarse el Malecón, el sur de Guayaquil y las riberas del Daule y el Guayas."
     },
     {
       "tipo": "aviso",
-      "texto": "Samborondón: agua en patios y calles internas de urbanizaciones de La Puntilla (27 y 28 nov); la SNGR reporta el río Daule desbordado en el cantón. Durán: el ECU 911 reportó acumulación el 27 en la mañana, sin calles precisadas."
+      "texto": "INAMHI (hoy, 07:00–19:00): lluvia moderada en Samborondón y llovizna en Guayaquil y Durán. Hoy hay elecciones (07:00–17:00): más tránsito cerca de los recintos."
+    },
+    {
+      "tipo": "inundacion",
+      "texto": "Ayer, sábado 28 en la mañana, el Malecón Simón Bolívar amaneció con agua y hubo estancamiento en la Av. Benjamín Rosales frente a la Terminal, en 10 de Agosto y la Décima, Loja y Panamá e Isla Trinitaria. No hay reportes nuevos de calles anegadas desde la tarde del sábado."
     },
     {
       "tipo": "aviso",
-      "texto": "INAMHI: hoy solo lloviznas en Guayaquil, Samborondón y Durán, sin lluvia fuerte prevista."
+      "texto": "Samborondón: agua en patios y calles internas de urbanizaciones de La Puntilla (27 y 28 nov); la SNGR reporta el río Daule desbordado en el cantón. Durán: sin calles anegadas reportadas desde el 27 nov."
     }
   ],
   "marea": {
-    "titulo": "Último día de aguaje (28 nov) · pleamar de esta noche 4,36 m a las 22:24",
-    "altura": "4,36 m",
-    "texto": "pleamares en Guayaquil-río (INOCAR): hoy, sábado 28 nov, 4,11 m a las 09:44 y 4,36 m a las 22:24; es el último día del aguaje. Domingo 29 y lunes 30, horas estimadas y alturas menores. Esta mañana, con la pleamar, el Malecón Simón Bolívar amaneció con agua y hubo estancamiento en la Av. Benjamín Rosales.",
+    "titulo": "Sin aguaje (29 nov) · pleamar de hoy ~4,2 m (estimada) hacia las ~23:15",
+    "altura": "~4,2 m",
+    "texto": "pleamares en Guayaquil-río: el aguaje terminó el sábado 28 (4,36 m a las 22:24, INOCAR). Hoy, domingo 29, las pleamares son hacia las ~10:40 y ~23:15, con altura estimada de ~4,2 m, algo menor; el lunes 30 y el martes 1 siguen bajando. El sábado en la mañana el Malecón Simón Bolívar amaneció con agua.",
     "horas": [
       {
-        "dia": "Sáb 28",
-        "hora": "09:44 y 22:24"
-      },
-      {
         "dia": "Dom 29",
-        "hora": "~10:30 y ~23:10"
+        "hora": "~10:40 y ~23:15"
       },
       {
         "dia": "Lun 30",
-        "hora": "~11:15 y ~23:55"
+        "hora": "~11:35"
+      },
+      {
+        "dia": "Mar 1",
+        "hora": "~00:15 y ~12:40"
       }
     ],
-    "nota": "Horas del sábado 28 de la tabla de mareas predichas del INOCAR (Guayaquil-río), vía Vistazo y Extra (26 y 28 nov); las del domingo 29 y lunes 30 (~) son estimadas. El aguaje termina hoy, 28 nov. El nivel observado puede ser mayor por lluvia y caudal del río. Evitar zonas bajas y esteros unas 2 h antes y después de la pleamar, sobre todo si llueve."
+    "nota": "Horas estimadas (~) a partir de tablas de mareas públicas para Guayaquil; la altura de hoy es una estimación a partir de la tabla del INOCAR del 28 nov (4,36 m) y no es un dato oficial. Ya no hay aguaje. El nivel observado puede ser mayor por lluvia y caudal del río. Evitar zonas bajas y esteros unas 2 h antes y después de la pleamar, sobre todo si llueve."
   },
   "puntos": [
     {
@@ -70,9 +66,9 @@
       "lugar": "Av. 9 de Octubre y Malecón",
       "canton": "Guayaquil",
       "nivel": "acumulacion",
-      "detalle": "Presencia de agua por marea alta; no se informó la altura (ubicación aproximada).",
-      "fuente": "Segura EP (Primicias 09:06 y Qué Noticias 10:29, 27 nov 2026; Primicias 19:22)",
-      "fecha": "27 nov, mañana y noche"
+      "detalle": "Presencia de agua por marea alta la noche del 27; no se informó la altura (ubicación aproximada).",
+      "fuente": "Segura EP (Primicias 19:22, 27 nov 2026)",
+      "fecha": "27 nov, noche"
     },
     {
       "lat": -2.2005,
@@ -83,26 +79,6 @@
       "detalle": "Presencia de agua con la marea alta el 27 y de nuevo la mañana del 28; no se informó la altura (ubicación aproximada).",
       "fuente": "Segura EP (Primicias 09:06, 27 nov); El Universo 10:52, 28 nov 2026",
       "fecha": "27 y 28 nov, mañana"
-    },
-    {
-      "lat": -2.2055,
-      "lon": -79.911,
-      "lugar": "Calle 19 y Alcedo",
-      "canton": "Guayaquil",
-      "nivel": "acumulacion",
-      "detalle": "Presencia de agua con la marea alta; no se informó la altura (ubicación aproximada).",
-      "fuente": "Segura EP (Primicias 09:06 y Qué Noticias 10:29, 27 nov 2026)",
-      "fecha": "27 nov, mañana"
-    },
-    {
-      "lat": -2.2025,
-      "lon": -79.91,
-      "lugar": "Calle 18 y Cristóbal Colón",
-      "canton": "Guayaquil",
-      "nivel": "acumulacion",
-      "detalle": "Presencia de agua con la marea alta; no se informó la altura (ubicación aproximada).",
-      "fuente": "Segura EP (Primicias 09:06 y Qué Noticias 10:29, 27 nov 2026)",
-      "fecha": "27 nov, mañana"
     },
     {
       "lat": -2.145,
@@ -337,5 +313,5 @@
       "fuente": "El Universo, 9 nov"
     }
   ],
-  "fuentes": "Segura EP / C5GYE (Primicias y Qué Noticias, 27 nov), Municipio de Guayaquil (corte 19:00 del 27 nov vía El Comercio/Prensa Mercosur), ECU 911 y Bomberos (Metro Ecuador y Primicias, 27 nov), Extra y El Universo (28 nov), SNGR (corte 28 nov 06:21), INAMHI (pronóstico 28 nov), INOCAR (tabla de mareas Guayaquil-río vía Vistazo y Extra)"
+  "fuentes": "Segura EP / C5GYE (Primicias, 27 nov), Municipio de Guayaquil (corte 19:00 del 27 nov vía El Comercio/Prensa Mercosur), ECU 911 y Bomberos (Metro Ecuador y Primicias, 27 nov), Extra y El Universo (28 nov), SNGR (corte 28 nov 06:21), INAMHI (pronóstico 29 nov vía El Universo y Teleamazonas), INOCAR (tabla de mareas Guayaquil-río del 28 nov) y tablas de mareas públicas (estimación 29 nov–1 dic)"
 }
