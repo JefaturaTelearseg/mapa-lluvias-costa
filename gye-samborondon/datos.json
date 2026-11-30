@@ -1,33 +1,29 @@
 {
-  "actualizado": "2026-11-29T18:15:00-05:00",
-  "actualizado_texto": "domingo 29 nov 2026, 18:15",
+  "actualizado": "2026-11-30T06:15:00-05:00",
+  "actualizado_texto": "lunes 30 nov 2026, 06:15",
   "alertas": [
     {
-      "tipo": "marea",
-      "texto": "Sin aguaje, pero la pleamar de esta noche es alta: 4,32 m a las 20:45 (INOCAR). Entre las ~19:00 y ~22:30 pueden anegarse el Malecón, la Av. Benjamín Rosales, el sur de Guayaquil y las riberas de Samborondón y Durán."
-    },
-    {
-      "tipo": "aviso",
-      "texto": "Desde las ~15:30 llovió en el sur, el centro y el norte de Guayaquil (Samanes, Pascuales) y en el centro de Durán; hasta las 15:35 no había calles anegadas reportadas. El INAMHI prevé lluvia más intensa esta noche en gran parte del Guayas."
-    },
-    {
       "tipo": "inundacion",
-      "texto": "Esta mañana (29) hubo calles con agua por la marea en la Av. Benjamín Rosales frente a la Terminal, en la Av. 17 y Portete y en Floresta 2, según videos de ciudadanos."
+      "texto": "SNGR (29 nov, 19:30): río Daule desbordado en la Av. Benjamín Rosales, frente al Terminal Terrestre (Guayaquil), y en la ciudadela Entre Ríos, La Puntilla (Samborondón)."
     },
     {
       "tipo": "aviso",
-      "texto": "Samborondón: lluvia moderada prevista hoy; el 28 en la mañana hubo agua en patios y calles internas de La Puntilla. Durán: llovió esta tarde en el centro, sin calles anegadas reportadas por ahora."
+      "texto": "Durán: SNGR reporta desbordados el estero Cantagallo (recinto Ataulfo) y el estero La Mona (recinto La Ensenada). En la ciudad no se reportaron calles anegadas tras la lluvia de la tarde del 29."
+    },
+    {
+      "tipo": "aviso",
+      "texto": "INAMHI hoy, lunes 30 (07:00–19:00): solo lloviznas en la mañana en Guayaquil, Durán y Samborondón. La lluvia de la tarde del 29 no dejó calles anegadas reportadas en Guayaquil."
+    },
+    {
+      "tipo": "marea",
+      "texto": "Sin aguaje. Pleamar de la noche estimada a las ~21:35, algo más baja que la de anoche (4,32 m). Precaución en la Av. Benjamín Rosales y en Entre Ríos cerca de esa hora."
     }
   ],
   "marea": {
-    "titulo": "Sin aguaje · pleamar de esta noche 4,32 m a las 20:45 (INOCAR)",
-    "altura": "4,32 m",
-    "texto": "pleamares en Guayaquil-río hoy, domingo 29 (INOCAR): 10:36 con 4,01 m y 20:45 con 4,32 m. La de la noche es la más alta del día y coincide con la lluvia prevista. Esta mañana hubo agua en la Av. Benjamín Rosales, la Av. 17 y Portete y Floresta 2. El lunes 30 y el martes 1 las pleamares siguen siendo nocturnas y altas.",
+    "titulo": "Sin aguaje · pleamar de esta noche estimada ~21:35 (~4,2 m)",
+    "altura": "~4,20 m",
+    "texto": "pleamares en Guayaquil-río hoy, lunes 30: estimadas a las ~11:20 y ~21:35, con alturas algo menores que la de anoche (4,32 m a las 20:45, INOCAR). No hay aguaje, pero el río Daule sigue desbordado en la Av. Benjamín Rosales y en Entre Ríos (SNGR, 29 nov 19:30), así que la marea de la noche aún puede dejar agua en esas zonas.",
     "horas": [
-      {
-        "dia": "Dom 29",
-        "hora": "10:36 y 20:45"
-      },
       {
         "dia": "Lun 30",
         "hora": "~11:20 y ~21:35"
@@ -35,9 +31,13 @@
       {
         "dia": "Mar 1",
         "hora": "~12:05 y ~22:25"
+      },
+      {
+        "dia": "Mié 2",
+        "hora": "~12:50 y ~23:15"
       }
     ],
-    "nota": "Horas y alturas del domingo 29: INOCAR (vía Metro Ecuador, 29 nov 06:36). Horas del lunes y martes estimadas (~) a partir del avance diario de la marea; no son datos oficiales. Ya no hay aguaje. El nivel observado puede ser mayor por lluvia y caudal del río. Evitar zonas bajas y esteros unas 2 h antes y después de la pleamar, sobre todo si llueve."
+    "nota": "Horas y altura de hoy estimadas (~) a partir de las pleamares oficiales del domingo 29 (INOCAR vía Metro Ecuador: 10:36 con 4,01 m y 20:45 con 4,32 m) y del avance diario de la marea; no son datos oficiales. Sin aguaje. El nivel observado puede ser mayor por lluvia y caudal del río. Evitar zonas bajas y esteros unas 2 h antes y después de la pleamar."
   },
   "puntos": [
     {
@@ -61,64 +61,34 @@
       "fecha": "29 nov, mañana"
     },
     {
-      "lat": -2.1915,
-      "lon": -79.8795,
-      "lugar": "Av. Malecón Simón Bolívar (centro)",
-      "canton": "Guayaquil",
-      "nivel": "alto",
-      "detalle": "Amaneció con agua sobre parte de la calzada; taxis y buses atravesaban tramos inundados y el acceso al parqueadero del Malecón quedó afectado (ubicación aproximada).",
-      "fuente": "Extra 09:59 y El Universo 10:52, 28 nov 2026",
-      "fecha": "28 nov, mañana"
-    },
-    {
-      "lat": -2.187,
-      "lon": -79.881,
-      "lugar": "Loja y Panamá",
-      "canton": "Guayaquil",
-      "nivel": "acumulacion",
-      "detalle": "Acumulación de agua con la marea alta; no se informó la altura (ubicación aproximada).",
-      "fuente": "El Universo, 28 nov 2026, 10:52",
-      "fecha": "28 nov, mañana"
-    },
-    {
-      "lat": -2.2005,
-      "lon": -79.9035,
-      "lugar": "10 de Agosto y la Décima",
-      "canton": "Guayaquil",
-      "nivel": "acumulacion",
-      "detalle": "Presencia de agua con la marea alta la mañana del 28; no se informó la altura (ubicación aproximada).",
-      "fuente": "El Universo 10:52, 28 nov 2026",
-      "fecha": "28 nov, mañana"
-    },
-    {
       "lat": -2.145,
       "lon": -79.89,
       "lugar": "Av. Benjamín Rosales, frente a la Terminal Terrestre",
       "canton": "Guayaquil",
-      "nivel": "acumulacion",
-      "detalle": "28 nov en la mañana, estancamiento de agua; 29 nov en la mañana, calle anegada otra vez con la marea alta, según videos de ciudadanos; no se informó la altura (ubicación aproximada).",
-      "fuente": "El Universo 10:52, 28 nov; Metro Ecuador 06:36, 29 nov 2026",
-      "fecha": "29 nov, mañana"
+      "nivel": "alto",
+      "detalle": "29 nov en la mañana, calle anegada con la marea alta, según videos de ciudadanos. La SNGR reporta el río Daule desbordado en este sector (corte 29 nov, 19:30) (ubicación aproximada).",
+      "fuente": "Metro Ecuador 06:36, 29 nov; SNGR (Teleamazonas, 29 nov 20:47)",
+      "fecha": "29 nov, noche"
     },
     {
-      "lat": -2.235,
-      "lon": -79.915,
-      "lugar": "Isla Trinitaria",
-      "canton": "Guayaquil",
-      "nivel": "acumulacion",
-      "detalle": "Acumulación de agua con la marea alta; no se informó la altura (ubicación aproximada).",
-      "fuente": "El Universo, 28 nov 2026, 10:52",
-      "fecha": "28 nov, mañana"
-    },
-    {
-      "lat": -2.14,
-      "lon": -79.866,
-      "lugar": "La Puntilla: urbanizaciones de la Av. Samborondón",
+      "lat": -2.1355,
+      "lon": -79.863,
+      "lugar": "Ciudadela Entre Ríos (La Puntilla)",
       "canton": "Samborondón",
       "nivel": "acumulacion",
-      "detalle": "28 nov en la mañana: agua en jardines, patios y calles internas de urbanizaciones con la marea. No se nombraron ciudadelas (ubicación aproximada).",
-      "fuente": "El Universo 10:52, 28 nov 2026",
-      "fecha": "28 nov, mañana"
+      "detalle": "La SNGR reporta el río Daule desbordado en la ciudadela; no se informó la altura del agua (ubicación aproximada).",
+      "fuente": "SNGR, corte 29 nov 19:30 (Teleamazonas, 29 nov 20:47)",
+      "fecha": "29 nov, noche"
+    },
+    {
+      "lat": -2.21,
+      "lon": -79.77,
+      "lugar": "Recintos Ataulfo y La Ensenada (zona rural)",
+      "canton": "Durán",
+      "nivel": "acumulacion",
+      "detalle": "Esteros Cantagallo (recinto Ataulfo) y La Mona (recinto La Ensenada) desbordados; la SNGR no da la ubicación exacta (ubicación aproximada de la zona rural).",
+      "fuente": "SNGR, corte 29 nov 19:30 (Teleamazonas, 29 nov 20:47)",
+      "fecha": "29 nov, noche"
     }
   ],
   "recurrentes": [
@@ -135,8 +105,8 @@
       "lon": -79.863,
       "lugar": "Entre Ríos (La Puntilla)",
       "canton": "Samborondón",
-      "detalle": "Punto de anegación recurrente. Último reporte: anegaciones en varias vías con la pleamar de 4,42 m de la mañana del 24 nov. Antes, volvió a anegarse; no se distinguían veredas ni calzadas (27 oct).",
-      "fuente": "Última Hora Ecuador (El Comercio, 24 nov); Municipio de Samborondón (Diario Extra, 27 oct)"
+      "detalle": "Punto de anegación recurrente. Último reporte: la SNGR reporta el río Daule desbordado en la ciudadela (29 nov, 19:30). Antes, anegaciones en varias vías con la pleamar de 4,42 m (24 nov) y calles sin distinguir veredas ni calzadas (27 oct).",
+      "fuente": "SNGR (Teleamazonas, 29 nov); Última Hora Ecuador (El Comercio, 24 nov); Municipio de Samborondón (Diario Extra, 27 oct)"
     },
     {
       "lat": -2.129,
@@ -243,5 +213,5 @@
       "fuente": "El Universo, 9 nov"
     }
   ],
-  "fuentes": "INOCAR (pleamares del 29 nov vía Metro Ecuador), INAMHI (pronóstico del 29 nov vía El Comercio y Metro Ecuador), Metro Ecuador/Amaru y El Universo (lluvias de la tarde del 29 nov), Metro Ecuador (calles con agua por la marea, 29 nov 06:36), El Universo (28 nov), SNGR (29 nov) y estimación de horas de pleamar del 30 nov y 1 dic"
+  "fuentes": "SNGR (corte 29 nov 19:30 vía Teleamazonas), INAMHI (pronóstico del 30 nov vía El Universo), INOCAR (pleamares del 29 nov vía Metro Ecuador) y estimación de horas de pleamar del 30 nov al 2 dic, Metro Ecuador y El Universo (lluvias y marea del 29 nov)"
 }
