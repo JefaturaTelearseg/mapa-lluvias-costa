@@ -1,47 +1,43 @@
 {
-  "actualizado": "2026-11-30T18:15:00-05:00",
-  "actualizado_texto": "lunes 30 nov 2026, 18:15",
+  "actualizado": "2026-12-01T06:10:00-05:00",
+  "actualizado_texto": "martes 1 dic 2026, 06:10",
   "alertas": [
     {
       "tipo": "inundacion",
-      "texto": "SNGR (30 nov, 07:00): sigue desbordado el río Daule en Guayaquil y en Samborondón (el corte de anoche lo ubicaba en la Av. Benjamín Rosales, frente a la Terminal, y en Entre Ríos, La Puntilla)."
+      "texto": "SNGR (último corte, 30 nov 07:00): sigue desbordado el río Daule en Guayaquil (Av. Benjamín Rosales, frente a la Terminal) y en Samborondón (Entre Ríos, La Puntilla)."
     },
     {
       "tipo": "aviso",
-      "texto": "Durán: siguen desbordados los esteros Cantagallo (recinto Ataulfo) y La Mona (recinto La Ensenada). Hoy no se reportaron calles anegadas en Durán, Guayaquil ni Samborondón."
+      "texto": "Durán: siguen desbordados los esteros Cantagallo (recinto Ataulfo) y La Mona (recinto La Ensenada). Desde ayer en la mañana no se reportaron calles anegadas nuevas en Durán, Guayaquil ni Samborondón."
     },
     {
       "tipo": "aviso",
-      "texto": "INAMHI, esta noche (19:00) a mañana 1 dic (07:00): lluvia leve en Guayaquil, Durán y Samborondón. Hoy hubo un choque por calzada mojada en la Perimetral (sentido norte-sur)."
-    },
-    {
-      "tipo": "via",
-      "texto": "Av. Juan Tanca Marengo cerrada en sentido vía a Daule hasta las 22:00 por obras del paso elevado; alterna por la Av. 26 NO y la Rodríguez Chávez (ATM)."
+      "texto": "INAMHI, hoy 1 dic (07:00–19:00): lluvia moderada en Guayaquil, Durán y Samborondón, más intensa al final de la tarde."
     },
     {
       "tipo": "marea",
-      "texto": "Sin aguaje. Pleamar de hoy: 3,95 m a las 11:32; la siguiente cerca de la medianoche (~23:55). Precaución en la Av. Benjamín Rosales y Entre Ríos a esa hora."
+      "texto": "Sin aguaje. Pleamar de hoy ~12:40 (estimada, hasta ~4 m según INOCAR). Precaución en la Av. Benjamín Rosales y Entre Ríos cerca de esa hora."
     }
   ],
   "marea": {
-    "titulo": "Sin aguaje · pleamar de hoy 3,95 m (11:32); la de la noche, ~23:55",
-    "altura": "3,95 m",
-    "texto": "pleamar en Guayaquil-río hoy, lunes 30: 3,95 m a las 11:32 (bajamar 0,77 m a las 06:20). La siguiente se estima cerca de la medianoche (~23:55). INOCAR anunció pleamares de hasta unos 4 m hoy y mañana, 1 dic. No hay aguaje, pero la SNGR mantiene el río Daule desbordado en Guayaquil y Samborondón (corte 30 nov 07:00).",
+    "titulo": "Sin aguaje · pleamar de hoy ~12:40, hasta ~4 m",
+    "altura": "~3,90 m",
+    "texto": "pleamar en Guayaquil-río hoy, martes 1: cerca de las 00:15 (ya pasó) y ~12:40, con altura estimada de unos 3,90 m; INOCAR anunció pleamares de hasta unos 4 m el 30 nov y 1 dic (ayer, 3,95 m a las 11:32). Bajamares ~06:55 y ~19:15. No hay aguaje. INOCAR prevé además mar moderado a agitado del 1 al 3 dic (olas de 0,60 a 1,40 m en Santa Elena y Guayas). La SNGR mantiene el río Daule desbordado en Guayaquil y Samborondón (corte 30 nov 07:00).",
     "horas": [
       {
-        "dia": "Lun 30",
-        "hora": "11:32 y ~23:55"
-      },
-      {
         "dia": "Mar 1",
-        "hora": "~12:20"
+        "hora": "~00:15 y ~12:40"
       },
       {
         "dia": "Mié 2",
-        "hora": "~13:05"
+        "hora": "~01:15 y ~13:45"
+      },
+      {
+        "dia": "Jue 3",
+        "hora": "~02:15 y ~14:50"
       }
     ],
-    "nota": "Hora y altura de la pleamar de hoy (11:32, 3,95 m) y bajamar (06:20, 0,77 m) según El Universo (30 nov, 07:24); alerta INOCAR de pleamar de hasta 4 m el 30 nov y 1 dic (Vistazo, 29 nov). Horas con ~ estimadas por el avance diario de la marea; no son datos oficiales. Sin aguaje. El nivel observado puede ser mayor por lluvia y caudal del río. Evitar zonas bajas y esteros unas 2 h antes y después de la pleamar."
+    "nota": "Horas con ~ estimadas a partir de una tabla de mareas no oficial (tablademareas.com) y del avance diario de la marea; no son datos oficiales del INOCAR. Altura de hoy estimada con la pleamar oficial de ayer (3,95 m a las 11:32, El Universo 30 nov) y la alerta INOCAR de pleamar de hasta 4 m el 30 nov y 1 dic (Vistazo, 29 nov). Oleaje: INOCAR (El Universo y El Comercio, 30 nov). Sin aguaje. El nivel observado puede ser mayor por lluvia y caudal del río. Evitar zonas bajas y esteros unas 2 h antes y después de la pleamar."
   },
   "puntos": [
     {
@@ -50,7 +46,7 @@
       "lugar": "Av. Benjamín Rosales, frente a la Terminal Terrestre",
       "canton": "Guayaquil",
       "nivel": "acumulacion",
-      "detalle": "La SNGR mantiene el río Daule desbordado en Guayaquil (corte 30 nov 07:00); el corte del 29 nov 19:30 lo ubicaba en este sector, donde la calle se anegó con la marea alta el 29. Hoy no se reportó la altura del agua (ubicación aproximada).",
+      "detalle": "La SNGR mantiene el río Daule desbordado en Guayaquil (corte 30 nov 07:00); el corte del 29 nov 19:30 lo ubicaba en este sector, donde la calle se anegó con la marea alta el 29. No se reportó la altura del agua (ubicación aproximada). Sin reportes nuevos desde entonces.",
       "fuente": "SNGR (Teleamazonas, 30 nov 09:32; 29 nov 20:47)",
       "fecha": "30 nov, mañana"
     },
@@ -60,7 +56,7 @@
       "lugar": "Ciudadela Entre Ríos (La Puntilla)",
       "canton": "Samborondón",
       "nivel": "acumulacion",
-      "detalle": "La SNGR mantiene el río Daule desbordado en Samborondón (corte 30 nov 07:00); el corte del 29 nov lo ubicaba en esta ciudadela. No se informó la altura del agua (ubicación aproximada).",
+      "detalle": "La SNGR mantiene el río Daule desbordado en Samborondón (corte 30 nov 07:00); el corte del 29 nov lo ubicaba en esta ciudadela. No se informó la altura del agua (ubicación aproximada). Sin reportes nuevos desde entonces.",
       "fuente": "SNGR (Teleamazonas, 30 nov 09:32; 29 nov 20:47)",
       "fecha": "30 nov, mañana"
     },
@@ -70,7 +66,7 @@
       "lugar": "Recintos Ataulfo y La Ensenada (zona rural)",
       "canton": "Durán",
       "nivel": "acumulacion",
-      "detalle": "Esteros Cantagallo (recinto Ataulfo) y La Mona (recinto La Ensenada) siguen desbordados; la SNGR no da la ubicación exacta (ubicación aproximada de la zona rural).",
+      "detalle": "Esteros Cantagallo (recinto Ataulfo) y La Mona (recinto La Ensenada) siguen desbordados; la SNGR no da la ubicación exacta (ubicación aproximada de la zona rural). Sin reportes nuevos desde entonces.",
       "fuente": "SNGR, corte 30 nov 07:00 (Teleamazonas, 30 nov 09:32)",
       "fecha": "30 nov, mañana"
     }
@@ -197,5 +193,5 @@
       "fuente": "El Universo, 9 nov"
     }
   ],
-  "fuentes": "SNGR (corte 30 nov 07:00 vía Teleamazonas y Radiocentro), INAMHI (pronóstico 30 nov 19:00 – 1 dic 07:00 vía El Universo), INOCAR (pleamar del 30 nov vía El Universo; alerta de pleamar vía Vistazo) y estimación de horas de pleamar, ATM (cierre de la Av. Juan Tanca Marengo vía El Universo, 30 nov), Teleamazonas (Perimetral, 30 nov)"
+  "fuentes": "SNGR (último corte publicado, 30 nov 07:00, vía Teleamazonas y Radiocentro), INAMHI (pronóstico 1 dic 07:00–19:00 vía Metro Ecuador), INOCAR (pleamar del 30 nov vía El Universo; alerta de pleamar vía Vistazo; oleaje 1–3 dic vía El Universo) y tabla de mareas no oficial (horas estimadas)"
 }

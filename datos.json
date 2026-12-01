@@ -1,47 +1,47 @@
 {
-  "actualizado": "2026-11-30T18:15:00-05:00",
-  "actualizado_texto": "lunes 30 nov 2026, 18:15",
+  "actualizado": "2026-12-01T06:10:00-05:00",
+  "actualizado_texto": "martes 1 dic 2026, 06:10",
   "alertas": [
     {
+      "tipo": "aviso",
+      "texto": "INAMHI, hoy 1 dic (07:00–19:00), lo más intenso al final de la tarde: lluvia fuerte en Machala, El Guabo y Santa Rosa; moderada en Huaquillas, Guayaquil, Durán, Samborondón, Milagro, Naranjal, Yaguachi, Playas, todo Los Ríos y Santo Domingo; leve en Arenillas, Pasaje, Portoviejo, Manta y Jipijapa."
+    },
+    {
       "tipo": "desborde",
-      "texto": "SNGR (30 nov, 07:00): 28 ríos y esteros desbordados, 16 en Guayas y 12 en Los Ríos. Siguen el río Daule en Guayaquil, Samborondón, Santa Lucía, Colimes y Balzar; en Durán, esteros Cantagallo y La Mona; río Milagro en Milagro."
+      "texto": "SNGR (último corte publicado, 30 nov 07:00): 28 ríos y esteros desbordados en Guayas y Los Ríos. Siguen el río Daule en Guayaquil, Samborondón, Santa Lucía, Colimes y Balzar; en Durán, esteros Cantagallo y La Mona; río Milagro en Milagro; río Chilintomo junto a la vía E-25 en Babahoyo."
     },
     {
       "tipo": "inundacion",
-      "texto": "Santa Lucía: el río Daule inundó el malecón y una decena de barrios (San Javier, Morochal, Playa La Gabarra); más de 200 evacuados. En Daule, el río Pula cubrió la vía de ingreso al recinto Yurima. Machala amaneció hoy con calles anegadas en varios sectores."
-    },
-    {
-      "tipo": "aviso",
-      "texto": "INAMHI, esta noche (19:00) a mañana 1 dic (07:00): lluvia fuerte en Machala, Santa Rosa, Arenillas y Huaquillas; moderada en Naranjal, Balao, Tenguel, Milagro, Yaguachi, El Triunfo, Los Ríos, Santo Domingo y Santa Elena; leve en Guayaquil, Durán y Samborondón."
+      "texto": "Santa Lucía con el malecón y barrios anegados por el río Daule (30 nov) y Machala con calles con agua (30 nov). Hoy siguen las clases virtuales en Babahoyo, Ventanas y Milagro por las lluvias; el resto de Los Ríos y Santo Domingo vuelve a clases presenciales."
     },
     {
       "tipo": "via",
-      "texto": "MTOP/COE (último corte, 29 nov 11:15): vía Alóag–Santo Domingo cerrada en el km 83 y Babahoyo–Jujan cerrada para livianos (alterna por Cruce de Chilintomo). Hoy hubo un choque por calzada mojada en la Perimetral de Guayaquil."
+      "texto": "Babahoyo–Jujan: el río Chilintomo sigue desbordado junto a la E-25 (último reporte MTOP, 29 nov: cerrada para livianos, alterna por Cruce de Chilintomo). Alóag–Santo Domingo: último reporte con cierre en el km 82–83 (28–29 nov)."
     },
     {
       "tipo": "marea",
-      "texto": "Sin aguaje. Pleamar de hoy en Guayaquil-río: 3,95 m a las 11:32; la siguiente, cerca de la medianoche (~23:55). INOCAR prevé pleamares de hasta 4 m hoy y mañana."
+      "texto": "Sin aguaje. Pleamar de hoy en Guayaquil-río ~12:40 (estimada, hasta ~4 m según INOCAR). Mar moderado a agitado del 1 al 3 dic: olas de hasta 1,40 m en Santa Elena y Guayas y corrientes de resaca."
     }
   ],
   "marea": {
-    "titulo": "Sin aguaje · pleamar de hoy 3,95 m (11:32); la de la noche, ~23:55",
-    "altura": "3,95 m",
-    "texto": "pleamar en Guayaquil-río hoy, lunes 30: 3,95 m a las 11:32 (bajamar 0,77 m a las 06:20). La siguiente se estima cerca de la medianoche (~23:55). INOCAR anunció pleamares de hasta unos 4 m hoy y mañana, 1 dic. No hay aguaje, pero la SNGR mantiene el río Daule desbordado en Guayaquil y Samborondón (corte 30 nov 07:00).",
+    "titulo": "Sin aguaje · pleamar de hoy ~12:40, hasta ~4 m",
+    "altura": "~3,90 m",
+    "texto": "pleamar en Guayaquil-río hoy, martes 1: cerca de las 00:15 (ya pasó) y ~12:40, con altura estimada de unos 3,90 m; INOCAR anunció pleamares de hasta unos 4 m el 30 nov y 1 dic (ayer, 3,95 m a las 11:32). Bajamares ~06:55 y ~19:15. No hay aguaje. INOCAR prevé además mar moderado a agitado del 1 al 3 dic (olas de 0,60 a 1,40 m en Santa Elena y Guayas). La SNGR mantiene el río Daule desbordado en Guayaquil y Samborondón (corte 30 nov 07:00).",
     "horas": [
       {
-        "dia": "Lun 30",
-        "hora": "11:32 y ~23:55"
-      },
-      {
         "dia": "Mar 1",
-        "hora": "~12:20"
+        "hora": "~00:15 y ~12:40"
       },
       {
         "dia": "Mié 2",
-        "hora": "~13:05"
+        "hora": "~01:15 y ~13:45"
+      },
+      {
+        "dia": "Jue 3",
+        "hora": "~02:15 y ~14:50"
       }
     ],
-    "nota": "Hora y altura de la pleamar de hoy (11:32, 3,95 m) y bajamar (06:20, 0,77 m) según El Universo (30 nov, 07:24); alerta INOCAR de pleamar de hasta 4 m el 30 nov y 1 dic (Vistazo, 29 nov). Horas con ~ estimadas por el avance diario de la marea; no son datos oficiales. Sin aguaje. El nivel observado puede ser mayor por lluvia y caudal del río. Evitar zonas bajas y esteros unas 2 h antes y después de la pleamar.",
+    "nota": "Horas con ~ estimadas a partir de una tabla de mareas no oficial (tablademareas.com) y del avance diario de la marea; no son datos oficiales del INOCAR. Altura de hoy estimada con la pleamar oficial de ayer (3,95 m a las 11:32, El Universo 30 nov) y la alerta INOCAR de pleamar de hasta 4 m el 30 nov y 1 dic (Vistazo, 29 nov). Oleaje: INOCAR (El Universo y El Comercio, 30 nov). Sin aguaje. El nivel observado puede ser mayor por lluvia y caudal del río. Evitar zonas bajas y esteros unas 2 h antes y después de la pleamar.",
     "zonas": [
       {
         "lat": -2.23,
@@ -74,7 +74,7 @@
         "titulo": "Puerto Bolívar y costa de El Oro"
       }
     ],
-    "zonas_texto": "Zona baja o cercana a esteros. No hay aguaje, pero el río Daule sigue desbordado en Guayaquil y Samborondón (SNGR, 30 nov): precaución en la Av. Benjamín Rosales, Entre Ríos (La Puntilla), el sur de Guayaquil y las riberas de Samborondón y Durán cerca de la pleamar (~23:55 hoy y ~12:20 mañana)."
+    "zonas_texto": "Zona baja o cercana a esteros. No hay aguaje, pero el río Daule sigue desbordado en Guayaquil y Samborondón (SNGR, 30 nov): precaución en la Av. Benjamín Rosales, Entre Ríos (La Puntilla), el sur de Guayaquil y las riberas de Samborondón y Durán cerca de la pleamar (~12:40 hoy y ~13:45 mañana)."
   },
   "tramos": [
     {
@@ -82,40 +82,40 @@
       "riesgo": "alto",
       "nombre": "Troncal Sur: Durán – Machala – Arenillas",
       "clientes": "AQ1 y Biomar",
-      "situacion": "INAMHI (noche del 30 al 1 dic, 19:00–07:00): lluvia fuerte en Machala, Santa Rosa, Arenillas y Huaquillas; moderada en El Guabo, Naranjal, Balao, Tenguel, El Triunfo, Milagro y Yaguachi. Machala amaneció hoy con calles anegadas en varios sectores (Machala Móvil, 30 nov). SNGR (30 nov, 07:00): río Milagro desbordado en Milagro (con clases virtuales); río Los Amarillos en Jujan; en Durán, esteros Cantagallo y La Mona. Sin cierres reportados en la Troncal (MTOP, 29 nov 11:15).",
-      "recomendacion": "Salir y circular con precaución, sobre todo esta noche entre Machala, Santa Rosa, Arenillas y Huaquillas por la lluvia fuerte prevista; reducir la velocidad entre Durán, Taura, Naranjal, Balao y Tenguel, evitar el centro de Milagro y no cruzar tramos con agua."
+      "situacion": "INAMHI hoy (07:00–19:00, más intensa al final de la tarde): lluvia fuerte en Machala, El Guabo y Santa Rosa; moderada en Huaquillas, Naranjal, Milagro, Yaguachi y Durán; leve en Arenillas y Pasaje. Machala tuvo calles anegadas en varios sectores el 30 nov. SNGR (30 nov, 07:00): río Milagro desbordado en Milagro (hoy, clases virtuales en escuelas fiscales); río Los Amarillos en Jujan; en Durán, esteros Cantagallo y La Mona. Sin cierres reportados en la Troncal.",
+      "recomendacion": "Salir y circular con precaución, sobre todo desde la tarde entre El Guabo, Machala y Santa Rosa por la lluvia fuerte prevista; reducir la velocidad entre Durán, Taura, Naranjal, Balao y Tenguel, evitar el centro de Milagro y no cruzar tramos con agua."
     },
     {
       "id": "urb",
       "riesgo": "medio",
       "nombre": "Guayaquil, Samborondón y Durán",
       "clientes": "AQ1 y Biomar",
-      "situacion": "SNGR (30 nov, 07:00): río Daule desbordado en Guayaquil (ayer, en la Av. Benjamín Rosales frente a la Terminal) y en Samborondón (ayer, en Entre Ríos, La Puntilla); en Durán, esteros Cantagallo (recinto Ataulfo) y La Mona (recinto La Ensenada). Hoy hubo lluvia intensa en la madrugada y lloviznas en la mañana, sin calles anegadas reportadas en los tres cantones; choque por calzada mojada en la Perimetral. INAMHI: lluvia leve esta noche en Guayaquil, Durán y Samborondón. Pleamar de 3,95 m a las 11:32; la siguiente ~23:55. Av. Juan Tanca Marengo cerrada hacia la vía a Daule hasta las 22:00 por obras.",
-      "recomendacion": "Salir y circular con precaución; reducir la velocidad con la calzada mojada en la Perimetral, evitar la Av. Benjamín Rosales frente a la Terminal y Entre Ríos en Samborondón cerca de la pleamar, y en Durán no cruzar los caminos con agua de los recintos Ataulfo y La Ensenada."
+      "situacion": "SNGR (30 nov, 07:00): río Daule desbordado en Guayaquil (Av. Benjamín Rosales, frente a la Terminal) y en Samborondón (Entre Ríos, La Puntilla); en Durán, esteros Cantagallo (recinto Ataulfo) y La Mona (recinto La Ensenada). No se reportaron calles anegadas nuevas en Guayaquil, Samborondón ni Durán desde ayer en la mañana. INAMHI hoy: lluvia moderada en los tres cantones, más intensa al final de la tarde. Pleamar ~12:40 (estimada, hasta ~4 m).",
+      "recomendacion": "Salir y circular con precaución; reducir la velocidad si llueve en la tarde, evitar la Av. Benjamín Rosales frente a la Terminal y Entre Ríos en Samborondón cerca de la pleamar del mediodía, y en Durán no cruzar los caminos con agua de los recintos Ataulfo y La Ensenada."
     },
     {
       "id": "costa",
       "riesgo": "bajo",
       "nombre": "Vía a la Costa y Ruta del Spondylus",
       "clientes": "Biomar (AQ1 hasta Chongón y Cerecita)",
-      "situacion": "Sin reportes de calzada con agua en la Vía a la Costa ni en Santa Elena; la SNGR (30 nov, 07:00) no lista desbordes en Santa Elena. INAMHI (noche del 30 al 1 dic): lluvia moderada en Santa Elena; leve en La Libertad y Playas.",
-      "recomendacion": "Salir y circular con precaución en la Vía a la Costa, Playas, Posorja y la Ruta del Spondylus; reducir la velocidad si llueve esta noche y no cruzar tramos con agua."
+      "situacion": "Sin reportes de calzada con agua en la Vía a la Costa ni en Santa Elena; la SNGR (30 nov, 07:00) no lista desbordes en Santa Elena. INAMHI hoy: lluvia moderada en Playas; Santa Elena no aparece en el pronóstico. INOCAR: mar moderado a agitado del 1 al 3 dic, olas de 0,60 a 1,40 m en Santa Elena y Guayas, con corrientes de resaca.",
+      "recomendacion": "Salir y circular con precaución en la Vía a la Costa, Playas, Posorja y la Ruta del Spondylus; reducir la velocidad si llueve en la tarde y con precaución en tramos junto al mar por el oleaje."
     },
     {
       "id": "manabi",
       "riesgo": "bajo",
       "nombre": "Guayaquil – Manabí hasta Pedernales",
       "clientes": "AQ1 y Biomar",
-      "situacion": "La SNGR (30 nov, 07:00) no lista desbordes en Manabí y el MTOP (29 nov, 11:15) no reporta vías cerradas en la provincia. INAMHI (noche del 30 al 1 dic): lluvia moderada en El Carmen, Olmedo, Paján, Pichincha y Santa Ana; leve en Jipijapa, Portoviejo, Chone, San Vicente, Sucre, Jama y Pedernales.",
-      "recomendacion": "Salir y circular con precaución; reducir la velocidad en Rocafuerte–Tosagua, Canuto–Calceta y San Vicente–Chone, donde hubo socavones y deslizamientos en días pasados, y no cruzar quebradas ni tramos con agua."
+      "situacion": "La SNGR (30 nov, 07:00) no lista desbordes en Manabí. INAMHI hoy: lluvia moderada en El Carmen, Bolívar, Olmedo, Paján, Pichincha y Santa Ana; leve en Portoviejo, Manta, Montecristi, Jipijapa y Chone. Último reporte vial (ECU 911, 28 nov): San Vicente–Chone cerrada en el sector Salinas por deslizamiento; socavones en Rocafuerte–Tosagua y Canuto–Calceta. INOCAR: olas de hasta 1,30 m en Manabí.",
+      "recomendacion": "Salir y circular con precaución; evitar San Vicente–Chone (sector Salinas) hasta confirmar su reapertura, reducir la velocidad en Rocafuerte–Tosagua y Canuto–Calceta y no cruzar quebradas ni tramos con agua."
     },
     {
       "id": "quevedo",
       "riesgo": "alto",
       "nombre": "Guayaquil – Quevedo – Santo Domingo",
       "clientes": "AQ1",
-      "situacion": "SNGR (30 nov, 07:00): río Daule desbordado en Santa Lucía, Colimes y Balzar; ríos Puca y Congo en Balzar; Pula y Guabito en Palestina; Salitre, Vinces y Pula en Salitre; en Los Ríos, desbordes en Babahoyo, Montalvo, Urdaneta y Vinces. En Santa Lucía el agua cubrió el malecón y una decena de barrios, con más de 200 evacuados (Extra, 30 nov). MTOP/COE (29 nov, 11:15): Alóag–Santo Domingo cerrada en el km 83; Babahoyo–Jujan solo para pesados. INAMHI esta noche: lluvia moderada en Los Ríos y Santo Domingo. Clases virtuales en Los Ríos y Santo Domingo.",
-      "recomendacion": "Salir y circular con precaución; evitar la vía Alóag–Santo Domingo (livianos por Alóag–Alluriquín–Tinalandia, pesados por La Concordia–Calacalí), prever demoras entre Daule, Santa Lucía, Palestina, Balzar y Quevedo y no cruzar tramos con agua."
+      "situacion": "SNGR (30 nov, 07:00): río Daule desbordado en Santa Lucía, Colimes y Balzar; ríos Puca y Congo en Balzar; Pula y Guabito en Palestina; Salitre, Vinces y Pula en Salitre; en Los Ríos, desbordes en Babahoyo, Montalvo, Urdaneta y Vinces. Santa Lucía con malecón y barrios anegados (30 nov). INAMHI hoy: lluvia moderada en todo Los Ríos y Santo Domingo, y en Balzar y El Empalme. Últimos reportes viales: Alóag–Santo Domingo cerrada en el km 82–83 y Quevedo–El Empalme cerrada en el km 19 por hundimiento (ECU 911, 28 nov; MTOP, 29 nov). Hoy, clases virtuales en Babahoyo y Ventanas.",
+      "recomendacion": "Salir y circular con precaución; evitar la vía Alóag–Santo Domingo (livianos por Alóag–Alluriquín–Tinalandia, pesados por La Concordia–Calacalí) y confirmar el paso en Quevedo–El Empalme; prever demoras entre Daule, Santa Lucía, Palestina, Balzar y Quevedo y no cruzar tramos con agua."
     }
   ],
   "desbordes": [
@@ -244,7 +244,7 @@
       "lat": -2.165,
       "lon": -79.828,
       "lugar": "El Recreo (Durán)",
-      "detalle": "Hoy, 30 nov, sin calles anegadas reportadas en Durán; la SNGR solo reporta desbordados los esteros Cantagallo y La Mona en la zona rural. Último reporte con calles anegadas en El Recreo: segunda etapa bajo el agua tras la tormenta del 13 nov (ubicación aproximada).",
+      "detalle": "Sin calles anegadas reportadas en Durán desde el 30 nov; la SNGR solo reporta desbordados los esteros Cantagallo y La Mona en la zona rural. Último reporte con calles anegadas en El Recreo: segunda etapa bajo el agua tras la tormenta del 13 nov (ubicación aproximada).",
       "fuente": "SNGR (Teleamazonas, 30 nov); última lluvia fuerte reportada (Radiocentro, 13 nov)"
     },
     {
@@ -265,32 +265,25 @@
       "lat": -2.13,
       "lon": -79.595,
       "lugar": "Calles de Milagro (Milagro)",
-      "detalle": "Noche del 29 nov: desde las 18:30 la lluvia, la marea y el río Milagro desbordado anegaron calles, con agua sobre las veredas en algunos tramos; hoy, clases virtuales (ubicación de la ciudad).",
-      "fuente": "ECU 911 (El Universo 21:39, 29 nov); Vistazo, 29 nov"
+      "detalle": "Río Milagro desbordado (SNGR, 30 nov 07:00); la noche del 29 nov la lluvia y la marea anegaron calles. Hoy, 1 dic, las escuelas fiscales siguen en clases virtuales (ubicación de la ciudad).",
+      "fuente": "SNGR (Teleamazonas, 30 nov); Ministerio de Educación (Teleamazonas 20:32, 30 nov)"
     },
     {
       "lat": -1.86,
       "lon": -79.52,
       "lugar": "Babahoyo (Babahoyo)",
-      "detalle": "Ríos San Pablo, Chilintomo y Babahoyo desbordados (SNGR, 30 nov); calles con agua en días pasados y vía Babahoyo–Jujan solo para pesados (ubicación aproximada).",
-      "fuente": "SNGR (Teleamazonas, 30 nov); MTOP/COE (Metro Ecuador, 29 nov)"
+      "detalle": "Ríos San Pablo, Chilintomo y Babahoyo desbordados (SNGR, 30 nov); hoy, 1 dic, siguen las clases virtuales en el cantón (ubicación aproximada).",
+      "fuente": "SNGR (Teleamazonas, 30 nov); Ministerio de Educación (Teleamazonas, 30 nov)"
     }
   ],
   "vias": [
     {
-      "lat": -0.32,
-      "lon": -78.95,
-      "lugar": "Km 83, vía Alóag–Santo Domingo (Mejía/Santo Domingo)",
-      "detalle": "29 nov: cerrada en el km 83, tramo Unión del Toachi–Santo Domingo, por inestabilidad del talud. Alterna livianos: Alóag–Alluriquín–La Magdalena–Tinalandia; pesados: Santo Domingo–La Concordia–Puerto Quito–Calacalí–Quito (ubicación aproximada).",
-      "fuente": "MTOP/COE, corte 29 nov 11:15 (Metro Ecuador)"
-    },
-    {
       "lat": -1.88,
       "lon": -79.53,
-      "lugar": "Vía Babahoyo–Jujan (Babahoyo)",
-      "detalle": "29 nov: habilitada solo para pesados, cerrada para livianos. Alterna livianos: Babahoyo–Cruce de Chilintomo–Pueblo Nuevo–Simón Bolívar–Jujan; pesados: Babahoyo–Cruce de Chilintomo–Las Mercedes–Jujan (ubicación aproximada).",
-      "fuente": "MTOP/COE, corte 29 nov 11:15 (Metro Ecuador)"
+      "lugar": "Vía Babahoyo–Jujan, E-25 (Babahoyo)",
+      "detalle": "El río Chilintomo sigue desbordado junto a la E-25, parroquia Dr. Camilo Ponce (SNGR, 30 nov). Último reporte MTOP (29 nov): solo pesados; livianos por Babahoyo–Cruce de Chilintomo–Pueblo Nuevo–Simón Bolívar–Jujan (ubicación aproximada).",
+      "fuente": "SNGR, corte 30 nov 07:00 (Teleamazonas, 30 nov); MTOP/COE, 29 nov (Metro Ecuador)"
     }
   ],
-  "fuentes": "SNGR (corte 30 nov 07:00 vía Teleamazonas y Radiocentro), INAMHI (pronóstico 30 nov 19:00 – 1 dic 07:00 vía El Universo, Metro Ecuador y Primicias), INOCAR (pleamar del 30 nov vía El Universo; alerta de pleamar vía Vistazo), MTOP/COE Nacional (vías, corte 29 nov 11:15, vía Metro Ecuador), Bomberos de Santa Lucía (Extra, 30 nov), Machala Móvil (30 nov), ECU 911 (Milagro, 29 nov), Teleamazonas (Perimetral, 30 nov)"
+  "fuentes": "SNGR (último corte publicado, 30 nov 07:00, vía Teleamazonas y Radiocentro), INAMHI (pronóstico 1 dic 07:00–19:00 vía Metro Ecuador y Primicias, 30 nov), INOCAR (oleaje 1–3 dic vía El Universo y El Comercio; pleamar del 30 nov vía El Universo; alerta de pleamar vía Vistazo), tabla de mareas no oficial (horas estimadas), MTOP/COE (29 nov, Metro Ecuador) y ECU 911 (vías, 28 nov, El Universo), Ministerio de Educación (clases 1 dic, Teleamazonas), Bomberos de Santa Lucía (Extra, 30 nov), Machala Móvil (30 nov)"
 }
