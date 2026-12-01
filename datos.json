@@ -1,32 +1,32 @@
 {
-  "actualizado": "2026-12-01T06:10:00-05:00",
-  "actualizado_texto": "martes 1 dic 2026, 06:10",
+  "actualizado": "2026-12-01T18:10:00-05:00",
+  "actualizado_texto": "martes 1 dic 2026, 18:10",
   "alertas": [
     {
       "tipo": "aviso",
-      "texto": "INAMHI, hoy 1 dic (07:00–19:00), lo más intenso al final de la tarde: lluvia fuerte en Machala, El Guabo y Santa Rosa; moderada en Huaquillas, Guayaquil, Durán, Samborondón, Milagro, Naranjal, Yaguachi, Playas, todo Los Ríos y Santo Domingo; leve en Arenillas, Pasaje, Portoviejo, Manta y Jipijapa."
+      "texto": "INAMHI, esta noche y madrugada (19:00–07:00): lluvia fuerte en Naranjal, Balao, Tenguel, El Triunfo, El Guabo, Daule, Santa Lucía, Balzar, El Empalme, Buena Fe, Valencia, El Carmen y todo Santo Domingo; moderada en Guayaquil, Durán, Samborondón, Milagro, Machala, Santa Rosa, Babahoyo, Quevedo y Santa Elena. Alerta de lluvias en la Costa hasta el viernes 4 dic, 19:00."
     },
     {
       "tipo": "desborde",
-      "texto": "SNGR (último corte publicado, 30 nov 07:00): 28 ríos y esteros desbordados en Guayas y Los Ríos. Siguen el río Daule en Guayaquil, Samborondón, Santa Lucía, Colimes y Balzar; en Durán, esteros Cantagallo y La Mona; río Milagro en Milagro; río Chilintomo junto a la vía E-25 en Babahoyo."
+      "texto": "SNGR (corte 1 dic 07:00): 20 ríos y esteros desbordados, 14 en Guayas y 6 en Los Ríos. Río Daule en Balzar, Colimes y Santa Lucía (y en Guayaquil y Samborondón, corte 30 nov 23:00); en Durán, esteros Cantagallo y La Mona; río Milagro; río Chilintomo junto a la E-25 Jujan–Babahoyo; río Chindul en Pedernales."
     },
     {
       "tipo": "inundacion",
-      "texto": "Santa Lucía con el malecón y barrios anegados por el río Daule (30 nov) y Machala con calles con agua (30 nov). Hoy siguen las clases virtuales en Babahoyo, Ventanas y Milagro por las lluvias; el resto de Los Ríos y Santo Domingo vuelve a clases presenciales."
+      "texto": "Hoy, 1 dic, desde las 13:30: acumulación de agua en el norte de Guayaquil (vía a Daule km 5,5, Juan Tanca Marengo, Mapasingue, Av. del Bombero) y anegaciones iniciales en el sur (puente de la A, Cristo del Consuelo, 25 de Julio). Sin reportes de calles anegadas en Durán ni Samborondón."
     },
     {
       "tipo": "via",
-      "texto": "Babahoyo–Jujan: el río Chilintomo sigue desbordado junto a la E-25 (último reporte MTOP, 29 nov: cerrada para livianos, alterna por Cruce de Chilintomo). Alóag–Santo Domingo: último reporte con cierre en el km 82–83 (28–29 nov)."
+      "texto": "Vía E-25 Babahoyo–Jujan: el río Chilintomo sigue desbordado junto a la vía (SNGR, 1 dic). No hay reportes nuevos de cierres en la Troncal Sur ni en la Vía a la Costa."
     },
     {
       "tipo": "marea",
-      "texto": "Sin aguaje. Pleamar de hoy en Guayaquil-río ~12:40 (estimada, hasta ~4 m según INOCAR). Mar moderado a agitado del 1 al 3 dic: olas de hasta 1,40 m en Santa Elena y Guayas y corrientes de resaca."
+      "texto": "Sin aguaje hoy. Próxima pleamar en Guayaquil-río ~13:45 del miércoles 2 (estimada). INOCAR: aguaje del 8 al 11 dic (pleamar de hasta 4,30–4,40 m) y del 23 al 26 dic; mar agitado del 1 al 3 dic."
     }
   ],
   "marea": {
-    "titulo": "Sin aguaje · pleamar de hoy ~12:40, hasta ~4 m",
+    "titulo": "Sin aguaje · próxima pleamar mié 2 ~13:45 · aguaje del 8 al 11 dic",
     "altura": "~3,90 m",
-    "texto": "pleamar en Guayaquil-río hoy, martes 1: cerca de las 00:15 (ya pasó) y ~12:40, con altura estimada de unos 3,90 m; INOCAR anunció pleamares de hasta unos 4 m el 30 nov y 1 dic (ayer, 3,95 m a las 11:32). Bajamares ~06:55 y ~19:15. No hay aguaje. INOCAR prevé además mar moderado a agitado del 1 al 3 dic (olas de 0,60 a 1,40 m en Santa Elena y Guayas). La SNGR mantiene el río Daule desbordado en Guayaquil y Samborondón (corte 30 nov 07:00).",
+    "texto": "pleamar en Guayaquil-río hoy, martes 1: ~00:15 y ~12:40 (ya pasaron), altura estimada de unos 3,90 m. Mañana, miércoles 2: ~01:15 y ~13:45. No hay aguaje: según el calendario del INOCAR, el próximo aguaje es del 8 al 11 dic y el de mayor intensidad del 23 al 26 dic; Segura EP prevé pleamares de 4,30 a 4,40 m en esos días. INOCAR: mar agitado del 1 al 3 dic, con olas de hasta 2,30 m en mar abierto (0,60 a 1,40 m en Santa Elena y Guayas) y bandera roja en varias playas.",
     "horas": [
       {
         "dia": "Mar 1",
@@ -41,7 +41,7 @@
         "hora": "~02:15 y ~14:50"
       }
     ],
-    "nota": "Horas con ~ estimadas a partir de una tabla de mareas no oficial (tablademareas.com) y del avance diario de la marea; no son datos oficiales del INOCAR. Altura de hoy estimada con la pleamar oficial de ayer (3,95 m a las 11:32, El Universo 30 nov) y la alerta INOCAR de pleamar de hasta 4 m el 30 nov y 1 dic (Vistazo, 29 nov). Oleaje: INOCAR (El Universo y El Comercio, 30 nov). Sin aguaje. El nivel observado puede ser mayor por lluvia y caudal del río. Evitar zonas bajas y esteros unas 2 h antes y después de la pleamar.",
+    "nota": "Horas con ~ estimadas a partir de una tabla de mareas no oficial (tablademareas.com) y del avance diario de la marea; no son datos oficiales del INOCAR. Altura de hoy estimada con la pleamar oficial del 30 nov (3,95 m, El Universo) y la alerta INOCAR de hasta ~4 m el 30 nov y 1 dic. Fechas de aguaje: INOCAR y Segura EP (Metro Ecuador, 1 dic). Oleaje: INOCAR (Radio Pichincha y Primicias, 1 dic; El Universo, 30 nov). El nivel observado puede ser mayor por lluvia y caudal del río. Evitar zonas bajas y esteros unas 2 h antes y después de la pleamar.",
     "zonas": [
       {
         "lat": -2.23,
@@ -74,7 +74,7 @@
         "titulo": "Puerto Bolívar y costa de El Oro"
       }
     ],
-    "zonas_texto": "Zona baja o cercana a esteros. No hay aguaje, pero el río Daule sigue desbordado en Guayaquil y Samborondón (SNGR, 30 nov): precaución en la Av. Benjamín Rosales, Entre Ríos (La Puntilla), el sur de Guayaquil y las riberas de Samborondón y Durán cerca de la pleamar (~12:40 hoy y ~13:45 mañana)."
+    "zonas_texto": "Zona baja o cercana a esteros. Hoy no hay aguaje (el próximo es del 8 al 11 dic), pero el río Daule sigue desbordado en Guayaquil y Samborondón (SNGR): precaución en la Av. Benjamín Rosales, Entre Ríos (La Puntilla), el sur de Guayaquil y las riberas de Samborondón y Durán cerca de la pleamar (~13:45 mañana) y si llueve fuerte."
   },
   "tramos": [
     {
@@ -82,40 +82,40 @@
       "riesgo": "alto",
       "nombre": "Troncal Sur: Durán – Machala – Arenillas",
       "clientes": "AQ1 y Biomar",
-      "situacion": "INAMHI hoy (07:00–19:00, más intensa al final de la tarde): lluvia fuerte en Machala, El Guabo y Santa Rosa; moderada en Huaquillas, Naranjal, Milagro, Yaguachi y Durán; leve en Arenillas y Pasaje. Machala tuvo calles anegadas en varios sectores el 30 nov. SNGR (30 nov, 07:00): río Milagro desbordado en Milagro (hoy, clases virtuales en escuelas fiscales); río Los Amarillos en Jujan; en Durán, esteros Cantagallo y La Mona. Sin cierres reportados en la Troncal.",
-      "recomendacion": "Salir y circular con precaución, sobre todo desde la tarde entre El Guabo, Machala y Santa Rosa por la lluvia fuerte prevista; reducir la velocidad entre Durán, Taura, Naranjal, Balao y Tenguel, evitar el centro de Milagro y no cruzar tramos con agua."
+      "situacion": "INAMHI esta noche y madrugada (19:00–07:00): lluvia fuerte en Naranjal, Balao, Tenguel, El Triunfo y El Guabo; moderada en Durán, Yaguachi, Milagro, Machala, Santa Rosa, Arenillas y Huaquillas; alerta de lluvias hasta el viernes 4 dic. SNGR (1 dic, 07:00): río Milagro desbordado en el centro de Milagro, río Los Amarillos en Jujan y, en Durán, esteros Cantagallo y La Mona. Sin cierres reportados en la Troncal.",
+      "recomendacion": "Salir y circular con precaución, sobre todo esta noche y de madrugada entre Naranjal, Balao, Tenguel y El Guabo por la lluvia fuerte prevista; reducir la velocidad entre Durán, Taura, Machala y Santa Rosa, evitar el centro de Milagro y no cruzar tramos con agua."
     },
     {
       "id": "urb",
       "riesgo": "medio",
       "nombre": "Guayaquil, Samborondón y Durán",
       "clientes": "AQ1 y Biomar",
-      "situacion": "SNGR (30 nov, 07:00): río Daule desbordado en Guayaquil (Av. Benjamín Rosales, frente a la Terminal) y en Samborondón (Entre Ríos, La Puntilla); en Durán, esteros Cantagallo (recinto Ataulfo) y La Mona (recinto La Ensenada). No se reportaron calles anegadas nuevas en Guayaquil, Samborondón ni Durán desde ayer en la mañana. INAMHI hoy: lluvia moderada en los tres cantones, más intensa al final de la tarde. Pleamar ~12:40 (estimada, hasta ~4 m).",
-      "recomendacion": "Salir y circular con precaución; reducir la velocidad si llueve en la tarde, evitar la Av. Benjamín Rosales frente a la Terminal y Entre Ríos en Samborondón cerca de la pleamar del mediodía, y en Durán no cruzar los caminos con agua de los recintos Ataulfo y La Ensenada."
+      "situacion": "Hoy desde las 13:30, lluvia fuerte con tormenta en Guayaquil: Segura EP y ATM reportaron acumulación de agua en la vía a Daule km 5,5, Juan Tanca Marengo y Guillermo Cubillo, Mapasingue, Av. del Bombero y Av. de las Aguas; en el sur, anegaciones iniciales en el puente de la A, Cristo del Consuelo y la 25 de Julio. SNGR: río Daule desbordado en Guayaquil (Av. Benjamín Rosales) y Samborondón (Entre Ríos); en Durán, esteros Cantagallo y La Mona. Sin calles anegadas reportadas hoy en Samborondón ni Durán. INAMHI: lluvia moderada esta noche en los tres cantones. Sin aguaje (próximo, 8 al 11 dic).",
+      "recomendacion": "Salir y circular con precaución; reducir la velocidad si vuelve a llover, evitar la vía a Daule km 5,5, Mapasingue y la Av. Benjamín Rosales con agua, en Samborondón tomar con cuidado Entre Ríos y en Durán no cruzar los caminos con agua de los recintos Ataulfo y La Ensenada."
     },
     {
       "id": "costa",
       "riesgo": "bajo",
       "nombre": "Vía a la Costa y Ruta del Spondylus",
       "clientes": "Biomar (AQ1 hasta Chongón y Cerecita)",
-      "situacion": "Sin reportes de calzada con agua en la Vía a la Costa ni en Santa Elena; la SNGR (30 nov, 07:00) no lista desbordes en Santa Elena. INAMHI hoy: lluvia moderada en Playas; Santa Elena no aparece en el pronóstico. INOCAR: mar moderado a agitado del 1 al 3 dic, olas de 0,60 a 1,40 m en Santa Elena y Guayas, con corrientes de resaca.",
-      "recomendacion": "Salir y circular con precaución en la Vía a la Costa, Playas, Posorja y la Ruta del Spondylus; reducir la velocidad si llueve en la tarde y con precaución en tramos junto al mar por el oleaje."
+      "situacion": "Sin reportes de calzada con agua en la Vía a la Costa ni en Santa Elena; la SNGR (1 dic) no lista desbordes en Santa Elena. INAMHI esta noche: lluvia moderada en Santa Elena y Playas. INOCAR: mar agitado del 1 al 3 dic, con olas de 0,60 a 1,40 m en Santa Elena y Guayas, corrientes de resaca y bandera roja en varias playas.",
+      "recomendacion": "Salir y circular con precaución en la Vía a la Costa, Playas, Posorja y la Ruta del Spondylus; reducir la velocidad si llueve esta noche y circular con precaución en tramos junto al mar por el oleaje."
     },
     {
       "id": "manabi",
-      "riesgo": "bajo",
+      "riesgo": "medio",
       "nombre": "Guayaquil – Manabí hasta Pedernales",
       "clientes": "AQ1 y Biomar",
-      "situacion": "La SNGR (30 nov, 07:00) no lista desbordes en Manabí. INAMHI hoy: lluvia moderada en El Carmen, Bolívar, Olmedo, Paján, Pichincha y Santa Ana; leve en Portoviejo, Manta, Montecristi, Jipijapa y Chone. Último reporte vial (ECU 911, 28 nov): San Vicente–Chone cerrada en el sector Salinas por deslizamiento; socavones en Rocafuerte–Tosagua y Canuto–Calceta. INOCAR: olas de hasta 1,30 m en Manabí.",
-      "recomendacion": "Salir y circular con precaución; evitar San Vicente–Chone (sector Salinas) hasta confirmar su reapertura, reducir la velocidad en Rocafuerte–Tosagua y Canuto–Calceta y no cruzar quebradas ni tramos con agua."
+      "situacion": "SNGR (corte 30 nov 23:00): río Chindul desbordado en las comunidades Chéve y Chindul, parroquia Cojimíes (Pedernales). INAMHI esta noche: lluvia fuerte en El Carmen y Pichincha; moderada en Chone, Bolívar, Paján, Olmedo y Santa Ana; leve en Portoviejo, Jama, Sucre y Pedernales. Sin reportes viales nuevos en las últimas 36 h; el último (ECU 911, 28 nov) tenía San Vicente–Chone cerrada en el sector Salinas.",
+      "recomendacion": "Salir y circular con precaución; reducir la velocidad en El Carmen y entre Pedernales y Cojimíes, confirmar el paso por San Vicente–Chone antes de usarla y no cruzar quebradas ni tramos con agua."
     },
     {
       "id": "quevedo",
       "riesgo": "alto",
       "nombre": "Guayaquil – Quevedo – Santo Domingo",
       "clientes": "AQ1",
-      "situacion": "SNGR (30 nov, 07:00): río Daule desbordado en Santa Lucía, Colimes y Balzar; ríos Puca y Congo en Balzar; Pula y Guabito en Palestina; Salitre, Vinces y Pula en Salitre; en Los Ríos, desbordes en Babahoyo, Montalvo, Urdaneta y Vinces. Santa Lucía con malecón y barrios anegados (30 nov). INAMHI hoy: lluvia moderada en todo Los Ríos y Santo Domingo, y en Balzar y El Empalme. Últimos reportes viales: Alóag–Santo Domingo cerrada en el km 82–83 y Quevedo–El Empalme cerrada en el km 19 por hundimiento (ECU 911, 28 nov; MTOP, 29 nov). Hoy, clases virtuales en Babahoyo y Ventanas.",
-      "recomendacion": "Salir y circular con precaución; evitar la vía Alóag–Santo Domingo (livianos por Alóag–Alluriquín–Tinalandia, pesados por La Concordia–Calacalí) y confirmar el paso en Quevedo–El Empalme; prever demoras entre Daule, Santa Lucía, Palestina, Balzar y Quevedo y no cruzar tramos con agua."
+      "situacion": "SNGR (1 dic, 07:00): río Daule desbordado en Santa Lucía, Colimes y Balzar; ríos Puca y Congo en Balzar; Pula y Guabito en Palestina; Salitre, Vinces y Pula en Salitre; en Los Ríos, desbordes en Babahoyo y Urdaneta. INAMHI esta noche y madrugada: lluvia fuerte en Daule, Santa Lucía, Palestina, Colimes, Balzar, El Empalme, Buena Fe, Valencia, Mocache, Palenque y todo Santo Domingo; moderada en Quevedo, Babahoyo, Ventanas y Vinces. Sin reportes viales nuevos en las últimas 36 h (los últimos, 28–29 nov, tenían cierres en Alóag–Santo Domingo y Quevedo–El Empalme).",
+      "recomendacion": "Salir y circular con precaución; prever lluvia fuerte esta noche entre Daule, Balzar, El Empalme, Buena Fe y Santo Domingo, reducir la velocidad, confirmar el paso en Alóag–Santo Domingo y Quevedo–El Empalme y no cruzar tramos con agua."
     }
   ],
   "desbordes": [
@@ -124,128 +124,135 @@
       "lon": -79.55,
       "lugar": "Babahoyo (Babahoyo)",
       "detalle": "Ríos San Pablo (Universidad Agraria), Chilintomo (Las Cañitas) y Babahoyo (El Salto) desbordados (ubicación aproximada)",
-      "fuente": "SNGR, corte 30 nov 07:00 (Teleamazonas 09:32 y Radiocentro, 30 nov)"
+      "fuente": "SNGR, corte 1 dic 07:00 (El Universo 09:39 y Radiocentro, 1 dic)"
     },
     {
       "lat": -1.89,
       "lon": -79.53,
       "lugar": "Río Chilintomo, vía E-25 Jujan–Babahoyo (Babahoyo)",
       "detalle": "Río Chilintomo desbordado junto a la vía E-25, parroquia Dr. Camilo Ponce (ubicación aproximada)",
-      "fuente": "SNGR, corte 30 nov 07:00 (Teleamazonas 09:32 y Radiocentro, 30 nov)"
-    },
-    {
-      "lat": -1.79,
-      "lon": -79.29,
-      "lugar": "Montalvo (Montalvo)",
-      "detalle": "Ríos La Esmeralda (La Nena Grande), Las Balsas (Coop. Salvador Allende), Tigrera (Pisagua Alto) y San Pablo (La Maritza) desbordados (ubicación de la cabecera cantonal)",
-      "fuente": "SNGR, corte 30 nov 07:00 (Teleamazonas 09:32 y Radiocentro, 30 nov)"
+      "fuente": "SNGR, corte 1 dic 07:00 (El Universo 09:39 y Radiocentro, 1 dic)"
     },
     {
       "lat": -1.56,
       "lon": -79.47,
-      "lugar": "Catarama y Ricaurte (Urdaneta)",
-      "detalle": "Ríos Catarama (La Asunción, Santa Martha), Salampe y Pijullo (Roblecito) desbordados (ubicación aproximada)",
-      "fuente": "SNGR, corte 30 nov 07:00 (Teleamazonas 09:32 y Radiocentro, 30 nov)"
-    },
-    {
-      "lat": -1.55,
-      "lon": -79.76,
-      "lugar": "Antonio Sotomayor (Vinces)",
-      "detalle": "Río Macul desbordado (ubicación aproximada)",
-      "fuente": "SNGR, corte 30 nov 07:00 (Teleamazonas 09:32 y Radiocentro, 30 nov)"
+      "lugar": "Ricaurte (Urdaneta)",
+      "detalle": "Ríos Salampe (recinto Salampe) y Pijullo (Roblecito) desbordados (ubicación aproximada)",
+      "fuente": "SNGR, corte 1 dic 07:00 (El Universo 09:39 y Radiocentro, 1 dic)"
     },
     {
       "lat": -1.36,
       "lon": -79.91,
       "lugar": "Balzar (Balzar)",
       "detalle": "Ríos Daule, Puca (varios recintos) y Congo (La Boca de Pucón) desbordados (ubicación de la cabecera cantonal)",
-      "fuente": "SNGR, corte 30 nov 07:00 (Teleamazonas 09:32 y Radiocentro, 30 nov)"
+      "fuente": "SNGR, corte 1 dic 07:00 (El Universo 09:39 y Radiocentro, 1 dic)"
     },
     {
       "lat": -1.55,
       "lon": -80.01,
       "lugar": "Colimes (Colimes)",
       "detalle": "Río Daule desbordado en San Jacinto, La Alegría y San Eduardo (ubicación de la cabecera cantonal)",
-      "fuente": "SNGR, corte 30 nov 07:00 (Teleamazonas 09:32 y Radiocentro, 30 nov)"
+      "fuente": "SNGR, corte 1 dic 07:00 (El Universo 09:39 y Radiocentro, 1 dic)"
     },
     {
       "lat": -1.71,
       "lon": -80.0,
       "lugar": "Santa Lucía (Santa Lucía)",
-      "detalle": "Río Daule desbordado: inundó el malecón y barrios como San Javier, Morochal y Playa La Gabarra; más de 200 evacuados (ubicación de la cabecera cantonal)",
-      "fuente": "SNGR, corte 30 nov 07:00 (Teleamazonas 09:32 y Radiocentro, 30 nov); Bomberos (Extra 15:59, 30 nov)"
+      "detalle": "Río Daule desbordado en varios sectores; el 30 nov inundó el malecón y barrios como San Javier, Morochal y Playa La Gabarra (ubicación de la cabecera cantonal)",
+      "fuente": "SNGR, corte 1 dic 07:00 (El Universo 09:39 y Radiocentro, 1 dic); Bomberos (Extra, 30 nov)"
     },
     {
       "lat": -1.6,
       "lon": -80.0,
       "lugar": "Palestina (Palestina)",
       "detalle": "Río Pula y estero Guabito (Las Abras) desbordados (ubicación de la cabecera cantonal)",
-      "fuente": "SNGR, corte 30 nov 07:00 (Teleamazonas 09:32 y Radiocentro, 30 nov)"
+      "fuente": "SNGR, corte 1 dic 07:00 (El Universo 09:39 y Radiocentro, 1 dic)"
     },
     {
       "lat": -1.83,
       "lon": -79.82,
       "lugar": "Salitre (Salitre)",
       "detalle": "Ríos Salitre (centro, Las Ramas), Vinces (General Vernaza, Dos Esteros) y Pula (Junquillal) desbordados (ubicación de la cabecera cantonal)",
-      "fuente": "SNGR, corte 30 nov 07:00 (Teleamazonas 09:32 y Radiocentro, 30 nov)"
+      "fuente": "SNGR, corte 1 dic 07:00 (El Universo 09:39 y Radiocentro, 1 dic)"
     },
     {
       "lat": -1.9,
       "lon": -79.57,
       "lugar": "Sur de Jujan (Alfredo Baquerizo Moreno)",
       "detalle": "Río Los Amarillos desbordado en varios sectores del sur (ubicación aproximada)",
-      "fuente": "SNGR, corte 30 nov 07:00 (Teleamazonas 09:32 y Radiocentro, 30 nov)"
+      "fuente": "SNGR, corte 1 dic 07:00 (El Universo 09:39 y Radiocentro, 1 dic)"
     },
     {
       "lat": -2.13,
       "lon": -79.59,
       "lugar": "Centro de Milagro (Milagro)",
-      "detalle": "Río Milagro desbordado; la noche del 29 la lluvia y la marea anegaron calles; hoy, clases virtuales en el cantón (ubicación de la cabecera cantonal)",
-      "fuente": "SNGR, corte 30 nov 07:00 (Teleamazonas 09:32 y Radiocentro, 30 nov); ECU 911 (El Universo, 29 nov 21:39)"
+      "detalle": "Río Milagro desbordado en varios sectores del centro (ubicación de la cabecera cantonal)",
+      "fuente": "SNGR, corte 1 dic 07:00 (El Universo 09:39 y Radiocentro, 1 dic)"
     },
     {
       "lat": -2.145,
       "lon": -79.89,
       "lugar": "Av. Benjamín Rosales, frente al Terminal Terrestre (Guayaquil)",
-      "detalle": "Río Daule desbordado en Guayaquil; el corte del 29 nov 19:30 ubicaba el desborde en este sector (ubicación aproximada)",
-      "fuente": "SNGR, corte 30 nov 07:00 (Teleamazonas 09:32 y Radiocentro, 30 nov)"
+      "detalle": "Río Daule desbordado en Guayaquil; el corte del 30 nov 23:00 ubica el desborde en este sector (ubicación aproximada)",
+      "fuente": "SNGR, corte 30 nov 23:00 (Teleamazonas, 1 dic 06:11)"
     },
     {
       "lat": -2.1355,
       "lon": -79.863,
       "lugar": "Ciudadela Entre Ríos, La Puntilla (Samborondón)",
-      "detalle": "Río Daule desbordado en Samborondón; el corte del 29 nov 19:30 ubicaba el desborde en esta ciudadela (ubicación aproximada)",
-      "fuente": "SNGR, corte 30 nov 07:00 (Teleamazonas 09:32 y Radiocentro, 30 nov)"
+      "detalle": "Río Daule desbordado en Samborondón; el corte del 30 nov 23:00 ubica el desborde en esta ciudadela (ubicación aproximada)",
+      "fuente": "SNGR, corte 30 nov 23:00 (Teleamazonas, 1 dic 06:11)"
     },
     {
       "lat": -2.21,
       "lon": -79.77,
       "lugar": "Recintos Ataulfo y La Ensenada, zona rural (Durán)",
       "detalle": "Esteros Cantagallo (recinto Ataulfo) y La Mona (recinto La Ensenada) desbordados; la SNGR no da coordenadas (ubicación aproximada de la zona rural de Durán)",
-      "fuente": "SNGR, corte 30 nov 07:00 (Teleamazonas 09:32 y Radiocentro, 30 nov)"
+      "fuente": "SNGR, corte 1 dic 07:00 (El Universo 09:39 y Radiocentro, 1 dic)"
+    },
+    {
+      "lat": 0.33,
+      "lon": -80.0,
+      "lugar": "Comunidades Chéve y Chindul, parroquia Cojimíes (Pedernales)",
+      "detalle": "Río Chindul desbordado (ubicación aproximada de la parroquia Cojimíes)",
+      "fuente": "SNGR, corte 30 nov 23:00 (Teleamazonas, 1 dic 06:11)"
     }
   ],
   "inundaciones": [
     {
+      "lat": -2.14,
+      "lon": -79.93,
+      "lugar": "Vía a Daule km 5,5 y Mapasingue (Guayaquil)",
+      "detalle": "1 dic, tarde: acumulación de agua en la vía a Daule km 5,5, Av. Primera y vía a Daule, Mapasingue Oeste y Juan Tanca Marengo y Guillermo Cubillo tras la lluvia con tormenta desde las 13:30 (ubicación aproximada).",
+      "fuente": "Segura EP y ATM (Primicias 16:13 y El Universo 15:12, 1 dic)"
+    },
+    {
+      "lat": -2.215,
+      "lon": -79.91,
+      "lugar": "Puente de la A, Cristo del Consuelo y Av. 25 de Julio (Guayaquil)",
+      "detalle": "1 dic, tarde: inicio de anegaciones en el sur de la ciudad, según residentes (ubicación aproximada).",
+      "fuente": "Residentes (El Universo 15:12, 1 dic)"
+    },
+    {
       "lat": -2.145,
       "lon": -79.89,
       "lugar": "Av. Benjamín Rosales, Terminal Terrestre (Guayaquil)",
-      "detalle": "La SNGR mantiene el río Daule desbordado en Guayaquil (corte 30 nov 07:00); ayer, 29 nov, la calle se anegó con la marea alta en este sector. Hoy no se reportaron calles anegadas (ubicación aproximada).",
-      "fuente": "SNGR (Teleamazonas, 30 nov); Metro Ecuador y SNGR, 29 nov"
+      "detalle": "La SNGR mantiene el río Daule desbordado frente a la Terminal Terrestre (corte 30 nov 23:00); Segura EP la vigila por las mareas. No se informó la altura del agua (ubicación aproximada).",
+      "fuente": "SNGR (Teleamazonas, 1 dic 06:11); Segura EP (Metro Ecuador, 1 dic)"
     },
     {
       "lat": -2.1355,
       "lon": -79.863,
       "lugar": "Entre Ríos, La Puntilla (Samborondón)",
-      "detalle": "La SNGR mantiene el río Daule desbordado en Samborondón (corte 30 nov 07:00); el corte del 29 nov lo ubicaba en la ciudadela Entre Ríos. No se informó la altura del agua (ubicación aproximada).",
-      "fuente": "SNGR (Teleamazonas, 30 nov); SNGR (Teleamazonas, 29 nov)"
+      "detalle": "La SNGR mantiene el río Daule desbordado en la ciudadela Entre Ríos (corte 30 nov 23:00). Hoy no se reportaron calles anegadas en Samborondón. No se informó la altura del agua (ubicación aproximada).",
+      "fuente": "SNGR (Teleamazonas, 1 dic 06:11)"
     },
     {
       "lat": -2.165,
       "lon": -79.828,
       "lugar": "El Recreo (Durán)",
-      "detalle": "Sin calles anegadas reportadas en Durán desde el 30 nov; la SNGR solo reporta desbordados los esteros Cantagallo y La Mona en la zona rural. Último reporte con calles anegadas en El Recreo: segunda etapa bajo el agua tras la tormenta del 13 nov (ubicación aproximada).",
-      "fuente": "SNGR (Teleamazonas, 30 nov); última lluvia fuerte reportada (Radiocentro, 13 nov)"
+      "detalle": "Sin calles anegadas reportadas en Durán hoy; la SNGR solo reporta desbordados los esteros Cantagallo y La Mona en la zona rural (1 dic). Último reporte con calles anegadas en El Recreo: segunda etapa bajo el agua tras la tormenta del 13 nov (ubicación aproximada).",
+      "fuente": "SNGR (El Universo, 1 dic); última lluvia fuerte reportada (Radiocentro, 13 nov)"
     },
     {
       "lat": -1.7135,
@@ -265,15 +272,15 @@
       "lat": -2.13,
       "lon": -79.595,
       "lugar": "Calles de Milagro (Milagro)",
-      "detalle": "Río Milagro desbordado (SNGR, 30 nov 07:00); la noche del 29 nov la lluvia y la marea anegaron calles. Hoy, 1 dic, las escuelas fiscales siguen en clases virtuales (ubicación de la ciudad).",
-      "fuente": "SNGR (Teleamazonas, 30 nov); Ministerio de Educación (Teleamazonas 20:32, 30 nov)"
+      "detalle": "Río Milagro desbordado en varios sectores del centro (SNGR, 1 dic 07:00); la noche del 29 nov la lluvia y la marea anegaron calles (ubicación de la ciudad).",
+      "fuente": "SNGR, corte 1 dic 07:00 (El Universo 09:39 y Radiocentro, 1 dic)"
     },
     {
       "lat": -1.86,
       "lon": -79.52,
       "lugar": "Babahoyo (Babahoyo)",
-      "detalle": "Ríos San Pablo, Chilintomo y Babahoyo desbordados (SNGR, 30 nov); hoy, 1 dic, siguen las clases virtuales en el cantón (ubicación aproximada).",
-      "fuente": "SNGR (Teleamazonas, 30 nov); Ministerio de Educación (Teleamazonas, 30 nov)"
+      "detalle": "Ríos San Pablo, Chilintomo y Babahoyo desbordados (SNGR, 1 dic 07:00) (ubicación aproximada).",
+      "fuente": "SNGR, corte 1 dic 07:00 (El Universo 09:39 y Radiocentro, 1 dic)"
     }
   ],
   "vias": [
@@ -281,9 +288,9 @@
       "lat": -1.88,
       "lon": -79.53,
       "lugar": "Vía Babahoyo–Jujan, E-25 (Babahoyo)",
-      "detalle": "El río Chilintomo sigue desbordado junto a la E-25, parroquia Dr. Camilo Ponce (SNGR, 30 nov). Último reporte MTOP (29 nov): solo pesados; livianos por Babahoyo–Cruce de Chilintomo–Pueblo Nuevo–Simón Bolívar–Jujan (ubicación aproximada).",
-      "fuente": "SNGR, corte 30 nov 07:00 (Teleamazonas, 30 nov); MTOP/COE, 29 nov (Metro Ecuador)"
+      "detalle": "El río Chilintomo sigue desbordado junto a la E-25, parroquia Dr. Camilo Ponce (SNGR, 1 dic 07:00). Último reporte MTOP (29 nov): solo pesados; livianos por Babahoyo–Cruce de Chilintomo–Pueblo Nuevo–Simón Bolívar–Jujan; confirmar antes de pasar (ubicación aproximada).",
+      "fuente": "SNGR, corte 1 dic 07:00 (El Universo 09:39 y Radiocentro, 1 dic); MTOP/COE, 29 nov (Metro Ecuador)"
     }
   ],
-  "fuentes": "SNGR (último corte publicado, 30 nov 07:00, vía Teleamazonas y Radiocentro), INAMHI (pronóstico 1 dic 07:00–19:00 vía Metro Ecuador y Primicias, 30 nov), INOCAR (oleaje 1–3 dic vía El Universo y El Comercio; pleamar del 30 nov vía El Universo; alerta de pleamar vía Vistazo), tabla de mareas no oficial (horas estimadas), MTOP/COE (29 nov, Metro Ecuador) y ECU 911 (vías, 28 nov, El Universo), Ministerio de Educación (clases 1 dic, Teleamazonas), Bomberos de Santa Lucía (Extra, 30 nov), Machala Móvil (30 nov)"
+  "fuentes": "SNGR (corte 1 dic 07:00 vía El Universo y Radiocentro; corte 30 nov 23:00 vía Teleamazonas), INAMHI (pronóstico noche 1 dic–madrugada 2 dic vía El Universo; alerta hasta 4 dic vía Primicias), INOCAR (aguajes de diciembre vía Metro Ecuador; oleaje vía Radio Pichincha y Primicias), Segura EP y ATM (Primicias y El Universo, 1 dic), tabla de mareas no oficial (horas estimadas), MTOP/COE (29 nov), Bomberos de Santa Lucía (Extra, 30 nov), Machala Móvil (30 nov)"
 }
