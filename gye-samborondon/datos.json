@@ -1,28 +1,28 @@
 {
-  "actualizado": "2026-12-02T18:20:00-05:00",
-  "actualizado_texto": "miércoles 2 dic 2026, 18:20",
+  "actualizado": "2026-12-03T06:25:00-05:00",
+  "actualizado_texto": "jueves 3 dic 2026, 06:25",
   "alertas": [
     {
       "tipo": "aviso",
-      "texto": "Hoy, 2 dic, sin calles anegadas nuevas reportadas en Guayaquil, Samborondón ni Durán. Los puntos del mapa son de la lluvia con tormenta de ayer, 1 dic, por la tarde (Segura EP y ATM)."
+      "texto": "Sin calles anegadas nuevas reportadas en Guayaquil, Samborondón ni Durán desde la tarde del 1 dic. Los puntos de esa lluvia ya tienen más de 36 h y se quitaron del mapa."
     },
     {
       "tipo": "aviso",
-      "texto": "Durán: la SNGR mantiene desbordados, con nivel en aumento, los esteros Cantagallo (recinto Ataulfo) y La Mona (recinto La Ensenada) (2 dic). Samborondón: el corte de hoy ya no lista el desborde del río Daule en Entre Ríos."
+      "texto": "Durán: la SNGR mantiene desbordados los esteros Cantagallo (recinto Ataulfo) y La Mona (recinto La Ensenada) (corte 2 dic 19:00). Samborondón: sin reportes nuevos; precaución en La Puntilla cerca de la pleamar."
     },
     {
       "tipo": "aviso",
-      "texto": "INAMHI: esta noche (19:00–07:00) lluvias leves a moderadas, sin lluvias fuertes previstas; advertencia N.º 91 de lluvias vigente hasta el viernes 4 dic, 19:00."
+      "texto": "INAMHI hoy, jueves 3: lluvias moderadas al final de la tarde en Guayaquil, Durán y Samborondón; advertencia N.º 91 vigente hasta el viernes 4 dic, 19:00."
     },
     {
       "tipo": "marea",
-      "texto": "INOCAR: sin aguaje (el próximo es del 8 al 11 dic), pero pleamares altas en Guayaquil-río: jueves 3 a las 02:04 (4,32 m) y 14:43 (4,02 m); viernes 4 a las 03:04 (4,32 m)."
+      "texto": "INOCAR: sin aguaje (el próximo es del 8 al 11 dic). Pleamar en Guayaquil-río hoy a las 14:43 (4,02 m); viernes 4 a las 03:04 (4,32 m)."
     }
   ],
   "marea": {
-    "titulo": "Sin aguaje · pleamares altas de hasta 4,32 m de madrugada el 3 y 4 dic",
+    "titulo": "Sin aguaje · pleamar hoy 14:43 (4,02 m); 4,32 m el viernes 4 a las 03:04",
     "altura": "4,32 m",
-    "texto": "INOCAR, pleamar en Guayaquil-río: hoy, miércoles 2, fue a las 13:37 (3,95 m). Próximas: jueves 3 a las 02:04 (4,32 m) y 14:43 (4,02 m); viernes 4 a las 03:04 (4,32 m) y 15:49 (4,13 m). Sábado 5: horas y alturas estimadas (~). No es aguaje: según el calendario del INOCAR, el próximo es del 8 al 11 dic y el de mayor intensidad del 23 al 26 dic (Segura EP prevé pleamares de 4,30 a 4,40 m). Las pleamares de madrugada coinciden con la advertencia de lluvias del INAMHI vigente hasta el viernes 4, 19:00.",
+    "texto": "INOCAR, pleamar en Guayaquil-río: hoy, jueves 3, a las 02:04 (4,32 m) y 14:43 (4,02 m). Viernes 4 a las 03:04 (4,32 m) y 15:49 (4,13 m). Sábado 5: horas y alturas estimadas (~). No es aguaje: según el calendario del INOCAR, el próximo es del 8 al 11 dic y el de mayor intensidad del 23 al 26 dic (Segura EP prevé pleamares de 4,30 a 4,40 m). La pleamar de esta tarde (14:43) llega antes de las lluvias moderadas previstas al final de la tarde; advertencia del INAMHI vigente hasta el viernes 4, 19:00.",
     "horas": [
       {
         "dia": "Jue 3",
@@ -41,154 +41,14 @@
   },
   "puntos": [
     {
-      "lat": -2.14,
-      "lon": -79.93,
-      "lugar": "Vía a Daule, km 5,5",
-      "canton": "Guayaquil",
-      "nivel": "acumulacion",
-      "detalle": "Acumulación de agua tras la lluvia con tormenta (ubicación aproximada).",
-      "fuente": "Segura EP y ATM (Primicias 16:13, El Universo 15:12 y Panorama Ecuador 17:40, 1 dic)",
-      "fecha": "1 dic, tarde"
-    },
-    {
-      "lat": -2.15,
-      "lon": -79.925,
-      "lugar": "Av. Primera y vía a Daule (Mapasingue)",
-      "canton": "Guayaquil",
-      "nivel": "acumulacion",
-      "detalle": "Acumulación de agua (ubicación aproximada).",
-      "fuente": "Segura EP y ATM (Primicias 16:13, El Universo 15:12 y Panorama Ecuador 17:40, 1 dic)",
-      "fecha": "1 dic, tarde"
-    },
-    {
-      "lat": -2.153,
-      "lon": -79.935,
-      "lugar": "Mapasingue Oeste",
-      "canton": "Guayaquil",
-      "nivel": "acumulacion",
-      "detalle": "Acumulación de agua; vecinos grabaron una cascada desde el cerro Mapasingue (ubicación aproximada).",
-      "fuente": "Segura EP y ATM (Primicias 16:13, El Universo 15:12 y Panorama Ecuador 17:40, 1 dic)",
-      "fecha": "1 dic, tarde"
-    },
-    {
-      "lat": -2.152,
-      "lon": -79.905,
-      "lugar": "Av. Juan Tanca Marengo y Guillermo Cubillo",
-      "canton": "Guayaquil",
-      "nivel": "acumulacion",
-      "detalle": "Acumulación de agua (ubicación aproximada).",
-      "fuente": "Segura EP y ATM (Primicias 16:13, El Universo 15:12 y Panorama Ecuador 17:40, 1 dic)",
-      "fecha": "1 dic, tarde"
-    },
-    {
-      "lat": -2.128,
-      "lon": -79.897,
-      "lugar": "Av. Enrique Ortega Moreira y 2do Pasaje 32",
-      "canton": "Guayaquil",
-      "nivel": "acumulacion",
-      "detalle": "Acumulación de agua (ubicación aproximada).",
-      "fuente": "Segura EP y ATM (Primicias 16:13, El Universo 15:12 y Panorama Ecuador 17:40, 1 dic)",
-      "fecha": "1 dic, tarde"
-    },
-    {
-      "lat": -2.125,
-      "lon": -79.935,
-      "lugar": "Av. Raúl Gómez Lince y Av. Sara Chacón Lince",
-      "canton": "Guayaquil",
-      "nivel": "acumulacion",
-      "detalle": "Acumulación de agua (ubicación aproximada).",
-      "fuente": "Segura EP y ATM (Primicias 16:13, El Universo 15:12 y Panorama Ecuador 17:40, 1 dic)",
-      "fecha": "1 dic, tarde"
-    },
-    {
-      "lat": -2.17,
-      "lon": -79.95,
-      "lugar": "Av. del Bombero, Cimas del Bim Bam Bum",
-      "canton": "Guayaquil",
-      "nivel": "acumulacion",
-      "detalle": "Acumulación de agua (ubicación aproximada).",
-      "fuente": "Segura EP y ATM (Primicias 16:13, El Universo 15:12 y Panorama Ecuador 17:40, 1 dic)",
-      "fecha": "1 dic, tarde"
-    },
-    {
-      "lat": -2.163,
-      "lon": -79.918,
-      "lugar": "Av. de las Aguas",
-      "canton": "Guayaquil",
-      "nivel": "acumulacion",
-      "detalle": "Acumulación de agua según la ATM (ubicación aproximada).",
-      "fuente": "Segura EP y ATM (Primicias 16:13, El Universo 15:12 y Panorama Ecuador 17:40, 1 dic)",
-      "fecha": "1 dic, tarde"
-    },
-    {
-      "lat": -2.172,
-      "lon": -79.905,
-      "lugar": "Urdesa (varios tramos)",
-      "canton": "Guayaquil",
-      "nivel": "acumulacion",
-      "detalle": "Calles anegadas en distintos tramos de Urdesa, según videos ciudadanos (ubicación aproximada).",
-      "fuente": "Ciudadanos (Centro TV y Panorama Ecuador 17:40, 1 dic)",
-      "fecha": "1 dic, tarde"
-    },
-    {
-      "lat": -2.158,
-      "lon": -79.91,
-      "lugar": "Entrada de la 8",
-      "canton": "Guayaquil",
-      "nivel": "acumulacion",
-      "detalle": "Calles anegadas, según cámaras de Segura EP y moradores (ubicación aproximada).",
-      "fuente": "Segura EP y moradores (Centro TV y Panorama Ecuador 17:40, 1 dic)",
-      "fecha": "1 dic, tarde"
-    },
-    {
-      "lat": -2.105,
-      "lon": -79.955,
-      "lugar": "Paraíso de la Flor",
-      "canton": "Guayaquil",
-      "nivel": "acumulacion",
-      "detalle": "Acumulación de agua (ubicación aproximada).",
-      "fuente": "Autoridad local y ciudadanos (El Universo 15:12, 1 dic)",
-      "fecha": "1 dic, tarde"
-    },
-    {
-      "lat": -2.225,
-      "lon": -79.895,
-      "lugar": "Puente de la A",
-      "canton": "Guayaquil",
-      "nivel": "acumulacion",
-      "detalle": "Inicio de anegación, según residentes (ubicación aproximada).",
-      "fuente": "Residentes (El Universo 15:12, 1 dic)",
-      "fecha": "1 dic, tarde"
-    },
-    {
-      "lat": -2.21,
-      "lon": -79.918,
-      "lugar": "Cristo del Consuelo",
-      "canton": "Guayaquil",
-      "nivel": "acumulacion",
-      "detalle": "Inicio de anegación, según residentes (ubicación aproximada).",
-      "fuente": "Residentes (El Universo 15:12, 1 dic)",
-      "fecha": "1 dic, tarde"
-    },
-    {
-      "lat": -2.24,
-      "lon": -79.888,
-      "lugar": "Av. 25 de Julio",
-      "canton": "Guayaquil",
-      "nivel": "acumulacion",
-      "detalle": "Inicio de anegación, según residentes (ubicación aproximada).",
-      "fuente": "Residentes (El Universo 15:12, 1 dic)",
-      "fecha": "1 dic, tarde"
-    },
-    {
       "lat": -2.21,
       "lon": -79.77,
       "lugar": "Recintos Ataulfo y La Ensenada (zona rural)",
       "canton": "Durán",
       "nivel": "acumulacion",
-      "detalle": "Esteros Cantagallo (recinto Ataulfo) y La Mona (recinto La Ensenada) siguen desbordados, con nivel en aumento desde el 29 nov; la SNGR no da la ubicación exacta (ubicación aproximada de la zona rural).",
-      "fuente": "SNGR, corte 2 dic 07:00 (El Universo 11:08 y El Diario 15:22, 2 dic)",
-      "fecha": "2 dic, mañana"
+      "detalle": "Esteros Cantagallo (recinto Ataulfo) y La Mona (recinto La Ensenada) siguen desbordados desde el 29 nov; la SNGR no da la ubicación exacta (ubicación aproximada de la zona rural).",
+      "fuente": "SNGR, corte 2 dic 19:00 (El Comercio vía Prensa Mercosur, 3 dic); corte 2 dic 07:00 (El Universo, 2 dic 11:08)",
+      "fecha": "2 dic, noche"
     }
   ],
   "recurrentes": [
@@ -313,5 +173,5 @@
       "fuente": "El Universo, 9 nov"
     }
   ],
-  "fuentes": "SNGR (corte 2 dic 07:00 vía El Universo y El Diario), INAMHI (advertencia N.º 91 y pronósticos del 2 dic vía Extra y El Universo), INOCAR (pleamares 2–4 dic vía El Universo, 1 dic; aguajes vía Metro Ecuador), Segura EP y ATM (Primicias, El Universo, Centro TV y Panorama Ecuador, 1 dic), MIT y ECU 911 (estado de vías, 2 dic)"
+  "fuentes": "SNGR (cortes 2 dic 07:00 y 19:00 vía El Universo y El Comercio/Prensa Mercosur), INAMHI (advertencia N.º 91 y pronóstico del 3 dic vía Metro Ecuador y El Universo), INOCAR (pleamares 2–4 dic vía El Universo, 1 dic; aguajes vía Metro Ecuador)"
 }
