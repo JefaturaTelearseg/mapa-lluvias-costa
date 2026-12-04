@@ -1,28 +1,28 @@
 {
-  "actualizado": "2026-12-04T06:20:00-05:00",
-  "actualizado_texto": "viernes 4 dic 2026, 06:20",
+  "actualizado": "2026-12-04T18:15:00-05:00",
+  "actualizado_texto": "viernes 4 dic 2026, 18:15",
   "alertas": [
     {
-      "tipo": "aviso",
-      "texto": "INAMHI hoy viernes 4 dic (07:00–19:00): lluvia leve en Guayaquil y Samborondón y moderada en Durán. Advertencia N.º 91 vigente hasta las 19:00."
+      "tipo": "inundacion",
+      "texto": "Hoy 4 dic, lluvia con tormenta eléctrica en Guayaquil: Segura EP reporta acumulación de agua en la Av. de las Américas (Tarqui), Av. Kennedy, Cdla. Bolivariana, Luis Vernaza y Esmeraldas, 6 de Marzo y Venezuela, Carlos Cueva y Av. del Rotarismo y Francisco Urbina Jado."
     },
     {
       "tipo": "aviso",
-      "texto": "Sin calles anegadas nuevas reportadas en Guayaquil, Samborondón ni Durán tras la noche del 3 dic (hasta las 06:00); último reporte de calles con agua en la ciudad: tarde del 1 dic."
+      "texto": "INAMHI (actualización de la tarde): lluvia fuerte esta noche y madrugada del sábado en Durán; moderada en Guayaquil y Samborondón."
     },
     {
       "tipo": "aviso",
-      "texto": "Durán: la SNGR mantiene desbordados los esteros Cantagallo (recinto Ataulfo) y La Mona (recinto La Ensenada) (corte 3 dic 07:01). Samborondón: sin reportes nuevos; precaución en La Puntilla si llueve cerca de la pleamar."
+      "texto": "Samborondón y Durán: sin calles anegadas reportadas hoy. En Durán la SNGR mantiene desbordados los esteros Cantagallo (Ataulfo) y La Mona (La Ensenada); en Samborondón, precaución en La Puntilla si llueve."
     },
     {
       "tipo": "marea",
-      "texto": "INOCAR: sin aguaje (el próximo es del 8 al 11 dic). Pleamar en Guayaquil-río hoy: 03:04 (4,32 m) y 15:49 (4,13 m)."
+      "texto": "INOCAR: sin aguaje (el próximo es del 8 al 11 dic). Pleamar hoy 03:04 (4,32 m) y 15:49 (4,13 m); sábado ~04:00 y ~16:50."
     }
   ],
   "marea": {
     "titulo": "Sin aguaje · pleamar hoy 03:04 (4,32 m) y 15:49 (4,13 m); próximo aguaje 8–11 dic",
     "altura": "4,32 m",
-    "texto": "INOCAR, pleamar en Guayaquil-río: hoy, viernes 4, a las 03:04 (4,32 m) y 15:49 (4,13 m). Sábado 5 y domingo 6: horas y alturas estimadas (~). No es aguaje: el próximo es del 8 al 11 dic y el de mayor intensidad del 23 al 26 dic; Segura EP prevé pleamares de 4,30 a 4,40 m en esos días. Advertencia de lluvias del INAMHI vigente hasta hoy, 19:00.",
+    "texto": "INOCAR, pleamar en Guayaquil-río: hoy, viernes 4, a las 03:04 (4,32 m) y 15:49 (4,13 m). Sábado 5 y domingo 6: horas y alturas estimadas (~). No es aguaje: el próximo es del 8 al 11 dic y el de mayor intensidad del 23 al 26 dic; Segura EP prevé pleamares de 4,30 a 4,40 m en esos días. INAMHI prevé lluvia fuerte esta noche en Durán y moderada en Guayaquil y Samborondón.",
     "horas": [
       {
         "dia": "Vie 4",
@@ -49,6 +49,66 @@
       "detalle": "Esteros Cantagallo (recinto Ataulfo) y La Mona (recinto La Ensenada) siguen desbordados desde el 29 nov; la SNGR no da la ubicación exacta (ubicación aproximada de la zona rural).",
       "fuente": "SNGR, corte 3 dic 07:01 (El Universo 09:33 y El Comercio 10:34, 3 dic)",
       "fecha": "3 dic, mañana"
+    },
+    {
+      "lat": -2.162,
+      "lon": -79.893,
+      "lugar": "Av. de las Américas, frente al colegio Simón Bolívar (Tarqui)",
+      "canton": "Guayaquil",
+      "nivel": "acumulacion",
+      "detalle": "Agua sobre la calzada en el tramo de la Dirección Distrital de Educación de Tarqui; los vehículos circulaban por el tramo anegado (ubicación aproximada).",
+      "fuente": "Diario Extra, 4 dic 17:23",
+      "fecha": "4 dic, tarde"
+    },
+    {
+      "lat": -2.172,
+      "lon": -79.904,
+      "lugar": "Cdla. Bolivariana",
+      "canton": "Guayaquil",
+      "nivel": "acumulacion",
+      "detalle": "Acumulación de agua (ubicación aproximada del sector).",
+      "fuente": "Segura EP (Diario Extra, 4 dic 17:23)",
+      "fecha": "4 dic, tarde"
+    },
+    {
+      "lat": -2.17,
+      "lon": -79.899,
+      "lugar": "Av. Kennedy",
+      "canton": "Guayaquil",
+      "nivel": "acumulacion",
+      "detalle": "Acumulación de agua; la fuente no precisa el tramo (ubicación aproximada).",
+      "fuente": "Segura EP (Diario Extra, 4 dic 17:23)",
+      "fecha": "4 dic, tarde"
+    },
+    {
+      "lat": -2.207,
+      "lon": -79.889,
+      "lugar": "6 de Marzo y Venezuela",
+      "canton": "Guayaquil",
+      "nivel": "acumulacion",
+      "detalle": "Acumulación de agua en la intersección (ubicación aproximada).",
+      "fuente": "Segura EP (Diario Extra, 4 dic 17:23)",
+      "fecha": "4 dic, tarde"
+    },
+    {
+      "lat": -2.192,
+      "lon": -79.882,
+      "lugar": "Centro de Guayaquil",
+      "canton": "Guayaquil",
+      "nivel": "acumulacion",
+      "detalle": "Agua junto a los bordillos y en calles del centro, con congestión hacia las 16:10; sin balance oficial (ubicación aproximada).",
+      "fuente": "El Universo 16:29 y Metro Ecuador 16:58, 4 dic",
+      "fecha": "4 dic, tarde"
+    },
+    {
+      "lat": -2.145,
+      "lon": -79.9,
+      "lugar": "Av. Francisco de Orellana (norte)",
+      "canton": "Guayaquil",
+      "nivel": "acumulacion",
+      "detalle": "Vías anegadas en la mañana; la fuente no precisa el tramo (ubicación aproximada).",
+      "fuente": "Centro TV, 4 dic",
+      "fecha": "4 dic, mañana"
     }
   ],
   "recurrentes": [
@@ -173,5 +233,5 @@
       "fuente": "El Universo, 9 nov"
     }
   ],
-  "fuentes": "SNGR (corte 3 dic 07:01 vía El Universo), INAMHI (advertencia N.º 91 y pronóstico del 4 dic vía Metro Ecuador y El Universo), INOCAR y Segura EP (pleamares y aguajes vía El Universo y Metro Ecuador)"
+  "fuentes": "Segura EP (Diario Extra, 4 dic), El Universo y Metro Ecuador (4 dic), Centro TV (4 dic), SNGR (corte 3 dic 07:01 vía El Universo), INAMHI (actualización de la tarde del 4 dic vía El Universo), INOCAR y Segura EP (pleamares y aguajes vía El Universo y Metro Ecuador)"
 }
