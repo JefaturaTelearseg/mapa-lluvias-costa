@@ -1,37 +1,33 @@
 {
-  "actualizado": "2026-12-03T18:15:00-05:00",
-  "actualizado_texto": "jueves 3 dic 2026, 18:15",
+  "actualizado": "2026-12-04T06:20:00-05:00",
+  "actualizado_texto": "viernes 4 dic 2026, 06:20",
   "alertas": [
     {
       "tipo": "aviso",
-      "texto": "INAMHI: advertencia N.º 91 vigente hasta el viernes 4 dic, 19:00. Esta noche y madrugada (19:00–07:00): lluvias fuertes en Guayaquil, Durán, Samborondón, Daule, Milagro, Yaguachi, El Triunfo, Balzar, Colimes, El Empalme, Santa Lucía y Salitre; moderadas en Naranjal, Balao, Tenguel, Nobol, Pedro Carbo y Playas."
+      "texto": "INAMHI: advertencia N.º 91 vigente hasta hoy viernes 4 dic, 19:00. Hoy de 07:00 a 19:00: lluvias moderadas en Durán, Milagro, Yaguachi, El Triunfo, Naranjal, Balao, Tenguel, Salitre y Santa Lucía; en El Oro en la mañana (Machala, El Guabo, Arenillas, Las Lajas, Zaruma); en Los Ríos (Babahoyo, Vinces, Urdaneta), Santa Elena y Santo Domingo. Guayaquil y Samborondón: lluvia leve."
     },
     {
       "tipo": "desborde",
-      "texto": "SNGR (corte 3 dic 07:01): 22 ríos y esteros desbordados, 16 en Guayas (Daule, Pula, Congo, Puca, Macul, Milagro, Salitre, Vinces, Los Amarillos; en Durán, esteros Cantagallo y La Mona) y 6 en Los Ríos (Babahoyo, Urdaneta). Río Chimbo desbordado en Bucay: 7 personas rescatadas (3 dic)."
-    },
-    {
-      "tipo": "inundacion",
-      "texto": "Babahoyo: el agua entró a la Terminal Terrestre y afectó calles y barrios tras la lluvia del 2 dic (El Comercio, 3 dic). Laurel (Daule): calles anegadas en el malecón (2 dic 18:15). Sin calles anegadas nuevas en Guayaquil, Durán ni Samborondón desde el 1 dic."
+      "texto": "SNGR (corte 3 dic 07:01): 22 ríos y esteros desbordados en Guayas (Daule, Pula, Congo, Puca, Macul, Milagro, Salitre, Vinces, Los Amarillos; en Durán, esteros Cantagallo y La Mona) y Los Ríos (Babahoyo, Urdaneta). El Oro: quebrada Sacacay desbordada anegó sectores de Piñas (3 dic)."
     },
     {
       "tipo": "via",
-      "texto": "Cuenca–Girón–Pasaje (sector El Pongo): un carril con paso controlado tras el deslizamiento del 2 dic (ECU 911, 3 dic 09:35). MIT/ECU 911 (2 dic 13:05): E-25 Babahoyo–Jujan con agua; Alóag–Santo Domingo km 82–83 cerrada o con paso controlado; socavones con paso parcial en Manabí."
+      "texto": "Vía Zhud–Cochancay–El Triunfo bloqueada cerca de Javín por desborde de una quebrada, con agua y lodo y conductores atrapados (Teleamazonas, 3 dic 21:06). Cuenca–Girón–Pasaje km 44 (El Pongo) en inspección técnica; La Victoria–Puente Puyango (E25) habilitada con maquinaria (COE, 3 dic 22:39)."
+    },
+    {
+      "tipo": "inundacion",
+      "texto": "Sin calles anegadas nuevas reportadas en Guayaquil, Durán ni Samborondón tras la noche del 3 dic (hasta las 06:00). Babahoyo: agua en la Terminal Terrestre y barrios tras la lluvia del 2 dic (El Comercio, 3 dic)."
     },
     {
       "tipo": "marea",
-      "texto": "INOCAR: sin aguaje (el próximo es del 8 al 11 dic). Próxima pleamar en Guayaquil-río: viernes 4 a las 03:04 (4,32 m), durante las lluvias fuertes previstas para la madrugada."
+      "texto": "INOCAR: sin aguaje (el próximo es del 8 al 11 dic). Pleamar en Guayaquil-río hoy: 03:04 (4,32 m) y 15:49 (4,13 m)."
     }
   ],
   "marea": {
-    "titulo": "Sin aguaje · próxima pleamar viernes 4 a las 03:04 (4,32 m), con lluvia fuerte prevista",
+    "titulo": "Sin aguaje · pleamar hoy 03:04 (4,32 m) y 15:49 (4,13 m); próximo aguaje 8–11 dic",
     "altura": "4,32 m",
-    "texto": "INOCAR, pleamar en Guayaquil-río: hoy, jueves 3, a las 02:04 (4,32 m) y 14:43 (4,02 m). Viernes 4 a las 03:04 (4,32 m) y 15:49 (4,13 m). Sábado 5: horas y alturas estimadas (~). No es aguaje: el próximo es del 8 al 11 dic y el de mayor intensidad del 23 al 26 dic. Ojo: la pleamar de las 03:04 del viernes coincide con las lluvias fuertes que el INAMHI prevé de 19:00 a 07:00 en Guayaquil, Durán y Samborondón; advertencia vigente hasta el viernes 4, 19:00.",
+    "texto": "INOCAR, pleamar en Guayaquil-río: hoy, viernes 4, a las 03:04 (4,32 m) y 15:49 (4,13 m). Sábado 5 y domingo 6: horas y alturas estimadas (~). No es aguaje: el próximo es del 8 al 11 dic y el de mayor intensidad del 23 al 26 dic; Segura EP prevé pleamares de 4,30 a 4,40 m en esos días. Advertencia de lluvias del INAMHI vigente hasta hoy, 19:00.",
     "horas": [
-      {
-        "dia": "Jue 3",
-        "hora": "02:04 (4,32 m) y 14:43 (4,02 m)"
-      },
       {
         "dia": "Vie 4",
         "hora": "03:04 (4,32 m) y 15:49 (4,13 m)"
@@ -39,9 +35,13 @@
       {
         "dia": "Sáb 5",
         "hora": "~04:00 (~4,3 m) y ~16:50 (~4,2 m)"
+      },
+      {
+        "dia": "Dom 6",
+        "hora": "~04:50 (~4,3 m) y ~17:40 (~4,2 m)"
       }
     ],
-    "nota": "Horas y alturas oficiales del INOCAR para Guayaquil-río del 2 al 4 dic (El Universo, 1 dic 20:05); las del sábado 5 son estimadas (~). Fechas de aguaje: INOCAR y Segura EP (Metro Ecuador, 1 dic). El nivel observado puede ser mayor por lluvia y caudal del río. Evitar zonas bajas y esteros unas 2 h antes y después de la pleamar.",
+    "nota": "Horas y alturas oficiales del INOCAR para Guayaquil-río hasta el 4 dic (El Universo, 1 y 3 dic); las del sábado 5 y domingo 6 son estimadas (~). Fechas de aguaje: INOCAR y Segura EP (Metro Ecuador, 1 dic). El nivel observado puede ser mayor por lluvia y caudal del río. Evitar zonas bajas y esteros unas 2 h antes y después de la pleamar.",
     "zonas": [
       {
         "lat": -2.23,
@@ -74,7 +74,7 @@
         "titulo": "Puerto Bolívar y costa de El Oro"
       }
     ],
-    "zonas_texto": "Zona baja o cercana a esteros. No hay aguaje (el próximo es del 8 al 11 dic), pero la pleamar llega a 4,32 m el viernes 4 a las 03:04, en plena franja de lluvias fuertes previstas por el INAMHI: precaución en el sur de Guayaquil, Entre Ríos y Los Arcos (La Puntilla) y las riberas de Samborondón y Durán en la madrugada."
+    "zonas_texto": "Zona baja o cercana a esteros. No hay aguaje (el próximo es del 8 al 11 dic); pleamar de 4,13 m hoy a las 15:49. Precaución normal en el sur de Guayaquil, La Puntilla (Entre Ríos, Los Arcos) y las riberas de Samborondón y Durán si llueve cerca de la pleamar."
   },
   "tramos": [
     {
@@ -82,40 +82,40 @@
       "riesgo": "medio",
       "nombre": "Troncal Sur: Durán – Machala – Arenillas",
       "clientes": "AQ1 y Biomar",
-      "situacion": "INAMHI esta noche (19:00–07:00): lluvias fuertes en Durán, Milagro, Yaguachi y El Triunfo; moderadas en Naranjal, Balao y Tenguel. SNGR (3 dic 07:01): ríos Milagro (centro) y Los Amarillos (sur de Jujan) desbordados y, en Durán, esteros Cantagallo y La Mona; río Chimbo desbordado en Bucay. Sin cierres en la Troncal Sur. Cuenca–Girón–Pasaje (El Pongo) con un carril y paso controlado (3 dic 09:35); en la parte alta de El Oro, deslizamientos y socavones (Saracay–Balsas, Las Lajas–Puyango).",
-      "recomendacion": "Salir y circular con precaución; reducir la velocidad entre Durán, Taura, Naranjal, Balao, Machala y Santa Rosa, sobre todo esta noche y en la madrugada, evitar el centro de Milagro, no cruzar tramos con agua y evitar las vías de la parte alta de El Oro y la Cuenca–Girón–Pasaje si no es necesario."
+      "situacion": "INAMHI hoy (07:00–19:00): lluvias moderadas en Durán, Yaguachi, Milagro, El Triunfo, Naranjal, Balao y Tenguel, y en la mañana en Machala, El Guabo, Arenillas y la parte alta de El Oro. SNGR (3 dic 07:01): ríos Milagro (centro) y Los Amarillos (sur de Jujan) desbordados y, en Durán, esteros Cantagallo y La Mona. Vía Zhud–Cochancay–El Triunfo bloqueada cerca de Javín por desborde de quebrada (3 dic 21:06). En El Oro: quebrada Sacacay anegó sectores de Piñas; árboles y deslizamientos en Saracay–Balsas y Saracay–Piñas; Cuenca–Girón–Pasaje km 44 (El Pongo) en inspección técnica; La Victoria–Puente Puyango habilitada con maquinaria (3 dic). Sin cierres reportados en la Troncal Sur.",
+      "recomendacion": "Salir y circular con precaución; reducir la velocidad entre Durán, Taura, Naranjal, Balao, Machala y Santa Rosa, sobre todo en la mañana, evitar el centro de Milagro y la vía Zhud–Cochancay–El Triunfo, no cruzar tramos con agua y evitar las vías de la parte alta de El Oro y la Cuenca–Girón–Pasaje si no es necesario."
     },
     {
       "id": "urb",
       "riesgo": "medio",
       "nombre": "Guayaquil, Samborondón y Durán",
       "clientes": "AQ1 y Biomar",
-      "situacion": "Sin calles anegadas nuevas en Guayaquil, Samborondón ni Durán desde la tarde del 1 dic. INAMHI: lluvias fuertes esta noche y madrugada (19:00–07:00) en Guayaquil, Durán y Samborondón; con tormenta, riesgo de anegación en la vía a Samborondón y La Puntilla. Pleamar de 4,32 m el viernes a las 03:04. En Durán, la SNGR mantiene desbordados los esteros Cantagallo (Ataulfo) y La Mona (La Ensenada) en la zona rural (3 dic 07:01).",
-      "recomendacion": "Salir y circular con precaución; esta noche y en la madrugada reducir la velocidad en Guayaquil (vía a Daule, Mapasingue, norte), en Samborondón tomar con cuidado la av. Samborondón y La Puntilla (Entre Ríos, Los Arcos) cerca de la pleamar de las 03:04, y en Durán evitar El Recreo y no cruzar los caminos con agua de Ataulfo y La Ensenada."
+      "situacion": "Sin calles anegadas nuevas reportadas en Guayaquil, Samborondón ni Durán tras la noche del 3 dic (hasta las 06:00 de hoy). INAMHI hoy (07:00–19:00): lluvia leve en Guayaquil y Samborondón y moderada en Durán; advertencia hasta las 19:00. Pleamar de 4,13 m hoy a las 15:49, sin aguaje. En Durán, la SNGR mantiene desbordados los esteros Cantagallo (Ataulfo) y La Mona (La Ensenada) en la zona rural (3 dic 07:01).",
+      "recomendacion": "Salir y circular con precaución; en Guayaquil reducir la velocidad si llueve (vía a Daule, Mapasingue, norte), en Samborondón tomar con cuidado la av. Samborondón y La Puntilla (Entre Ríos, Los Arcos) y en Durán evitar El Recreo si llueve y no cruzar los caminos con agua de Ataulfo y La Ensenada."
     },
     {
       "id": "costa",
       "riesgo": "bajo",
       "nombre": "Vía a la Costa y Ruta del Spondylus",
       "clientes": "Biomar (AQ1 hasta Chongón y Cerecita)",
-      "situacion": "Sin reportes de calzada con agua en la Vía a la Costa, Playas ni Santa Elena; la SNGR no lista desbordes en Santa Elena (3 dic 07:01). INAMHI: lluvias moderadas en Santa Elena y en Playas esta noche y madrugada.",
-      "recomendacion": "Salir y circular con precaución en la Vía a la Costa, Playas, Posorja y la Ruta del Spondylus; reducir la velocidad si llueve en la noche y la madrugada."
+      "situacion": "Sin reportes de calzada con agua en la Vía a la Costa, Playas ni Santa Elena; la SNGR no lista desbordes en Santa Elena (3 dic 07:01). INAMHI hoy (07:00–19:00): lluvias moderadas en Santa Elena y leves en Playas, La Libertad y Salinas.",
+      "recomendacion": "Salir y circular con precaución en la Vía a la Costa, Playas, Posorja y la Ruta del Spondylus; reducir la velocidad si llueve."
     },
     {
       "id": "manabi",
       "riesgo": "medio",
       "nombre": "Guayaquil – Manabí hasta Pedernales",
       "clientes": "AQ1 y Biomar",
-      "situacion": "ECU 911/MIT (2 dic 13:05): socavones con paso parcial en Rocafuerte–Tosagua km 187, San José de Chamanga–Pedernales, Montecristi–Jaramijó y Canuto–Calceta; paso parcial en Tosagua–Bahía km 5 (Verdún). La SNGR no lista ríos desbordados en Manabí (3 dic 07:01). INAMHI hoy: lluvias moderadas al final de la tarde en Manta, Portoviejo, Chone, El Carmen, Jipijapa y Montecristi; advertencia hasta el viernes 4.",
-      "recomendacion": "Salir y circular con precaución; prever paso parcial en Tosagua, Chamanga, Montecristi–Jaramijó y Calceta, reducir la velocidad de noche y no cruzar quebradas ni tramos con agua."
+      "situacion": "Sin reportes viales nuevos en Manabí desde el 2 dic, cuando el ECU 911/MIT reportó socavones con paso parcial en Rocafuerte–Tosagua km 187, San José de Chamanga–Pedernales, Montecristi–Jaramijó, Canuto–Calceta y Tosagua–Bahía km 5 (Verdún). La SNGR no lista ríos desbordados en Manabí (3 dic 07:01). INAMHI hoy: lluvias moderadas en Paján, Olmedo y Manga del Cura; leves en Manta, Portoviejo, Chone y Jipijapa.",
+      "recomendacion": "Salir y circular con precaución; prever paso parcial en Tosagua, Chamanga, Montecristi–Jaramijó y Calceta (último reporte 2 dic), reducir la velocidad y no cruzar quebradas ni tramos con agua."
     },
     {
       "id": "quevedo",
       "riesgo": "alto",
       "nombre": "Guayaquil – Quevedo – Santo Domingo",
       "clientes": "AQ1",
-      "situacion": "SNGR (3 dic 07:01): río Daule desbordado en Santa Lucía, Colimes y Balzar; ríos Congo y Puca en Balzar, Pula en Laurel (Daule), Pula, Macul y Guabito en Palestina, Salitre y Vinces en Salitre; en Los Ríos, ríos San Pablo, Chilintomo, Babahoyo y Caracol en Babahoyo y Pijullo en Urdaneta. Agua en la Terminal Terrestre de Babahoyo (El Comercio, 3 dic). ECU 911 (2 dic 13:05): E-25 Babahoyo–Jujan con agua, vía a Montalvo km 203–204 anegada, Alóag–Santo Domingo km 82–83 cerrada o con paso controlado. INAMHI esta noche: lluvias fuertes en Daule, Balzar, Colimes, El Empalme, Santa Lucía, Palestina y Salitre.",
-      "recomendacion": "Salir y circular con precaución; reducir la velocidad entre Daule, Balzar, El Empalme, Quevedo, Buena Fe y Santo Domingo, evitar circular de noche si no es necesario, confirmar el paso en Alóag–Santo Domingo y no cruzar tramos con agua."
+      "situacion": "SNGR (3 dic 07:01): río Daule desbordado en Santa Lucía, Colimes y Balzar; ríos Congo y Puca en Balzar, Pula en Laurel (Daule), Pula, Macul y Guabito en Palestina, Salitre y Vinces en Salitre; en Los Ríos, ríos San Pablo, Chilintomo (junto a la E-25 Jujan–Babahoyo), Babahoyo y Caracol en Babahoyo y Pijullo en Urdaneta. INAMHI alertó anoche (21:55) de lluvias fuertes con tormenta en Valencia, Buena Fe y Quevedo; hoy, lluvias moderadas en Santa Lucía, Salitre, Palestina, Babahoyo, Vinces y Santo Domingo. Alóag–Santo Domingo km 82–83: sin reporte nuevo desde el 2 dic (estaba cerrada o con paso controlado).",
+      "recomendacion": "Salir y circular con precaución; reducir la velocidad entre Daule, Balzar, El Empalme, Quevedo, Buena Fe y Santo Domingo, evitar circular de noche si no es necesario y no cruzar tramos con agua."
     }
   ],
   "desbordes": [
@@ -216,35 +216,35 @@
       "lugar": "Balneario Aguas Claras (Bucay)",
       "detalle": "Río Chimbo desbordado con aumento de caudal; 7 personas (5 niños) quedaron atrapadas y fueron rescatadas por Bomberos, sin heridos (ubicación de la cabecera cantonal)",
       "fuente": "ECU 911 y Bomberos (El Comercio, 3 dic 09:24)"
+    },
+    {
+      "lat": -3.68,
+      "lon": -79.68,
+      "lugar": "Piñas (Piñas)",
+      "detalle": "Quebrada Sacacay desbordada; anegó varios sectores del cantón (ubicación de la cabecera cantonal)",
+      "fuente": "SNGR (Primicias, 3 dic 22:48)"
     }
   ],
   "inundaciones": [
     {
-      "lat": -1.83,
-      "lon": -79.95,
-      "lugar": "Malecón de Laurel (Daule)",
-      "detalle": "2 dic, 18:15: calles anegadas en el malecón de la parroquia Laurel, según videos del ECU 911; la SNGR reporta desborde del río Daule y CELEC descarga 750 a 950 m³/s de Daule-Peripa (ubicación aproximada).",
-      "fuente": "ECU 911, SNGR y CELEC (Primicias, 2 dic 18:15–18:18)"
-    },
-    {
       "lat": -2.1355,
       "lon": -79.863,
       "lugar": "Entre Ríos, La Puntilla (Samborondón)",
-      "detalle": "Sin calles anegadas reportadas en Samborondón del 1 al 3 dic. Último reporte: la SNGR ubicó el desborde del río Daule en la ciudadela Entre Ríos (corte 30 nov 23:00); el corte del 3 dic no lo lista. INAMHI prevé lluvia fuerte esta noche y pleamar de 4,32 m el viernes a las 03:04 (ubicación aproximada).",
+      "detalle": "Sin calles anegadas reportadas en Samborondón del 1 al 4 dic (hasta las 06:00). Último reporte: la SNGR ubicó el desborde del río Daule en la ciudadela Entre Ríos (corte 30 nov 23:00); el corte del 3 dic no lo lista. INAMHI: lluvia leve hoy (ubicación aproximada).",
       "fuente": "Último reporte conocido: SNGR, corte 30 nov 23:00 (Teleamazonas, 1 dic)"
     },
     {
       "lat": -2.165,
       "lon": -79.828,
       "lugar": "El Recreo (Durán)",
-      "detalle": "Sin calles anegadas reportadas en Durán del 1 al 3 dic; la SNGR mantiene desbordados los esteros Cantagallo y La Mona en la zona rural (3 dic 07:01). Último reporte con calles anegadas en El Recreo: segunda etapa bajo el agua tras la tormenta del 13 nov. INAMHI prevé lluvia fuerte esta noche (ubicación aproximada).",
+      "detalle": "Sin calles anegadas reportadas en Durán del 1 al 4 dic (hasta las 06:00); la SNGR mantiene desbordados los esteros Cantagallo y La Mona en la zona rural (3 dic 07:01). Último reporte con calles anegadas en El Recreo: segunda etapa bajo el agua tras la tormenta del 13 nov. INAMHI: lluvia moderada hoy (ubicación aproximada).",
       "fuente": "SNGR (El Universo, 3 dic); última lluvia fuerte reportada (Radiocentro, 13 nov)"
     },
     {
       "lat": -2.13,
       "lon": -79.595,
       "lugar": "Calles de Milagro (Milagro)",
-      "detalle": "Río Milagro desbordado en varios sectores del centro (SNGR, 3 dic 07:01); lluvia fuerte prevista esta noche (ubicación de la ciudad).",
+      "detalle": "Río Milagro desbordado en varios sectores del centro (SNGR, 3 dic 07:01); lluvia moderada prevista hoy (ubicación de la ciudad).",
       "fuente": "SNGR, corte 3 dic 07:01 (El Universo 09:33 y El Comercio 10:34, 3 dic)"
     },
     {
@@ -253,6 +253,13 @@
       "lugar": "Babahoyo (Babahoyo)",
       "detalle": "Tras la lluvia del 2 dic el agua entró a la Terminal Terrestre y afectó varias calles y barrios; ríos San Pablo, Chilintomo, Babahoyo y Caracol desbordados (ubicación aproximada).",
       "fuente": "El Comercio, 3 dic 09:24; SNGR, corte 3 dic 07:01 (El Universo 09:33 y El Comercio 10:34, 3 dic)"
+    },
+    {
+      "lat": -3.68,
+      "lon": -79.68,
+      "lugar": "Sectores de Piñas (Piñas)",
+      "detalle": "El desborde de la quebrada Sacacay anegó varios sectores del cantón el 3 dic; la fuente no precisa cuáles (ubicación de la cabecera cantonal).",
+      "fuente": "SNGR (Primicias, 3 dic 22:48)"
     }
   ],
   "vias": [
@@ -260,79 +267,51 @@
       "lat": -1.88,
       "lon": -79.53,
       "lugar": "Vía Babahoyo–Jujan, E-25 (Babahoyo)",
-      "detalle": "Acumulación de agua en los dos carriles; el río Chilintomo sigue desbordado junto a la vía (ubicación aproximada).",
-      "fuente": "MIT y ECU 911, corte 2 dic 13:05 (El Universo, 2 dic 13:21); SNGR, corte 2 dic 07:00 (El Universo 11:08 y El Diario 15:22, 2 dic)"
+      "detalle": "El río Chilintomo sigue desbordado junto a la vía (SNGR, 3 dic); el 2 dic hubo agua en los dos carriles (ubicación aproximada).",
+      "fuente": "SNGR, corte 3 dic 07:01 (El Universo, 3 dic 09:33)"
     },
     {
-      "lat": -1.79,
-      "lon": -79.29,
-      "lugar": "Vía a Montalvo, km 203–204 (Montalvo)",
-      "detalle": "Anegación que ocupa los dos carriles; paso parcialmente habilitado (ubicación aproximada).",
-      "fuente": "MIT y ECU 911, corte 2 dic 13:05 (El Universo, 2 dic 13:21)"
-    },
-    {
-      "lat": -0.32,
-      "lon": -78.95,
-      "lugar": "Alóag–Santo Domingo, km 82–83, Unión del Toachi (Santo Domingo)",
-      "detalle": "Tramo Unión del Toachi–Santo Domingo cerrado por inestabilidad del talud y deslizamiento; el reporte también indica paso controlado en el km 83 solo para livianos y medianos. Confirmar antes de usarla (ubicación aproximada).",
-      "fuente": "MIT y ECU 911, corte 2 dic 13:05 (El Universo, 2 dic 13:21)"
-    },
-    {
-      "lat": -0.93,
-      "lon": -80.4,
-      "lugar": "Rocafuerte–Tosagua, km 187 (Tosagua)",
-      "detalle": "Socavón; un carril y medio habilitado (ubicación aproximada).",
-      "fuente": "MIT y ECU 911, corte 2 dic 13:05 (El Universo, 2 dic 13:21)"
-    },
-    {
-      "lat": -0.79,
-      "lon": -80.27,
-      "lugar": "Tosagua–Bahía, km 5, sector Verdún (Tosagua)",
-      "detalle": "Paso parcial (ubicación aproximada).",
-      "fuente": "MIT y ECU 911, corte 2 dic 13:05 (El Universo, 2 dic 13:21)"
-    },
-    {
-      "lat": 0.17,
-      "lon": -80.02,
-      "lugar": "San José de Chamanga–Pedernales (Pedernales)",
-      "detalle": "Socavón; paso parcial (ubicación aproximada).",
-      "fuente": "MIT y ECU 911, corte 2 dic 13:05 (El Universo, 2 dic 13:21)"
-    },
-    {
-      "lat": -0.99,
-      "lon": -80.68,
-      "lugar": "Montecristi–Jaramijó (Montecristi)",
-      "detalle": "Socavón; paso parcial (ubicación aproximada).",
-      "fuente": "MIT y ECU 911, corte 2 dic 13:05 (El Universo, 2 dic 13:21)"
-    },
-    {
-      "lat": -0.8,
-      "lon": -80.2,
-      "lugar": "Canuto–Calceta, sector Canuto (Chone)",
-      "detalle": "Socavón a la altura de Canuto; paso parcial (ubicación aproximada).",
-      "fuente": "MIT y ECU 911, corte 2 dic 13:05 (El Universo, 2 dic 13:21)"
-    },
-    {
-      "lat": -3.66,
-      "lon": -79.86,
-      "lugar": "Saracay–Balsas, sector Las Acacias (Piñas)",
-      "detalle": "Socavón; circulación por un carril (ubicación aproximada).",
-      "fuente": "MIT y ECU 911, corte 2 dic 13:05 (El Universo, 2 dic 13:21)"
-    },
-    {
-      "lat": -3.86,
-      "lon": -80.06,
-      "lugar": "Las Lajas–Puyango (Las Lajas)",
-      "detalle": "Deslizamiento que obstruye ambos carriles (ubicación aproximada).",
-      "fuente": "MIT y ECU 911, corte 2 dic 13:05 (El Universo, 2 dic 13:21)"
+      "lat": -2.4,
+      "lon": -79.2,
+      "lugar": "Zhud–Cochancay–El Triunfo, sector Javín (Cañar)",
+      "detalle": "Bloqueada por el desborde de una quebrada, con agua y lodo sobre la calzada; conductores atrapados, sin heridos (ubicación aproximada).",
+      "fuente": "Teleamazonas, 3 dic 21:06"
     },
     {
       "lat": -3.22,
       "lon": -79.24,
-      "lugar": "Cuenca–Girón–Pasaje, sector El Pongo (Girón, Azuay)",
-      "detalle": "Un carril habilitado con paso controlado por la CTE tras el deslizamiento e inundación del 2 dic en la tarde, que obligó a cerrarla (ubicación aproximada).",
-      "fuente": "ECU 911 Austro, 3 dic 09:35 (Metro Ecuador, 3 dic 09:49)"
+      "lugar": "Cuenca–Girón–Pasaje, km 44, sector El Pongo (Girón, Azuay)",
+      "detalle": "Inspección técnica tras el deslizamiento e inundación del 2 dic; en la mañana del 3 dic, un carril con paso controlado (ubicación aproximada).",
+      "fuente": "COE (El Universo, 3 dic 22:39); ECU 911 Austro (Metro Ecuador, 3 dic 09:49)"
+    },
+    {
+      "lat": -3.66,
+      "lon": -79.86,
+      "lugar": "Saracay–Balsas y Saracay–Piñas (Piñas)",
+      "detalle": "Afectaciones por caída de árboles y deslizamientos (reportes en redes sociales, no oficiales; ubicación aproximada).",
+      "fuente": "Primicias, 3 dic 22:48"
+    },
+    {
+      "lat": -3.95,
+      "lon": -80.1,
+      "lugar": "La Victoria–Puente Puyango, E25, sector Tigre 1 (Las Lajas)",
+      "detalle": "Eje Vial Binacional 2 habilitado, con maquinaria en espera (ubicación aproximada).",
+      "fuente": "COE (El Universo, 3 dic 22:39)"
+    },
+    {
+      "lat": -3.79,
+      "lon": -79.93,
+      "lugar": "Camino rural, parroquia El Ingenio (Marcabelí)",
+      "detalle": "La crecida de un río cubrió parte del camino hacia las 16:00 del 3 dic (video; ubicación aproximada).",
+      "fuente": "Primicias, 3 dic 22:48"
+    },
+    {
+      "lat": 0.6,
+      "lon": -79.55,
+      "lugar": "Esmeraldas–Quinindé, E20 (Quinindé)",
+      "detalle": "Trabajos de remoción de deslizamientos en curso (ubicación aproximada).",
+      "fuente": "COE (El Universo, 3 dic 22:39)"
     }
   ],
-  "fuentes": "SNGR (corte 3 dic 07:01 vía El Universo y El Comercio), INAMHI (advertencia N.º 91 y pronóstico 3–4 dic vía El Universo y Metro Ecuador), ECU 911 y MIT (estado de vías 2 dic 13:05 vía El Universo; Cuenca–Girón–Pasaje vía Metro Ecuador, 3 dic; Laurel vía Primicias), El Comercio (Babahoyo y Bucay, 3 dic), CELEC (Primicias, 2 dic), INOCAR (pleamares vía El Universo)"
+  "fuentes": "SNGR (corte 3 dic 07:01 vía El Universo; Piñas vía Primicias), INAMHI (advertencia N.º 91 y pronóstico del 4 dic vía Metro Ecuador y El Universo), COE y Fuerzas Armadas (El Universo, 3 dic 22:39), Teleamazonas (Zhud–Cochancay, 3 dic), Primicias (El Oro y Los Ríos, 3 dic), ECU 911 Austro (Metro Ecuador, 3 dic), El Comercio (Babahoyo, 3 dic), INOCAR y Segura EP (pleamares y aguajes vía El Universo y Metro Ecuador)"
 }

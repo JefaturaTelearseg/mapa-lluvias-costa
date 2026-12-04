@@ -1,33 +1,29 @@
 {
-  "actualizado": "2026-12-03T18:15:00-05:00",
-  "actualizado_texto": "jueves 3 dic 2026, 18:15",
+  "actualizado": "2026-12-04T06:20:00-05:00",
+  "actualizado_texto": "viernes 4 dic 2026, 06:20",
   "alertas": [
     {
       "tipo": "aviso",
-      "texto": "INAMHI: lluvias fuertes esta noche y madrugada (19:00–07:00) en Guayaquil, Durán y Samborondón; con tormenta hay riesgo de anegación en la vía a Samborondón y La Puntilla. Advertencia N.º 91 vigente hasta el viernes 4 dic, 19:00."
+      "texto": "INAMHI hoy viernes 4 dic (07:00–19:00): lluvia leve en Guayaquil y Samborondón y moderada en Durán. Advertencia N.º 91 vigente hasta las 19:00."
     },
     {
       "tipo": "aviso",
-      "texto": "Sin calles anegadas nuevas reportadas en Guayaquil, Samborondón ni Durán desde la tarde del 1 dic."
+      "texto": "Sin calles anegadas nuevas reportadas en Guayaquil, Samborondón ni Durán tras la noche del 3 dic (hasta las 06:00); último reporte de calles con agua en la ciudad: tarde del 1 dic."
     },
     {
       "tipo": "aviso",
-      "texto": "Durán: la SNGR mantiene desbordados los esteros Cantagallo (recinto Ataulfo) y La Mona (recinto La Ensenada) (corte 3 dic 07:01). Samborondón: sin reportes nuevos; precaución en La Puntilla en la madrugada."
+      "texto": "Durán: la SNGR mantiene desbordados los esteros Cantagallo (recinto Ataulfo) y La Mona (recinto La Ensenada) (corte 3 dic 07:01). Samborondón: sin reportes nuevos; precaución en La Puntilla si llueve cerca de la pleamar."
     },
     {
       "tipo": "marea",
-      "texto": "INOCAR: sin aguaje (el próximo es del 8 al 11 dic). Próxima pleamar en Guayaquil-río: viernes 4 a las 03:04 (4,32 m), en plena franja de lluvia fuerte prevista."
+      "texto": "INOCAR: sin aguaje (el próximo es del 8 al 11 dic). Pleamar en Guayaquil-río hoy: 03:04 (4,32 m) y 15:49 (4,13 m)."
     }
   ],
   "marea": {
-    "titulo": "Sin aguaje · próxima pleamar viernes 4 a las 03:04 (4,32 m), con lluvia fuerte prevista",
+    "titulo": "Sin aguaje · pleamar hoy 03:04 (4,32 m) y 15:49 (4,13 m); próximo aguaje 8–11 dic",
     "altura": "4,32 m",
-    "texto": "INOCAR, pleamar en Guayaquil-río: hoy, jueves 3, a las 02:04 (4,32 m) y 14:43 (4,02 m). Viernes 4 a las 03:04 (4,32 m) y 15:49 (4,13 m). Sábado 5: horas y alturas estimadas (~). No es aguaje: el próximo es del 8 al 11 dic y el de mayor intensidad del 23 al 26 dic. Ojo: la pleamar de las 03:04 del viernes coincide con las lluvias fuertes que el INAMHI prevé de 19:00 a 07:00 en Guayaquil, Durán y Samborondón; advertencia vigente hasta el viernes 4, 19:00.",
+    "texto": "INOCAR, pleamar en Guayaquil-río: hoy, viernes 4, a las 03:04 (4,32 m) y 15:49 (4,13 m). Sábado 5 y domingo 6: horas y alturas estimadas (~). No es aguaje: el próximo es del 8 al 11 dic y el de mayor intensidad del 23 al 26 dic; Segura EP prevé pleamares de 4,30 a 4,40 m en esos días. Advertencia de lluvias del INAMHI vigente hasta hoy, 19:00.",
     "horas": [
-      {
-        "dia": "Jue 3",
-        "hora": "02:04 (4,32 m) y 14:43 (4,02 m)"
-      },
       {
         "dia": "Vie 4",
         "hora": "03:04 (4,32 m) y 15:49 (4,13 m)"
@@ -35,9 +31,13 @@
       {
         "dia": "Sáb 5",
         "hora": "~04:00 (~4,3 m) y ~16:50 (~4,2 m)"
+      },
+      {
+        "dia": "Dom 6",
+        "hora": "~04:50 (~4,3 m) y ~17:40 (~4,2 m)"
       }
     ],
-    "nota": "Horas y alturas oficiales del INOCAR para Guayaquil-río del 2 al 4 dic (El Universo, 1 dic 20:05); las del sábado 5 son estimadas (~). Fechas de aguaje: INOCAR y Segura EP (Metro Ecuador, 1 dic). El nivel observado puede ser mayor por lluvia y caudal del río. Evitar zonas bajas y esteros unas 2 h antes y después de la pleamar."
+    "nota": "Horas y alturas oficiales del INOCAR para Guayaquil-río hasta el 4 dic (El Universo, 1 y 3 dic); las del sábado 5 y domingo 6 son estimadas (~). Fechas de aguaje: INOCAR y Segura EP (Metro Ecuador, 1 dic). El nivel observado puede ser mayor por lluvia y caudal del río. Evitar zonas bajas y esteros unas 2 h antes y después de la pleamar."
   },
   "puntos": [
     {
@@ -173,5 +173,5 @@
       "fuente": "El Universo, 9 nov"
     }
   ],
-  "fuentes": "SNGR (corte 3 dic 07:01 vía El Universo y El Comercio), INAMHI (advertencia N.º 91 y pronóstico 3–4 dic vía El Universo), INOCAR (pleamares 2–4 dic vía El Universo; aguajes vía Metro Ecuador)"
+  "fuentes": "SNGR (corte 3 dic 07:01 vía El Universo), INAMHI (advertencia N.º 91 y pronóstico del 4 dic vía Metro Ecuador y El Universo), INOCAR y Segura EP (pleamares y aguajes vía El Universo y Metro Ecuador)"
 }
