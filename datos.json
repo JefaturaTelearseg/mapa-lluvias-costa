@@ -1,37 +1,33 @@
 {
-  "actualizado": "2026-12-04T18:15:00-05:00",
-  "actualizado_texto": "viernes 4 dic 2026, 18:15",
+  "actualizado": "2026-12-05T06:20:00-05:00",
+  "actualizado_texto": "sábado 5 dic 2026, 06:20",
   "alertas": [
     {
       "tipo": "aviso",
-      "texto": "INAMHI (actualización después de las 17:00 del 4 dic): lluvia fuerte esta noche y madrugada del sábado en 15 cantones de Guayas (incluye Durán, Milagro, Naranjal, Playas y Puná), 11 de El Oro, 9 de Los Ríos, 3 de Manabí, Muisne y Santo Domingo; moderada en Guayaquil, Samborondón, Daule y Santa Elena."
+      "texto": "INAMHI, advertencia N.º 92: lluvias fuertes, tormentas y ráfagas desde la noche del 4 dic hasta las 22:00 del lunes 7 dic en Esmeraldas, Santo Domingo, Los Ríos, Guayas, Manabí, Santa Elena y El Oro; riesgo de desbordes en 12 provincias."
     },
     {
       "tipo": "inundacion",
-      "texto": "Hoy 4 dic: acumulación de agua en Guayaquil (Av. de las Américas, Av. Kennedy, Cdla. Bolivariana, centro y sur; Segura EP), Manta (vía a San Mateo, 48,79 mm), Santa Elena (San Pedro) y Laurel (Daule) por el río Pula."
+      "texto": "Tarde del 4 dic: calles inundadas en Pasaje (70–80 % del centro), centro de Machala y La Victoria (Las Lajas); en Guayaquil, Segura EP reportó 8 puntos con agua (Kennedy, Bolivariana, Av. Delta, Av. de las Américas y otros)."
     },
     {
       "tipo": "desborde",
-      "texto": "SNGR (corte 4 dic 07:00): 31 eventos en 13 provincias en 24 h, con 1.343 afectados. Siguen desbordados ríos en Guayas y Los Ríos (Daule, Pula, Babahoyo, Chilintomo); nuevos desbordes en Las Naves (Bolívar), La Maná (río Chipe) y Valle Hermoso (río Blanco, Santo Domingo)."
+      "texto": "Río Las Lajas desbordado en Valle Hermoso y Platanillos (El Oro, 4 dic noche); SNGR (4 dic 07:00): siguen desbordados ríos en Guayas y Los Ríos (Daule, Pula, Babahoyo, Chilintomo)."
     },
     {
       "tipo": "via",
-      "texto": "Piñas–Saracay (El Oro) cerrada por desborde y deslizamiento; Saracay–Balsas con paso parcial. Puente colapsado en el recinto La Industria (Ventanas, Los Ríos). Sozoranga–Macará cerrada por limpieza (Loja)."
+      "texto": "El Oro: Piñas–Saracay cerrada; Saracay–Balsas con paso parcial; puente El Toro (Las Lajas) cubierto por la creciente, pendiente de evaluación. Puente colapsado en La Industria (Ventanas). Loja: Celica–Alamor afectada y Sozoranga–Macará cerrada."
     },
     {
       "tipo": "marea",
-      "texto": "INOCAR: sin aguaje (el próximo es del 8 al 11 dic). Pleamar en Guayaquil-río hoy: 03:04 (4,32 m) y 15:49 (4,13 m); sábado ~04:00 y ~16:50."
+      "texto": "Sin aguaje (el próximo es del 8 al 11 dic). Pleamar estimada en Guayaquil-río hoy ~04:00 (~4,3 m) y ~16:50 (~4,2 m)."
     }
   ],
   "marea": {
-    "titulo": "Sin aguaje · pleamar hoy 03:04 (4,32 m) y 15:49 (4,13 m); próximo aguaje 8–11 dic",
-    "altura": "4,32 m",
-    "texto": "INOCAR, pleamar en Guayaquil-río: hoy, viernes 4, a las 03:04 (4,32 m) y 15:49 (4,13 m). Sábado 5 y domingo 6: horas y alturas estimadas (~). No es aguaje: el próximo es del 8 al 11 dic y el de mayor intensidad del 23 al 26 dic; Segura EP prevé pleamares de 4,30 a 4,40 m en esos días. INAMHI prevé lluvia fuerte esta noche en Durán y moderada en Guayaquil y Samborondón.",
+    "titulo": "Sin aguaje · pleamar hoy ~04:00 (~4,3 m) y ~16:50 (~4,2 m); próximo aguaje 8–11 dic",
+    "altura": "4,30 m",
+    "texto": "Pleamar en Guayaquil-río: hoy, sábado 5, ~04:00 (~4,3 m) y ~16:50 (~4,2 m); domingo 6 y lunes 7 también estimadas (~), calculadas desde la tabla oficial del INOCAR hasta el 4 dic (03:04, 4,32 m). No es aguaje: el próximo es del 8 al 11 dic y el de mayor intensidad del 23 al 26 dic. INAMHI (advertencia N.º 92) prevé lluvias fuertes en Guayas hasta el lunes 7 dic a las 22:00.",
     "horas": [
-      {
-        "dia": "Vie 4",
-        "hora": "03:04 (4,32 m) y 15:49 (4,13 m)"
-      },
       {
         "dia": "Sáb 5",
         "hora": "~04:00 (~4,3 m) y ~16:50 (~4,2 m)"
@@ -39,9 +35,13 @@
       {
         "dia": "Dom 6",
         "hora": "~04:50 (~4,3 m) y ~17:40 (~4,2 m)"
+      },
+      {
+        "dia": "Lun 7",
+        "hora": "~05:40 (~4,3 m) y ~18:30 (~4,2 m)"
       }
     ],
-    "nota": "Horas y alturas oficiales del INOCAR para Guayaquil-río hasta el 4 dic (El Universo, 1 y 3 dic); las del sábado 5 y domingo 6 son estimadas (~). Fechas de aguaje: INOCAR y Segura EP (Metro Ecuador, 1 dic). El nivel observado puede ser mayor por lluvia y caudal del río. Evitar zonas bajas y esteros unas 2 h antes y después de la pleamar.",
+    "nota": "No se encontró la tabla oficial del INOCAR para el 5–7 dic: las horas y alturas son estimadas (~) a partir de la del 4 dic (El Universo, 1 y 3 dic). Fechas de aguaje: INOCAR y Segura EP (Metro Ecuador, 1 dic). El nivel observado puede ser mayor por lluvia y caudal del río. Evitar zonas bajas y esteros unas 2 h antes y después de la pleamar.",
     "zonas": [
       {
         "lat": -2.23,
@@ -74,7 +74,7 @@
         "titulo": "Puerto Bolívar y costa de El Oro"
       }
     ],
-    "zonas_texto": "Zona baja o cercana a esteros. No hay aguaje (el próximo es del 8 al 11 dic); próxima pleamar ~04:00 del sábado (~4,3 m). Precaución normal en el sur de Guayaquil, La Puntilla (Entre Ríos, Los Arcos) y las riberas de Samborondón y Durán si llueve cerca de la pleamar."
+    "zonas_texto": "Zona baja o cercana a esteros. No hay aguaje (el próximo es del 8 al 11 dic); pleamar estimada hoy ~16:50 (~4,2 m). Precaución en el sur de Guayaquil, La Puntilla (Entre Ríos, Los Arcos) y las riberas de Samborondón y Durán si llueve cerca de la pleamar."
   },
   "tramos": [
     {
@@ -82,23 +82,23 @@
       "riesgo": "medio",
       "nombre": "Troncal Sur: Durán – Machala – Arenillas",
       "clientes": "AQ1 y Biomar",
-      "situacion": "INAMHI (actualización 4 dic tarde): lluvia fuerte esta noche y madrugada del sábado en Durán, Naranjal, Milagro y 11 cantones de El Oro. El Oro: Piñas–Saracay cerrada por desborde de río y deslizamiento en Las Palmas; Saracay–Balsas con paso parcial; quebrada Sacacay anegó sectores de Piñas (3 dic). SNGR (3 dic): ríos Milagro y Los Amarillos desbordados y, en Durán, esteros Cantagallo y La Mona. Vía Zhud–Cochancay–El Triunfo bloqueada en Javín (3 dic 21:06). Sin cierres reportados en la Troncal Sur.",
-      "recomendacion": "Salir y circular con precaución; reducir la velocidad entre Durán, Taura, Naranjal, Balao, Machala y Santa Rosa, sobre todo esta noche y en la madrugada, evitar el centro de Milagro, la Zhud–Cochancay–El Triunfo y las vías de la parte alta de El Oro (Piñas, Saracay, Balsas) y no cruzar tramos con agua."
+      "situacion": "INAMHI (advertencia N.º 92, hasta el lunes 7 dic 22:00): lluvias fuertes en Guayas y El Oro; anoche se pronosticó lluvia fuerte en Durán, Naranjal, Balao, Machala, Santa Rosa, Pasaje y Arenillas. Tarde del 4 dic: calles inundadas en el centro de Pasaje y de Machala; río Las Lajas desbordado y calles con agua en La Victoria (Las Lajas); puente El Toro cubierto por la creciente. Piñas–Saracay sigue cerrada y Saracay–Balsas con paso parcial. Sin cierres reportados en la Troncal Sur.",
+      "recomendacion": "Salir y circular con precaución; reducir la velocidad entre Durán, Taura, Naranjal, Balao, Machala, Santa Rosa y Arenillas, evitar el centro de Pasaje y de Machala si llueve, no usar el puente El Toro (Las Lajas) ni las vías de la parte alta de El Oro (Piñas, Saracay, Balsas) y no cruzar tramos con agua."
     },
     {
       "id": "urb",
       "riesgo": "medio",
       "nombre": "Guayaquil, Samborondón y Durán",
       "clientes": "AQ1 y Biomar",
-      "situacion": "Hoy 4 dic: lluvia con tormenta eléctrica en Guayaquil; Segura EP reportó acumulación de agua en la Av. de las Américas (Tarqui, frente al colegio Simón Bolívar), Av. Kennedy, Cdla. Bolivariana, Luis Vernaza y Esmeraldas, 6 de Marzo y Venezuela y otros puntos; agua y congestión en el centro a las 16:10 y en la Av. Francisco de Orellana en la mañana. Samborondón y Durán: sin calles anegadas reportadas hoy. INAMHI: lluvia fuerte esta noche en Durán y moderada en Guayaquil y Samborondón. Sin aguaje.",
-      "recomendacion": "Salir y circular con precaución; en Guayaquil reducir la velocidad en la Av. de las Américas, Av. Kennedy, Francisco de Orellana y el centro si llueve, en Samborondón tomar con cuidado la av. Samborondón y La Puntilla (Entre Ríos, Los Arcos) y en Durán evitar El Recreo esta noche y no cruzar los caminos con agua de Ataulfo y La Ensenada."
+      "situacion": "Tarde del 4 dic: Segura EP reportó acumulación de agua en Guayaquil en la Cdla. Bolivariana y Av. Kennedy, Av. Delta y Alejo Lascano, Av. de las Américas, 6 de Marzo y Venezuela, Luis Vernaza y Esmeraldas y otros puntos; agua en la Av. Barcelona (ATM) y reportes ciudadanos en Urdesa, Sauces, Alborada y Juan Tanca Marengo. Samborondón y Durán: sin calles anegadas reportadas del 1 al 5 dic (hasta las 06:20). INAMHI (N.º 92): lluvias fuertes en Guayas hasta el lunes 7 dic. Sin aguaje.",
+      "recomendacion": "Salir y circular con precaución; en Guayaquil reducir la velocidad en la Av. Kennedy, Av. de las Américas, Av. Delta y el centro si llueve, en Samborondón tomar con cuidado la av. Samborondón y La Puntilla (Entre Ríos, Los Arcos) y en Durán evitar El Recreo si llueve fuerte y no cruzar calles con agua."
     },
     {
       "id": "costa",
       "riesgo": "medio",
       "nombre": "Vía a la Costa y Ruta del Spondylus",
       "clientes": "Biomar (AQ1 hasta Chongón y Cerecita)",
-      "situacion": "INAMHI (aviso a corto plazo N.º 69, mañana del 4 dic): lluvias fuertes en el perfil costero de Santa Elena. Santa Elena suspendió las clases presenciales; zonas anegadas en San Pedro y agua en el malecón, con un árbol caído en Unión y Progreso (Qué Noticias, 4 dic). Esta noche: lluvia fuerte en Playas y moderada en Santa Elena. Sin cierres reportados en la Vía a la Costa ni en la Ruta del Spondylus.",
+      "situacion": "INAMHI: lluvia moderada en toda Santa Elena y fuerte en Playas la noche del 4 al 5 dic; la advertencia N.º 92 incluye Santa Elena y el perfil costero hasta el lunes 7 dic. Último reporte con agua: zonas anegadas en San Pedro y el malecón (4 dic mañana). Sin cierres reportados en la Vía a la Costa ni en la Ruta del Spondylus.",
       "recomendacion": "Salir y circular con precaución en la Vía a la Costa, Playas, Posorja y la Ruta del Spondylus (sobre todo entre Valdivia y San Pedro); reducir la velocidad si llueve y no cruzar tramos con agua."
     },
     {
@@ -106,15 +106,15 @@
       "riesgo": "medio",
       "nombre": "Guayaquil – Manabí hasta Pedernales",
       "clientes": "AQ1 y Biomar",
-      "situacion": "Manta amaneció con varios sectores inundados (48,79 mm), incluida la vía a San Mateo; el agua se evacuó al mediodía y el MIT limpió la vía (Municipio de Manta, 4 dic). INAMHI: lluvias fuertes en la mañana en el centro-sur de Manabí y Portoviejo; esta noche, lluvia fuerte en El Carmen y moderada en Manta. Último reporte vial (2 dic): paso parcial en Rocafuerte–Tosagua km 187, Chamanga–Pedernales, Montecristi–Jaramijó, Canuto–Calceta y Tosagua–Bahía.",
-      "recomendacion": "Salir y circular con precaución; reducir la velocidad en Manta, Montecristi y Jipijapa, prever paso parcial en Tosagua, Chamanga y Calceta y no cruzar quebradas ni tramos con agua."
+      "situacion": "INAMHI (N.º 92): lluvias fuertes en Manabí hasta el lunes 7 dic; anoche, fuerte en El Carmen, Pedernales y Puerto López y moderada en Manta, Portoviejo, Jipijapa y Montecristi. Manta tuvo sectores inundados el 4 dic en la mañana (vía a San Mateo), ya evacuados al mediodía. Sin nuevos cierres reportados en la ruta.",
+      "recomendacion": "Salir y circular con precaución; reducir la velocidad en Manta, Montecristi, Jipijapa y Pedernales, prever paso parcial en tramos con trabajos (Tosagua, Chamanga) y no cruzar quebradas ni tramos con agua."
     },
     {
       "id": "quevedo",
       "riesgo": "alto",
       "nombre": "Guayaquil – Quevedo – Santo Domingo",
       "clientes": "AQ1",
-      "situacion": "SNGR (4 dic 07:00): 31 eventos en 24 h; nuevos desbordes del río Chipe en La Maná, del río Blanco en Valle Hermoso (Santo Domingo, 3 dic 22:25) y en Las Naves (Bolívar). Río Pula desbordado en Laurel (Daule), con vías anegadas cerca del malecón. Siguen desbordados el río Daule en Santa Lucía, Colimes y Balzar y los ríos de Babahoyo (corte 3 dic). Puente colapsado en el recinto La Industria (Ventanas). INAMHI: lluvia fuerte esta noche en Santo Domingo, El Carmen y 9 cantones de Los Ríos.",
+      "situacion": "SNGR (4 dic 07:00): siguen desbordados los ríos Daule (Santa Lucía, Colimes, Balzar), Pula (Laurel, Palestina, Salitre) y los de Babahoyo (Chilintomo, junto a la E-25); nuevos desbordes en Las Naves (Bolívar), La Maná (río Chipe) y Valle Hermoso (río Blanco, Santo Domingo). Puente colapsado en el recinto La Industria (Ventanas). INAMHI (N.º 92): lluvias fuertes en Los Ríos, Guayas y Santo Domingo hasta el lunes 7 dic.",
       "recomendacion": "Salir y circular con precaución; reducir la velocidad entre Daule, Balzar, El Empalme, Quevedo, Buena Fe y Santo Domingo, evitar circular de noche si no es necesario y no cruzar tramos con agua."
     }
   ],
@@ -124,98 +124,56 @@
       "lon": -79.55,
       "lugar": "Babahoyo (Babahoyo)",
       "detalle": "Ríos San Pablo (Universidad Agraria), Chilintomo (Las Cañitas) y Babahoyo (El Salto) desbordados (ubicación aproximada)",
-      "fuente": "SNGR, corte 3 dic 07:01 (El Universo 09:33 y El Comercio 10:34, 3 dic)"
+      "fuente": "SNGR, corte 4 dic 07:00 (Centro TV y Qué Noticias, 4 dic); sectores según corte 3 dic (El Universo)"
     },
     {
       "lat": -1.89,
       "lon": -79.53,
       "lugar": "Río Chilintomo, vía E-25 Jujan–Babahoyo (Babahoyo)",
       "detalle": "Río Chilintomo desbordado junto a la vía E-25, parroquia Dr. Camilo Ponce (ubicación aproximada)",
-      "fuente": "SNGR, corte 3 dic 07:01 (El Universo 09:33 y El Comercio 10:34, 3 dic)"
-    },
-    {
-      "lat": -1.56,
-      "lon": -79.47,
-      "lugar": "Ricaurte (Urdaneta)",
-      "detalle": "Ríos Salampe (recinto Salampe) y Pijullo (Roblecito) desbordados (ubicación aproximada)",
-      "fuente": "SNGR, corte 3 dic 07:01 (El Universo 09:33 y El Comercio 10:34, 3 dic)"
+      "fuente": "SNGR, corte 4 dic 07:00 (Centro TV y Qué Noticias, 4 dic); sectores según corte 3 dic (El Universo)"
     },
     {
       "lat": -1.36,
       "lon": -79.91,
       "lugar": "Balzar (Balzar)",
       "detalle": "Ríos Daule, Puca (varios recintos) y Congo (La Boca de Pucón) desbordados (ubicación de la cabecera cantonal)",
-      "fuente": "SNGR, corte 3 dic 07:01 (El Universo 09:33 y El Comercio 10:34, 3 dic)"
+      "fuente": "SNGR, corte 4 dic 07:00 (Centro TV y Qué Noticias, 4 dic); sectores según corte 3 dic (El Universo)"
     },
     {
       "lat": -1.55,
       "lon": -80.01,
       "lugar": "Colimes (Colimes)",
       "detalle": "Río Daule desbordado en San Jacinto, La Alegría y San Eduardo (ubicación de la cabecera cantonal)",
-      "fuente": "SNGR, corte 3 dic 07:01 (El Universo 09:33 y El Comercio 10:34, 3 dic)"
+      "fuente": "SNGR, corte 4 dic 07:00 (Centro TV y Qué Noticias, 4 dic); sectores según corte 3 dic (El Universo)"
     },
     {
       "lat": -1.71,
       "lon": -80.0,
       "lugar": "Santa Lucía (Santa Lucía)",
       "detalle": "Río Daule desbordado en varios sectores; el 30 nov inundó el malecón y barrios como San Javier, Morochal y Playa La Gabarra (ubicación de la cabecera cantonal)",
-      "fuente": "SNGR, corte 3 dic 07:01 (El Universo 09:33 y El Comercio 10:34, 3 dic)"
+      "fuente": "SNGR, corte 4 dic 07:00 (Centro TV y Qué Noticias, 4 dic); sectores según corte 3 dic (El Universo)"
     },
     {
       "lat": -1.6,
       "lon": -80.0,
       "lugar": "Palestina (Palestina)",
       "detalle": "Río Pula, río Macul (recinto Macul) y estero Guabito (Las Abras) desbordados (ubicación de la cabecera cantonal)",
-      "fuente": "SNGR, corte 3 dic 07:01 (El Universo 09:33 y El Comercio 10:34, 3 dic)"
+      "fuente": "SNGR, corte 4 dic 07:00 (Centro TV y Qué Noticias, 4 dic); sectores según corte 3 dic (El Universo)"
     },
     {
       "lat": -1.83,
       "lon": -79.82,
       "lugar": "Salitre (Salitre)",
       "detalle": "Ríos Salitre (centro, Las Ramas), Vinces (General Vernaza, Dos Esteros) y Pula (Junquillal) desbordados (ubicación de la cabecera cantonal)",
-      "fuente": "SNGR, corte 3 dic 07:01 (El Universo 09:33 y El Comercio 10:34, 3 dic)"
-    },
-    {
-      "lat": -1.9,
-      "lon": -79.57,
-      "lugar": "Sur de Jujan (Alfredo Baquerizo Moreno)",
-      "detalle": "Río Los Amarillos desbordado en varios sectores del sur (ubicación aproximada)",
-      "fuente": "SNGR, corte 3 dic 07:01 (El Universo 09:33 y El Comercio 10:34, 3 dic)"
-    },
-    {
-      "lat": -2.13,
-      "lon": -79.59,
-      "lugar": "Centro de Milagro (Milagro)",
-      "detalle": "Río Milagro desbordado en varios sectores del centro (ubicación de la cabecera cantonal)",
-      "fuente": "SNGR, corte 3 dic 07:01 (El Universo 09:33 y El Comercio 10:34, 3 dic)"
-    },
-    {
-      "lat": -2.21,
-      "lon": -79.77,
-      "lugar": "Recintos Ataulfo y La Ensenada, zona rural (Durán)",
-      "detalle": "Esteros Cantagallo (recinto Ataulfo) y La Mona (recinto La Ensenada) desbordados; la SNGR no da coordenadas (ubicación aproximada de la zona rural de Durán)",
-      "fuente": "SNGR, corte 3 dic 07:01 (El Universo 09:33 y El Comercio 10:34, 3 dic)"
-    },
-    {
-      "lat": -1.87,
-      "lon": -79.58,
-      "lugar": "Recinto Chan Chan, parroquia Pimocha (Babahoyo)",
-      "detalle": "Río Caracol desbordado desde el 1 dic, con nivel en aumento (ubicación aproximada de la parroquia Pimocha)",
-      "fuente": "SNGR, corte 3 dic 07:01 (El Universo 09:33 y El Comercio 10:34, 3 dic)"
-    },
-    {
-      "lat": -2.17,
-      "lon": -79.13,
-      "lugar": "Balneario Aguas Claras (Bucay)",
-      "detalle": "Río Chimbo desbordado con aumento de caudal; 7 personas (5 niños) quedaron atrapadas y fueron rescatadas por Bomberos, sin heridos (ubicación de la cabecera cantonal)",
-      "fuente": "ECU 911 y Bomberos (El Comercio, 3 dic 09:24)"
+      "fuente": "SNGR, corte 4 dic 07:00 (Centro TV y Qué Noticias, 4 dic); sectores según corte 3 dic (El Universo)"
     },
     {
       "lat": -3.68,
       "lon": -79.68,
       "lugar": "Piñas (Piñas)",
       "detalle": "Quebrada Sacacay desbordada; anegó varios sectores del cantón (ubicación de la cabecera cantonal)",
-      "fuente": "SNGR (Primicias, 3 dic 22:48)"
+      "fuente": "SNGR (Primicias, 3 dic 22:48 y 4 dic 19:53)"
     },
     {
       "lat": -1.89,
@@ -244,6 +202,13 @@
       "lugar": "Valle Hermoso (Santo Domingo)",
       "detalle": "Río Blanco desbordado, reportado a las 22:25 del 3 dic; Bomberos con motobomba y rescate acuático (ubicación aproximada).",
       "fuente": "ECU 911 (Primicias, 4 dic 07:12)"
+    },
+    {
+      "lat": -3.8,
+      "lon": -80.03,
+      "lugar": "Valle Hermoso y Platanillos (Las Lajas y Marcabelí)",
+      "detalle": "Río Las Lajas desbordado la tarde del 4 dic; la creciente volvió a cubrir el puente El Toro (reportes ciudadanos; ubicación aproximada).",
+      "fuente": "El Universo, 4 dic 21:19"
     }
   ],
   "inundaciones": [
@@ -251,43 +216,29 @@
       "lat": -2.1355,
       "lon": -79.863,
       "lugar": "Entre Ríos, La Puntilla (Samborondón)",
-      "detalle": "Sin calles anegadas reportadas en Samborondón del 1 al 4 dic (hasta las 18:00). Último reporte: la SNGR ubicó el desborde del río Daule en la ciudadela Entre Ríos (corte 30 nov 23:00). INAMHI: lluvia moderada esta noche (ubicación aproximada).",
+      "detalle": "Sin calles anegadas reportadas en Samborondón del 1 al 5 dic (hasta las 06:20). Último reporte: la SNGR ubicó el desborde del río Daule en la ciudadela Entre Ríos (corte 30 nov 23:00). INAMHI: lluvias fuertes en Guayas hasta el lunes 7 dic (ubicación aproximada).",
       "fuente": "Último reporte conocido: SNGR, corte 30 nov 23:00 (Teleamazonas, 1 dic)"
     },
     {
       "lat": -2.165,
       "lon": -79.828,
       "lugar": "El Recreo (Durán)",
-      "detalle": "Sin calles anegadas reportadas en Durán del 1 al 4 dic (hasta las 18:00); la SNGR mantiene desbordados los esteros Cantagallo y La Mona en la zona rural (3 dic). Último reporte con calles anegadas en El Recreo: segunda etapa bajo el agua (13 nov). INAMHI: lluvia fuerte esta noche y madrugada del sábado (ubicación aproximada).",
-      "fuente": "SNGR (El Universo, 3 dic); última lluvia fuerte reportada (Radiocentro, 13 nov)"
-    },
-    {
-      "lat": -2.13,
-      "lon": -79.595,
-      "lugar": "Calles de Milagro (Milagro)",
-      "detalle": "Río Milagro desbordado en varios sectores del centro (SNGR, 3 dic 07:01); lluvia moderada prevista hoy (ubicación de la ciudad).",
-      "fuente": "SNGR, corte 3 dic 07:01 (El Universo 09:33 y El Comercio 10:34, 3 dic)"
-    },
-    {
-      "lat": -1.86,
-      "lon": -79.52,
-      "lugar": "Babahoyo (Babahoyo)",
-      "detalle": "Tras la lluvia del 2 dic el agua entró a la Terminal Terrestre y afectó varias calles y barrios; ríos San Pablo, Chilintomo, Babahoyo y Caracol desbordados (ubicación aproximada).",
-      "fuente": "El Comercio, 3 dic 09:24; SNGR, corte 3 dic 07:01 (El Universo 09:33 y El Comercio 10:34, 3 dic)"
+      "detalle": "Sin calles anegadas reportadas en Durán del 1 al 5 dic (hasta las 06:20), pese al pronóstico de lluvia fuerte la noche del 4 dic. Último reporte con calles anegadas en El Recreo: segunda etapa bajo el agua (13 nov) (ubicación aproximada).",
+      "fuente": "Última lluvia fuerte reportada (Radiocentro, 13 nov); pronóstico INAMHI (El Universo, 4 dic 17:45)"
     },
     {
       "lat": -3.68,
       "lon": -79.68,
       "lugar": "Sectores de Piñas (Piñas)",
       "detalle": "El desborde de la quebrada Sacacay anegó varios sectores del cantón el 3 dic; la fuente no precisa cuáles (ubicación de la cabecera cantonal).",
-      "fuente": "SNGR (Primicias, 3 dic 22:48)"
+      "fuente": "SNGR (Primicias, 3 dic 22:48 y 4 dic 19:53)"
     },
     {
       "lat": -2.16,
       "lon": -79.89,
       "lugar": "Norte y centro de Guayaquil (Guayaquil)",
-      "detalle": "Lluvia con tormenta eléctrica: Segura EP reportó acumulación de agua en la Av. de las Américas (Tarqui), Av. Kennedy, Cdla. Bolivariana, Luis Vernaza y Esmeraldas, 6 de Marzo y Venezuela, Carlos Cueva y Av. del Rotarismo y Francisco Urbina Jado; agua y congestión en el centro hacia las 16:10 (ubicación aproximada).",
-      "fuente": "Segura EP (Diario Extra, 4 dic 17:23); El Universo y Metro Ecuador, 4 dic tarde"
+      "detalle": "Segura EP (17:00): acumulación de agua en Cdla. Bolivariana y Av. Kennedy, Luis Vernaza y Esmeraldas, 6 de Marzo y Venezuela, Carlos Cueva y Av. del Rotarismo, Francisco Urbina Jado, Enrique Ortega Moreira, Av. Delta y Alejo Lascano y Av. de las Américas y Elías Jácome; agua en la Av. Barcelona (ATM) y reportes ciudadanos en Urdesa, Sauces, Alborada y Juan Tanca Marengo (ubicación aproximada).",
+      "fuente": "Segura EP y Municipio de Guayaquil (El Universo 17:22 y El Comercio 18:08, 4 dic); ATM (Primicias, 4 dic 19:53)"
     },
     {
       "lat": -0.96,
@@ -309,6 +260,27 @@
       "lugar": "Malecón de Laurel (Daule)",
       "detalle": "Vías cercanas al malecón bajo el agua por la creciente del río Pula (ubicación aproximada).",
       "fuente": "ECU 911 (El Comercio vía Prensa Mercosur y Centro TV, 4 dic)"
+    },
+    {
+      "lat": -3.327,
+      "lon": -79.807,
+      "lugar": "Centro de Pasaje (Pasaje)",
+      "detalle": "Aguacero de la tarde del 4 dic: entre 70 y 80 % del casco central con agua; viviendas afectadas en la av. 3 de Noviembre, barriada 3 de Pichincha y av. 9 de Octubre y Jubones; vehículos averiados cerca de la av. Jubones (ubicación aproximada).",
+      "fuente": "Diario Correo, 4 dic"
+    },
+    {
+      "lat": -3.259,
+      "lon": -79.955,
+      "lugar": "Centro de Machala (Machala)",
+      "detalle": "Varios tramos de calles del centro inundados desde las 16:00 del 4 dic; la fuente no precisa calles (ubicación de la ciudad).",
+      "fuente": "Machala Móvil y Diario Correo, 4 dic"
+    },
+    {
+      "lat": -3.82,
+      "lon": -80.06,
+      "lugar": "La Victoria (Las Lajas)",
+      "detalle": "El agua cubrió varias calles de la cabecera cantonal durante varias horas por la lluvia y el desborde del río Las Lajas; cortes de energía en el cantón (ubicación aproximada).",
+      "fuente": "El Universo, 4 dic 21:19"
     }
   ],
   "vias": [
@@ -316,8 +288,8 @@
       "lat": -1.88,
       "lon": -79.53,
       "lugar": "Vía Babahoyo–Jujan, E-25 (Babahoyo)",
-      "detalle": "El río Chilintomo sigue desbordado junto a la vía (SNGR, 3 dic); el 2 dic hubo agua en los dos carriles (ubicación aproximada).",
-      "fuente": "SNGR, corte 3 dic 07:01 (El Universo, 3 dic 09:33)"
+      "detalle": "El río Chilintomo sigue desbordado junto a la vía (SNGR, 4 dic 07:00); el 2 dic hubo agua en los dos carriles (ubicación aproximada).",
+      "fuente": "SNGR, corte 4 dic 07:00 (Centro TV, 4 dic)"
     },
     {
       "lat": -2.4,
@@ -345,7 +317,7 @@
       "lon": -79.93,
       "lugar": "Camino rural, parroquia El Ingenio (Marcabelí)",
       "detalle": "La crecida de un río cubrió parte del camino hacia las 16:00 del 3 dic (video; ubicación aproximada).",
-      "fuente": "Primicias, 3 dic 22:48"
+      "fuente": "Primicias, 3 dic 22:48 y 4 dic 19:53"
     },
     {
       "lat": 0.6,
@@ -381,7 +353,21 @@
       "lugar": "Sozoranga–Macará E69, sector Bellavista (Sozoranga, Loja)",
       "detalle": "Cerrada por limpieza tras deslizamientos; alterna Sozoranga–Nueva Fátima–El Portachuelo–Macará con horarios (ubicación aproximada).",
       "fuente": "MTOP (El Comercio vía Prensa Mercosur), 4 dic"
+    },
+    {
+      "lat": -3.81,
+      "lon": -80.05,
+      "lugar": "Puente El Toro (Las Lajas)",
+      "detalle": "La creciente del río Las Lajas volvió a cubrir el puente la tarde del 4 dic; debe evaluarse antes de reabrir la circulación (ubicación aproximada).",
+      "fuente": "El Universo, 4 dic 21:19"
+    },
+    {
+      "lat": -4.06,
+      "lon": -79.98,
+      "lugar": "Celica–Alamor, sector El Dulce (Paltas, Loja)",
+      "detalle": "Deslizamientos a las 06:30 del 4 dic destruyeron dos viviendas y afectaron la conectividad vial; nueve personas evacuadas (ubicación aproximada).",
+      "fuente": "Primicias, 4 dic 07:31"
     }
   ],
-  "fuentes": "SNGR (corte 4 dic 07:00 vía Centro TV y Qué Noticias; corte 3 dic vía El Universo), INAMHI (aviso N.º 69, advertencia N.º 91 y actualización de la tarde del 4 dic vía El Universo y Metro Ecuador), Segura EP (Diario Extra, 4 dic), ECU 911 y MTOP (El Comercio vía Prensa Mercosur, Primicias), Municipio de Manta (Qué Noticias), El Universo, Metro Ecuador, Teleamazonas, INOCAR y Segura EP (pleamares y aguajes)"
+  "fuentes": "INAMHI (advertencia N.º 92 vía Primicias, 4 dic 19:53; pronóstico nocturno vía El Universo y Teleamazonas, 4 dic), SNGR (corte 4 dic 07:00 vía Centro TV y Qué Noticias), Segura EP y Municipio de Guayaquil (El Universo y El Comercio, 4 dic), ATM (Primicias), ECU 911 y MTOP (Primicias, El Comercio), El Universo, Diario Correo, Machala Móvil, Qué Noticias, INOCAR y Segura EP (pleamares y aguajes)"
 }
