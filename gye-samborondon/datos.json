@@ -1,18 +1,22 @@
 {
-  "actualizado": "2026-12-06T06:20:00-05:00",
-  "actualizado_texto": "domingo 6 dic 2026, 06:20",
+  "actualizado": "2026-12-06T18:20:00-05:00",
+  "actualizado_texto": "domingo 6 dic 2026, 18:20",
   "alertas": [
     {
-      "tipo": "inundacion",
-      "texto": "Calles anegadas el 5 dic tras más de 12 h de lluvia en el norte, noroeste y centro de Guayaquil (Av. de las Américas, Juan Tanca Marengo, Kennedy, Mapasingue, Bastión Popular, vía a Daule). Hasta las 06:00 del domingo 6 no hay nuevas calles reportadas."
+      "tipo": "aviso",
+      "texto": "Domingo 6 dic: sin nuevas calles anegadas reportadas en Guayaquil, Samborondón ni Durán. Los puntos del mapa son del 5 dic tras más de 12 h de lluvia."
     },
     {
       "tipo": "aviso",
-      "texto": "INAMHI previó lluvia fuerte en Guayaquil y Durán la noche del 5 y madrugada del 6, y mantiene la advertencia N.º 92 hasta las 22:00 del lunes 7 dic."
+      "texto": "INAMHI mantiene la advertencia N.º 92 hasta las 22:00 del lunes 7 dic; esta noche (19:00 a 07:00) prevé lluvia moderada en Guayaquil y Samborondón y leve en Durán."
     },
     {
       "tipo": "aviso",
-      "texto": "El Guayas sigue crecido por Daule-Peripa y frena el drenaje (contraflujo en Guayaquil y Durán). Durán: sin calles anegadas nombradas. Samborondón: sin calles anegadas reportadas del 1 al 6 dic. Precaución en La Puntilla y El Recreo si llueve fuerte."
+      "texto": "El Guayas sigue crecido por Daule-Peripa y frena el drenaje. Durán: contraflujo en el alcantarillado (5 dic), sin calles anegadas nombradas. Samborondón: sin calles anegadas reportadas del 1 al 6 dic. Precaución en La Puntilla y El Recreo si llueve fuerte."
+    },
+    {
+      "tipo": "via",
+      "texto": "Río Chimborazo desbordado en la parroquia Progreso, junto a la vía a la Costa (SNGR, 5 dic 18:20)."
     },
     {
       "tipo": "marea",
@@ -22,7 +26,7 @@
   "marea": {
     "titulo": "Sin aguaje · pleamar hoy 17:48 (4,35 m); próximo aguaje 8–11 dic",
     "altura": "4,35 m",
-    "texto": "Pleamar en Guayaquil-río hoy, domingo 6: ~04:55 (estimada) y 17:48 con 4,35 m, según Segura EP con datos del INOCAR; lunes 7 y martes 8 estimadas (~). No es aguaje: el próximo es del 8 al 11 dic y el de mayor intensidad del 23 al 26 dic. Las descargas de Daule-Peripa elevan el nivel del Guayas y frenan el desfogue pluvial en Guayaquil y Durán; durante la pleamar se cierran compuertas en Av. de las Américas, Urdesa, Miraflores y el suburbio.",
+    "texto": "Pleamar en Guayaquil-río hoy, domingo 6: ~04:55 (estimada) y 17:48 con 4,35 m, según Segura EP con datos del INOCAR; lunes 7 y martes 8 estimadas (~). No es aguaje: el próximo es del 8 al 11 dic y el de mayor intensidad del 23 al 26 dic. El Guayas sigue alto por las descargas de Daule-Peripa y frena el desfogue pluvial en Guayaquil y Durán; durante la pleamar se cierran compuertas en Av. de las Américas, Urdesa, Miraflores y el suburbio.",
     "horas": [
       {
         "dia": "Dom 6",
@@ -199,16 +203,6 @@
       "detalle": "Agua en aceras y carriles laterales (ubicación aproximada).",
       "fuente": "Segura EP, ATM, Emapag e Interagua (Metro Ecuador, 5 dic 06:35)",
       "fecha": "5 dic, madrugada y mañana"
-    },
-    {
-      "lat": -2.188,
-      "lon": -79.921,
-      "lugar": "Av. Barcelona",
-      "canton": "Guayaquil",
-      "nivel": "acumulacion",
-      "detalle": "Acumulación de agua según foto de la ATM; la fuente no precisa el tramo (ubicación aproximada).",
-      "fuente": "ATM (Primicias, 4 dic 19:53)",
-      "fecha": "4 dic, tarde"
     }
   ],
   "recurrentes": [
@@ -289,7 +283,7 @@
       "lon": -79.828,
       "lugar": "El Recreo, etapas 1 a 4",
       "canton": "Durán",
-      "detalle": "Se inunda con frecuencia. 5 dic: contraflujo en el alcantarillado de Durán por la crecida del Guayas, sin calles anegadas nombradas (sin nuevos reportes hasta el 6 dic 06:20). Último reporte con calles: segunda etapa bajo el agua (13 nov); antes, agua sobre las aceras en las etapas 1 a 4 (19 oct).",
+      "detalle": "Se inunda con frecuencia. 5 dic: contraflujo en el alcantarillado de Durán por la crecida del Guayas, sin calles anegadas nombradas (sin nuevos reportes hasta el 6 dic 18:20). Último reporte con calles: segunda etapa bajo el agua (13 nov); antes, agua sobre las aceras en las etapas 1 a 4 (19 oct).",
       "fuente": "Metro Ecuador, 5 dic 11:18; Radiocentro, 13 nov; Expreso y El Universo, 19 oct"
     },
     {
@@ -333,5 +327,5 @@
       "fuente": "El Universo, 9 nov"
     }
   ],
-  "fuentes": "Segura EP, ATM, Emapag e Interagua (Metro Ecuador, 5 dic), Segura EP (El Universo y Diario Extra, 4 dic), ATM (Primicias, 4 dic), Diario Extra (5 dic), COE provincial y CELEC EP (Metro Ecuador, 5 dic), INAMHI (advertencia N.º 92 vía Metro Ecuador; pronóstico vía Primicias, 5 dic), INOCAR y Segura EP (pleamares y aguajes, Metro Ecuador 5 dic)"
+  "fuentes": "Segura EP, ATM, Emapag e Interagua (Metro Ecuador, 5 dic), Segura EP (El Universo, 4 dic), Diario Extra (5 dic), COE provincial y CELEC EP (Metro Ecuador, 5 dic), SNGR (informe 127, Metro Ecuador 6 dic), INAMHI (advertencia N.º 92 y pronóstico nocturno: Metro Ecuador y Qué Noticias, 6 dic), INOCAR y Segura EP (pleamares y aguajes, Metro Ecuador 5 dic)"
 }
