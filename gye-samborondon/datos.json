@@ -1,210 +1,45 @@
 {
-  "actualizado": "2026-12-06T18:20:00-05:00",
-  "actualizado_texto": "domingo 6 dic 2026, 18:20",
+  "actualizado": "2026-12-07T06:20:00-05:00",
+  "actualizado_texto": "lunes 7 dic 2026, 06:20",
   "alertas": [
     {
       "tipo": "aviso",
-      "texto": "Domingo 6 dic: sin nuevas calles anegadas reportadas en Guayaquil, Samborondón ni Durán. Los puntos del mapa son del 5 dic tras más de 12 h de lluvia."
+      "texto": "Sin calles anegadas reportadas en Guayaquil, Samborondón ni Durán desde el sábado 5 en la mañana: el mapa no tiene puntos de las últimas 36 h."
     },
     {
       "tipo": "aviso",
-      "texto": "INAMHI mantiene la advertencia N.º 92 hasta las 22:00 del lunes 7 dic; esta noche (19:00 a 07:00) prevé lluvia moderada en Guayaquil y Samborondón y leve en Durán."
+      "texto": "INAMHI: advertencia N.º 92 vigente hasta las 22:00 de hoy lunes 7; prevé lluvia moderada en Guayaquil, más intensa en la tarde."
     },
     {
       "tipo": "aviso",
-      "texto": "El Guayas sigue crecido por Daule-Peripa y frena el drenaje. Durán: contraflujo en el alcantarillado (5 dic), sin calles anegadas nombradas. Samborondón: sin calles anegadas reportadas del 1 al 6 dic. Precaución en La Puntilla y El Recreo si llueve fuerte."
-    },
-    {
-      "tipo": "via",
-      "texto": "Río Chimborazo desbordado en la parroquia Progreso, junto a la vía a la Costa (SNGR, 5 dic 18:20)."
+      "texto": "Durán: sin calles anegadas nombradas (contraflujo en el alcantarillado el 5 dic). Samborondón: sin anegaciones reportadas del 1 al 7 dic. Con el Guayas crecido, precaución en El Recreo y La Puntilla si llueve fuerte."
     },
     {
       "tipo": "marea",
-      "texto": "Sin aguaje (el próximo es del 8 al 11 dic). Pleamar hoy domingo a las 17:48 (4,35 m); lunes ~18:40."
+      "texto": "Sin aguaje hoy; empieza mañana martes 8 (hasta el 11 dic). Pleamar estimada hoy ~18:40 (~4,4 m)."
     }
   ],
   "marea": {
-    "titulo": "Sin aguaje · pleamar hoy 17:48 (4,35 m); próximo aguaje 8–11 dic",
-    "altura": "4,35 m",
-    "texto": "Pleamar en Guayaquil-río hoy, domingo 6: ~04:55 (estimada) y 17:48 con 4,35 m, según Segura EP con datos del INOCAR; lunes 7 y martes 8 estimadas (~). No es aguaje: el próximo es del 8 al 11 dic y el de mayor intensidad del 23 al 26 dic. El Guayas sigue alto por las descargas de Daule-Peripa y frena el desfogue pluvial en Guayaquil y Durán; durante la pleamar se cierran compuertas en Av. de las Américas, Urdesa, Miraflores y el suburbio.",
+    "titulo": "Sin aguaje hoy · pleamar ~18:40 (~4,4 m); aguaje del 8 al 11 dic",
+    "altura": "~4,4 m",
+    "texto": "Pleamar en Guayaquil-río hoy, lunes 7: ~05:45 y ~18:40 con ~4,4 m (estimadas a partir de la pleamar del domingo 6, 17:48 con 4,35 m, según el INOCAR). Hoy no hay aguaje; el aguaje empieza el martes 8 y dura hasta el viernes 11 dic (Segura EP prevé entre 4,30 y 4,40 m); el de mayor intensidad será del 23 al 26 dic. El Guayas sigue alto por las descargas de Daule-Peripa y frena el desfogue pluvial en Guayaquil y Durán.",
     "horas": [
-      {
-        "dia": "Dom 6",
-        "hora": "~04:55 y 17:48 (4,35 m)"
-      },
       {
         "dia": "Lun 7",
         "hora": "~05:45 y ~18:40 (~4,4 m)"
       },
       {
         "dia": "Mar 8",
-        "hora": "~06:35 y ~19:30 (~4,4 m, inicio de aguaje)"
+        "hora": "~06:35 y ~19:30 (~4,4 m, aguaje)"
+      },
+      {
+        "dia": "Mié 9",
+        "hora": "~07:20 y ~20:15 (~4,4 m, aguaje)"
       }
     ],
-    "nota": "Pleamar de la tarde del 6 dic (17:48, 4,35 m): Segura EP e INOCAR (Metro Ecuador, 5 dic 11:39). Madrugada del domingo, lunes y martes estimados (~). Aguajes: INOCAR (Metro Ecuador, 5 dic). El nivel observado puede ser mayor por lluvia y caudal del río. Evitar zonas bajas y esteros unas 2 h antes y después de la pleamar."
+    "nota": "Horas de hoy a miércoles estimadas (~) a partir de la pleamar del 6 dic (17:48, 4,35 m; INOCAR en El Universo, 6 dic). Aguajes: calendario del INOCAR y Segura EP (Metro Ecuador, 1 dic). El nivel observado puede ser mayor por lluvia y caudal del río. Evitar zonas bajas y esteros unas 2 h antes y después de la pleamar."
   },
-  "puntos": [
-    {
-      "lat": -2.162,
-      "lon": -79.893,
-      "lugar": "Av. de las Américas (Tarqui, colegio Simón Bolívar y Elías Jácome)",
-      "canton": "Guayaquil",
-      "nivel": "alto",
-      "detalle": "Tramos anegados tras más de 12 h de lluvia, sobre todo frente a la Dirección Distrital de Educación de Tarqui, el colegio Simón Bolívar y la intersección con Elías Jácome; desvíos de la ATM en los puntos de mayor acumulación (ubicación aproximada).",
-      "fuente": "Segura EP, ATM, Emapag e Interagua (Metro Ecuador, 5 dic 06:35)",
-      "fecha": "5 dic, madrugada y mañana"
-    },
-    {
-      "lat": -2.152,
-      "lon": -79.905,
-      "lugar": "Av. Juan Tanca Marengo",
-      "canton": "Guayaquil",
-      "nivel": "acumulacion",
-      "detalle": "Agua estancada en la avenida (ubicación aproximada).",
-      "fuente": "Segura EP, ATM, Emapag e Interagua (Metro Ecuador, 5 dic 06:35)",
-      "fecha": "5 dic, madrugada y mañana"
-    },
-    {
-      "lat": -2.17,
-      "lon": -79.899,
-      "lugar": "Av. Kennedy (Cdla. Bolivariana)",
-      "canton": "Guayaquil",
-      "nivel": "acumulacion",
-      "detalle": "Acumulación de agua (ubicación aproximada).",
-      "fuente": "Segura EP, ATM, Emapag e Interagua (Metro Ecuador, 5 dic 06:35)",
-      "fecha": "5 dic, madrugada y mañana"
-    },
-    {
-      "lat": -2.163,
-      "lon": -79.908,
-      "lugar": "Urdesa",
-      "canton": "Guayaquil",
-      "nivel": "acumulacion",
-      "detalle": "Calles con acumulación de agua (ubicación aproximada del sector).",
-      "fuente": "Segura EP, ATM, Emapag e Interagua (Metro Ecuador, 5 dic 06:35)",
-      "fecha": "5 dic, madrugada y mañana"
-    },
-    {
-      "lat": -2.14,
-      "lon": -79.895,
-      "lugar": "La Alborada",
-      "canton": "Guayaquil",
-      "nivel": "acumulacion",
-      "detalle": "Calles con acumulación de agua (ubicación aproximada del sector).",
-      "fuente": "Segura EP, ATM, Emapag e Interagua (Metro Ecuador, 5 dic 06:35)",
-      "fecha": "5 dic, madrugada y mañana"
-    },
-    {
-      "lat": -2.13,
-      "lon": -79.902,
-      "lugar": "Sauces",
-      "canton": "Guayaquil",
-      "nivel": "acumulacion",
-      "detalle": "Calles con acumulación de agua (ubicación aproximada del sector).",
-      "fuente": "Segura EP, ATM, Emapag e Interagua (Metro Ecuador, 5 dic 06:35)",
-      "fecha": "5 dic, madrugada y mañana"
-    },
-    {
-      "lat": -2.17,
-      "lon": -79.882,
-      "lugar": "La Atarazana",
-      "canton": "Guayaquil",
-      "nivel": "acumulacion",
-      "detalle": "Calles con acumulación de agua (ubicación aproximada del sector).",
-      "fuente": "Segura EP, ATM, Emapag e Interagua (Metro Ecuador, 5 dic 06:35)",
-      "fecha": "5 dic, madrugada y mañana"
-    },
-    {
-      "lat": -2.15,
-      "lon": -79.93,
-      "lugar": "Mapasingue",
-      "canton": "Guayaquil",
-      "nivel": "acumulacion",
-      "detalle": "Calles con acumulación de agua (ubicación aproximada del sector).",
-      "fuente": "Segura EP, ATM, Emapag e Interagua (Metro Ecuador, 5 dic 06:35)",
-      "fecha": "5 dic, madrugada y mañana"
-    },
-    {
-      "lat": -2.085,
-      "lon": -79.94,
-      "lugar": "Bastión Popular",
-      "canton": "Guayaquil",
-      "nivel": "acumulacion",
-      "detalle": "Calles con acumulación de agua (ubicación aproximada del sector).",
-      "fuente": "Segura EP, ATM, Emapag e Interagua (Metro Ecuador, 5 dic 06:35)",
-      "fecha": "5 dic, madrugada y mañana"
-    },
-    {
-      "lat": -2.1,
-      "lon": -79.955,
-      "lugar": "Montebello",
-      "canton": "Guayaquil",
-      "nivel": "acumulacion",
-      "detalle": "Calles con acumulación de agua (ubicación aproximada del sector).",
-      "fuente": "Segura EP, ATM, Emapag e Interagua (Metro Ecuador, 5 dic 06:35)",
-      "fecha": "5 dic, madrugada y mañana"
-    },
-    {
-      "lat": -2.075,
-      "lon": -79.955,
-      "lugar": "Paraíso de la Flor",
-      "canton": "Guayaquil",
-      "nivel": "acumulacion",
-      "detalle": "Calles con acumulación de agua (ubicación aproximada del sector).",
-      "fuente": "Segura EP, ATM, Emapag e Interagua (Metro Ecuador, 5 dic 06:35)",
-      "fecha": "5 dic, madrugada y mañana"
-    },
-    {
-      "lat": -2.11,
-      "lon": -79.925,
-      "lugar": "Vía a Daule",
-      "canton": "Guayaquil",
-      "nivel": "alto",
-      "detalle": "Calzadas saturadas; Diario Extra la señala como la zona más afectada (ubicación aproximada).",
-      "fuente": "Segura EP, ATM, Emapag e Interagua (Metro Ecuador, 5 dic 06:35); Diario Extra, 5 dic 09:18",
-      "fecha": "5 dic, madrugada y mañana"
-    },
-    {
-      "lat": -2.182,
-      "lon": -79.899,
-      "lugar": "Av. Delta y Alejo Lascano",
-      "canton": "Guayaquil",
-      "nivel": "acumulacion",
-      "detalle": "Acumulación de agua (ubicación aproximada de la intersección).",
-      "fuente": "Segura EP (El Universo, 4 dic 17:22; Metro Ecuador, 5 dic 06:35)",
-      "fecha": "4 dic tarde a 5 dic mañana"
-    },
-    {
-      "lat": -2.196,
-      "lon": -79.89,
-      "lugar": "Luis Vernaza y Esmeraldas",
-      "canton": "Guayaquil",
-      "nivel": "acumulacion",
-      "detalle": "Acumulación de agua (ubicación aproximada de la intersección).",
-      "fuente": "Segura EP (El Universo, 4 dic 17:22; Metro Ecuador, 5 dic 06:35)",
-      "fecha": "4 dic tarde a 5 dic mañana"
-    },
-    {
-      "lat": -2.207,
-      "lon": -79.889,
-      "lugar": "6 de Marzo y Venezuela",
-      "canton": "Guayaquil",
-      "nivel": "acumulacion",
-      "detalle": "Acumulación de agua (ubicación aproximada de la intersección).",
-      "fuente": "Segura EP (El Universo, 4 dic 17:22; Metro Ecuador, 5 dic 06:35)",
-      "fecha": "4 dic tarde a 5 dic mañana"
-    },
-    {
-      "lat": -2.193,
-      "lon": -79.886,
-      "lugar": "Av. Machala y 9 de Octubre",
-      "canton": "Guayaquil",
-      "nivel": "acumulacion",
-      "detalle": "Agua en aceras y carriles laterales (ubicación aproximada).",
-      "fuente": "Segura EP, ATM, Emapag e Interagua (Metro Ecuador, 5 dic 06:35)",
-      "fecha": "5 dic, madrugada y mañana"
-    }
-  ],
+  "puntos": [],
   "recurrentes": [
     {
       "lat": -2.1405,
@@ -283,7 +118,7 @@
       "lon": -79.828,
       "lugar": "El Recreo, etapas 1 a 4",
       "canton": "Durán",
-      "detalle": "Se inunda con frecuencia. 5 dic: contraflujo en el alcantarillado de Durán por la crecida del Guayas, sin calles anegadas nombradas (sin nuevos reportes hasta el 6 dic 18:20). Último reporte con calles: segunda etapa bajo el agua (13 nov); antes, agua sobre las aceras en las etapas 1 a 4 (19 oct).",
+      "detalle": "Se inunda con frecuencia. 5 dic: contraflujo en el alcantarillado de Durán por la crecida del Guayas, sin calles anegadas nombradas (sin nuevos reportes hasta el 7 dic 06:20). Último reporte con calles: segunda etapa bajo el agua (13 nov); antes, agua sobre las aceras en las etapas 1 a 4 (19 oct).",
       "fuente": "Metro Ecuador, 5 dic 11:18; Radiocentro, 13 nov; Expreso y El Universo, 19 oct"
     },
     {
@@ -327,5 +162,5 @@
       "fuente": "El Universo, 9 nov"
     }
   ],
-  "fuentes": "Segura EP, ATM, Emapag e Interagua (Metro Ecuador, 5 dic), Segura EP (El Universo, 4 dic), Diario Extra (5 dic), COE provincial y CELEC EP (Metro Ecuador, 5 dic), SNGR (informe 127, Metro Ecuador 6 dic), INAMHI (advertencia N.º 92 y pronóstico nocturno: Metro Ecuador y Qué Noticias, 6 dic), INOCAR y Segura EP (pleamares y aguajes, Metro Ecuador 5 dic)"
+  "fuentes": "INAMHI (advertencia N.º 92: Metro Ecuador, 6 dic; pronóstico: Ecuadorinmediato, 7 dic), SNGR (informe 127, Metro Ecuador 6 dic), Metro Ecuador (Durán, 5 dic), INOCAR (pleamar 6 dic: El Universo), Segura EP e INOCAR (aguajes: Metro Ecuador, 1 dic)"
 }
