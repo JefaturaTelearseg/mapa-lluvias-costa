@@ -1,32 +1,32 @@
 {
-  "actualizado": "2026-12-08T06:25:00-05:00",
-  "actualizado_texto": "martes 8 dic 2026, 06:25",
+  "actualizado": "2026-12-08T18:20:00-05:00",
+  "actualizado_texto": "martes 8 dic 2026, 18:20",
   "alertas": [
     {
       "tipo": "aviso",
-      "texto": "INAMHI, hoy martes 8 (07:00 a 19:00): lluvias fuertes en la parte alta de El Oro (Atahualpa, Balsas, Las Lajas, Marcabelí) y en el occidente de Loja; lluvia moderada en el resto de la Costa. La advertencia N.º 92 venció anoche a las 22:00."
+      "texto": "INAMHI, esta noche (19:00) a mañana miércoles 9 (07:00): lluvia fuerte en el norte de Guayas (Balzar, Santa Lucía, Salitre, Palestina, El Empalme, Colimes), Tenguel, Arenillas y El Guabo, Los Ríos, Santo Domingo, Esmeraldas y, en la madrugada, Manabí; tormenta eléctrica en Buena Fe y Valencia. Moderada en Guayaquil, Durán, Samborondón y Machala."
     },
     {
       "tipo": "desborde",
-      "texto": "SNGR (7 dic, 19:00): 30 ríos y esteros desbordados, 23 en Guayas (Daule, Pula, Yaguachi, Salitre, Vinces, Arenas, Procel y otros; cantones Durán, Guayaquil, Daule, Santa Lucía, Naranjal, Playas, Yaguachi); canal El Macho desbordado en Machala; otros 23 con nivel en aumento."
-    },
-    {
-      "tipo": "inundacion",
-      "texto": "Machala: barrios Nuevo Pilo, Costa Azul, Venezuela y San Francisco y calles Marcel Laniado y 10 de Agosto inundados por la lluvia del 6 al 7 dic. Guayaquil, Durán y Samborondón: sin calles anegadas reportadas desde el sábado 5."
+      "texto": "SNGR (SitRep 131, corte 7 dic 19:30): 30 ríos y esteros desbordados, 23 en Guayas (Daule, Pula, Yaguachi, Salitre, Arenas, Procel y otros; cantones Durán, Guayaquil, Daule, Santa Lucía, Naranjal, Playas, Yaguachi), y otros 23 con nivel en aumento; canal El Macho desbordado en Machala."
     },
     {
       "tipo": "via",
-      "texto": "Cuenca–Molleturo–Naranjal cerrada otra vez cerca del km 104 (7 dic). Siguen cerradas Alóag–Santo Domingo, Canoa–San Vicente y Rocafuerte–Charapotó; Babahoyo–Jujan sin paso para livianos; Ayangue (Ruta del Spondylus) a un carril."
+      "texto": "Cerradas: Cuenca–Girón–Pasaje en el km 32 (El Cañaro), Canoa–San Vicente, Y del Salto–Chamanga–Muisne y Unión del Toachi–Santo Domingo. Cuenca–Molleturo–Naranjal con restricciones entre los km 71 y 101; Babahoyo–Jujan con paso restringido; Ayangue a un carril (8 dic)."
+    },
+    {
+      "tipo": "inundacion",
+      "texto": "Guayaquil, Durán y Samborondón: sin calles anegadas reportadas desde el 5 dic. Machala: barrios del sur inundados por la lluvia del 6 al 7 dic; Balao y Playas siguen afectados por desbordes."
     },
     {
       "tipo": "marea",
-      "texto": "Aguaje del 8 al 11 dic: pleamar hoy 06:37 (4,27 m) y 19:17 (4,42 m) en Guayaquil-río, con el Guayas crecido."
+      "texto": "Aguaje hasta el 11 dic: pleamar hoy 19:17 (4,42 m), mañana 19:52 (4,40 m) en Guayaquil-río. Lluvia entre 18:30 y 21:30 puede anegar zonas bajas."
     }
   ],
   "marea": {
     "titulo": "Aguaje del 8 al 11 dic · pleamar hoy 19:17 (4,42 m)",
     "altura": "4,42 m",
-    "texto": "Hoy martes 8 empieza el aguaje (hasta el viernes 11 dic). Pleamar en Guayaquil-río: 06:37 con 4,27 m y 19:17 con 4,42 m (INOCAR, 8 dic). Segura EP prevé entre 4,30 y 4,40 m durante este aguaje; el de mayor intensidad será del 23 al 26 dic. El Guayas sigue alto por las descargas de Daule-Peripa y frena el desfogue pluvial en Guayaquil, Durán y Samborondón.",
+    "texto": "Aguaje desde hoy martes 8 hasta el viernes 11 dic. Pleamar en Guayaquil-río: hoy 06:37 con 4,27 m y 19:17 con 4,42 m, la más alta del periodo; miércoles 19:52 (4,40 m), jueves 20:25 (4,36 m) y viernes 20:57 (4,32 m) (INOCAR, vía Metro Ecuador y Extra, 8 dic). El mayor riesgo es la lluvia entre las 18:30 y las 21:30, cuando el drenaje pluvial queda frenado. El Guayas sigue alto por las descargas de Daule-Peripa. Próximo aguaje: 23 al 26 dic.",
     "horas": [
       {
         "dia": "Mar 8",
@@ -34,14 +34,14 @@
       },
       {
         "dia": "Mié 9",
-        "hora": "~07:20 y ~20:00 (~4,4 m, aguaje)"
+        "hora": "07:16 (4,23 m) y 19:52 (4,40 m)"
       },
       {
         "dia": "Jue 10",
-        "hora": "~08:05 y ~20:45 (~4,4 m, aguaje)"
+        "hora": "07:51 (4,19 m) y 20:25 (4,36 m)"
       }
     ],
-    "nota": "Pleamar de hoy: INOCAR (publicación del 8 dic). Miércoles y jueves estimadas (~) a partir de la de hoy. Aguajes: calendario del INOCAR y Segura EP (Metro Ecuador, 1 dic). El nivel observado puede ser mayor por lluvia y caudal del río. Evitar zonas bajas y esteros unas 2 h antes y después de la pleamar.",
+    "nota": "Pleamares del 8 al 11 dic: tabla del INOCAR publicada por Metro Ecuador (8 dic, 09:38) y Extra (8 dic, 08:07). El nivel observado puede ser mayor por lluvia y caudal del río. Evitar zonas bajas y esteros unas 2 h antes y después de la pleamar.",
     "zonas": [
       {
         "lat": -2.23,
@@ -74,7 +74,7 @@
         "titulo": "Puerto Bolívar y costa de El Oro"
       }
     ],
-    "zonas_texto": "Zona baja o cercana a esteros. Aguaje desde hoy martes 8 hasta el 11 dic: pleamar hoy a las 19:17 (4,42 m), con el Guayas crecido por Daule-Peripa. Precaución en el sur de Guayaquil, La Puntilla (Entre Ríos, Los Arcos), las riberas de Samborondón y Durán, Taura y Puerto Bolívar si llueve cerca de la pleamar."
+    "zonas_texto": "Zona baja o cercana a esteros. Aguaje hasta el viernes 11 dic: pleamar hoy 19:17 (4,42 m) y mañana 19:52 (4,40 m), con el Guayas crecido por Daule-Peripa. Precaución en el sur de Guayaquil, La Puntilla (Entre Ríos, Los Arcos), las riberas de Samborondón y Durán, Taura y Puerto Bolívar si llueve cerca de la pleamar."
   },
   "tramos": [
     {
@@ -82,23 +82,23 @@
       "riesgo": "medio",
       "nombre": "Troncal Sur: Durán – Machala – Arenillas",
       "clientes": "AQ1 y Biomar",
-      "situacion": "Machala: barrios Nuevo Pilo, Costa Azul, Venezuela y San Francisco y calles Marcel Laniado y 10 de Agosto inundados por la lluvia del 6 al 7 dic; circulación difícil en la vía a Balosa, Las Crucitas, Santa Inés y Ciudad Verde; canal El Macho desbordado (SNGR, 7 dic 19:00). Río Balao desbordado desde el sábado: agua en la vía al Puerto y la calle Bolívar (ECU 911, 7 dic). Cuenca–Molleturo–Naranjal cerrada otra vez cerca del km 104 (7 dic). Restricciones en Arenillas–Las Lajas–Puyango, La Avanzada–Saracay y Pasaje–Casacay. INAMHI: lluvias fuertes hoy en la parte alta de El Oro y lluvia moderada en el resto. Aguaje del 8 al 11 dic en esteros de Taura y Puerto Bolívar.",
-      "recomendacion": "Salir y circular con precaución; reducir la velocidad entre Durán, Taura, Naranjal, Balao, Tenguel, Machala, Santa Rosa y Arenillas, tomar con cuidado el paso por Balao y los barrios del sur de Machala, prever tráfico pesado desviado desde Cuenca entre Naranjal y Machala, evitar las vías de la parte alta de El Oro y no cruzar tramos con agua."
+      "situacion": "INAMHI: lluvia fuerte esta noche y madrugada en Tenguel, Arenillas, El Guabo y Las Lajas; moderada en Balao, Naranjal, Machala, Santa Rosa y Huaquillas. Machala: barrios Nuevo Pilo, Costa Azul, Venezuela y San Francisco inundados por la lluvia del 6 al 7 dic; canal El Macho desbordado (SNGR, 7 dic). Río Balao desbordado con calles anegadas (ECU 911, 7 dic). Cuenca–Girón–Pasaje cerrada en el km 32 (El Cañaro) y Cuenca–Molleturo–Naranjal con restricciones entre los km 71 y 101 (8 dic); Saracay–Balsas a un carril. Aguaje hasta el 11 dic en Taura y Puerto Bolívar.",
+      "recomendacion": "Salir y circular con precaución; reducir la velocidad entre Durán, Taura, Naranjal, Balao, Tenguel, Machala, Santa Rosa y Arenillas, sobre todo esta noche; tomar con cuidado el paso por Balao y los barrios del sur de Machala, prever tráfico pesado desviado desde Cuenca y Girón hacia Naranjal y Pasaje, y no cruzar tramos con agua."
     },
     {
       "id": "urb",
       "riesgo": "medio",
       "nombre": "Guayaquil, Samborondón y Durán",
       "clientes": "AQ1 y Biomar",
-      "situacion": "Guayaquil, Samborondón y Durán: sin calles anegadas reportadas desde el sábado 5 en la mañana. SNGR (7 dic, 19:00) incluye a Durán y Guayaquil entre los cantones con cuerpos hídricos desbordados, sin calles nombradas. Hoy empieza el aguaje (hasta el 11 dic): pleamar 06:37 (4,27 m) y 19:17 (4,42 m), con el Guayas crecido. INAMHI: lluvia moderada hoy en la Costa.",
-      "recomendacion": "Salir y circular con precaución; en Guayaquil evitar la Av. de las Américas, la Kennedy, la Juan Tanca Marengo y la vía a Daule si llueve fuerte, en Samborondón tomar con cuidado la av. Samborondón y La Puntilla (Entre Ríos, Los Arcos) cerca de la pleamar de las 19:17, en Durán prever demoras en el Puente de la Unidad Nacional y evitar El Recreo si llueve, y no cruzar calles con agua."
+      "situacion": "Guayaquil, Samborondón y Durán: sin calles anegadas reportadas desde el sábado 5. INAMHI prevé lluvia moderada en los tres cantones esta noche y madrugada (19:00 a 07:00). Aguaje hasta el 11 dic: pleamar hoy 19:17 (4,42 m) y mañana 19:52 (4,40 m); la lluvia entre 18:30 y 21:30 es la de mayor riesgo. SNGR (7 dic) lista a Durán y Guayaquil entre los cantones con cuerpos hídricos desbordados, sin calles nombradas.",
+      "recomendacion": "Salir y circular con precaución; si llueve cerca de la pleamar, en Guayaquil evitar el Malecón Simón Bolívar, Sauces 4, la Av. de las Américas y la Juan Tanca Marengo; en Samborondón tomar con cuidado la av. Samborondón y La Puntilla (Entre Ríos, Los Arcos); en Durán evitar El Recreo y prever demoras en el Puente de la Unidad Nacional; no cruzar calles con agua."
     },
     {
       "id": "costa",
       "riesgo": "medio",
       "nombre": "Vía a la Costa y Ruta del Spondylus",
       "clientes": "Biomar (AQ1 hasta Chongón y Cerecita)",
-      "situacion": "Río Arenas sigue desbordado en Playas: barrios 25 de Julio y Ecuador, La Finquita y Los Anzules (ECU 911, 7 dic). Socavón cerca del ingreso a Ayangue: vía a un solo carril (ECU 911 y Primicias, 7 dic). SNGR (7 dic, 19:00): cuerpo hídrico desbordado en la parroquia Progreso (vía a la Costa). Aguaje del 8 al 11 dic en Posorja y Puná.",
+      "situacion": "INAMHI: lluvia moderada en Santa Elena y Playas en la madrugada del miércoles 9. Río Arenas desbordado en Playas (barrios 25 de Julio y Ecuador, La Finquita, Los Anzules; ECU 911, 7 dic). Socavón a 500 m del ingreso a Ayangue: vía parcialmente cerrada (Primicias, 8 dic). SNGR (7 dic): cuerpo hídrico desbordado en Progreso. Aguaje hasta el 11 dic en Posorja y Puná.",
       "recomendacion": "Salir y circular con precaución en la Vía a la Costa, Progreso, Playas, Posorja y la Ruta del Spondylus; reducir la velocidad cerca de Progreso y Playas, pasar Ayangue por el carril habilitado respetando a la CTE y no cruzar tramos con agua."
     },
     {
@@ -106,16 +106,16 @@
       "riesgo": "alto",
       "nombre": "Guayaquil – Manabí hasta Pedernales",
       "clientes": "AQ1 y Biomar",
-      "situacion": "San Vicente: aluvión del 5 dic por tres quebradas desbordadas; el prefecto habla de cuatro fallecidos y entre 10 y 12 desaparecidos, unas 8.000 personas afectadas (Prensa Latina, 7 dic); siguen lodo y limpieza en el malecón. Canoa–San Vicente y Rocafuerte–Charapotó cerradas (Extra, 7 dic). Socavones en la E15, sector Alcatraz, y trabajos en Jipijapa–Puerto Cayo (Primicias, 7 dic). INAMHI: lluvia moderada hoy.",
-      "recomendacion": "Salir y circular con precaución; no usar Canoa–San Vicente, el malecón de San Vicente ni Rocafuerte–Charapotó; planificar rutas alternas hacia Bahía y Pedernales (Chone–San Vicente), reducir la velocidad en Jipijapa, Puerto Cayo, Portoviejo y Pedernales y no cruzar quebradas ni tramos con agua."
+      "situacion": "INAMHI: lluvia fuerte en la madrugada del miércoles 9 en Portoviejo, Manta, Montecristi, Rocafuerte, Chone, Sucre, San Vicente, Jama y Pedernales; moderada en Jipijapa. Canoa–San Vicente cerrada; restricciones en Rocafuerte–Tosagua, Tosagua–Bahía, Montecristi–Jaramijó, Puerto López–Salango y San José de Chamanga–Pedernales (8 dic). San Vicente sigue en limpieza tras el aluvión del 5 dic. SNGR: Manabí con 8 fallecidos en la temporada.",
+      "recomendacion": "Salir y circular con precaución; no usar Canoa–San Vicente ni el malecón de San Vicente; planificar rutas alternas hacia Bahía y Pedernales, evitar circular en la madrugada, reducir la velocidad en Jipijapa, Portoviejo, Tosagua y Pedernales y no cruzar quebradas ni tramos con agua."
     },
     {
       "id": "quevedo",
       "riesgo": "alto",
       "nombre": "Guayaquil – Quevedo – Santo Domingo",
       "clientes": "AQ1",
-      "situacion": "Río Daule desbordado en Santa Lucía (Av. Malecón y Simón Bolívar, Av. Ricardo Martínez) y río Pula en Laurel (Daule), con agua en calles junto al Malecón de Laurel (ECU 911 y SNGR, 7 dic). SNGR (7 dic, 19:00): también Balzar, Salitre y Palestina con ríos desbordados, y en Los Ríos los ríos Baba, Mocache, Caracol y La Reveza (Buena Fe, Mocache, Babahoyo, Palenque, Valencia). Babahoyo–Jujan sin paso para livianos; Alóag–Santo Domingo cerrada (km 82–83).",
-      "recomendacion": "Salir y circular con precaución; reducir la velocidad entre Daule, Laurel, Santa Lucía, Balzar, El Empalme, Quevedo, Buena Fe y Santo Domingo, evitar el malecón de Santa Lucía y las riberas de Mocache y Buena Fe, no usar Alóag–Santo Domingo ni Babahoyo–Jujan en vehículo liviano y no cruzar tramos con agua."
+      "situacion": "INAMHI: tormenta eléctrica esta noche en Buena Fe y Valencia; lluvia fuerte en Balzar, Santa Lucía, Salitre, Palestina, Colimes, El Empalme, Quevedo, Mocache, Babahoyo y todo Santo Domingo. Ríos Daule (Santa Lucía), Pula (Laurel), Baba, Mocache y Caracol desbordados (SNGR, 7 dic). Babahoyo–Jujan y puente Los Gemelos con restricciones; Unión del Toachi–Santo Domingo cerrada en el km 82, con reapertura prevista el 11 dic; Alóag–Santo Domingo cerrada o con paso controlado en el km 83 según el reporte (8 dic).",
+      "recomendacion": "Salir y circular con precaución; reducir la velocidad entre Daule, Laurel, Santa Lucía, Balzar, El Empalme, Quevedo, Buena Fe y Santo Domingo, evitar circular esta noche en Buena Fe y Valencia por la tormenta, no usar Alóag–Santo Domingo ni Babahoyo–Jujan en vehículo liviano y no cruzar tramos con agua."
     }
   ],
   "desbordes": [
@@ -200,8 +200,8 @@
       "lat": -2.91,
       "lon": -79.81,
       "lugar": "Río Balao (Balao)",
-      "detalle": "Río desbordado desde la noche del sábado 5: el agua cubrió la vía al Puerto y la calle Bolívar (ubicación de la cabecera cantonal).",
-      "fuente": "ECU 911 (Metro Ecuador, 7 dic 16:35)"
+      "detalle": "Río desbordado la noche del 6 dic: el agua llegó al borde del puente y cubrió varias calles, entre ellas la vía al Puerto y la calle Bolívar (ubicación de la cabecera cantonal).",
+      "fuente": "ECU 911 (Metro Ecuador y Machala Móvil, 7 dic)"
     },
     {
       "lat": -3.265,
@@ -216,14 +216,14 @@
       "lat": -2.1355,
       "lon": -79.863,
       "lugar": "Entre Ríos, La Puntilla (Samborondón)",
-      "detalle": "Sin calles anegadas reportadas en Samborondón del 1 al 8 dic (hasta las 06:25). Último reporte: la SNGR ubicó el desborde del río Daule en la ciudadela Entre Ríos (corte 30 nov 23:00). Aguaje del 8 al 11 dic (ubicación aproximada).",
+      "detalle": "Sin calles anegadas reportadas en Samborondón del 1 al 8 dic (hasta las 18:20). Último reporte: la SNGR ubicó el desborde del río Daule en la ciudadela Entre Ríos (corte 30 nov 23:00). Aguaje hasta el 11 dic: pleamar hoy 19:17 (4,42 m) (ubicación aproximada).",
       "fuente": "Último reporte conocido: SNGR, corte 30 nov 23:00 (Teleamazonas, 1 dic)"
     },
     {
       "lat": -2.165,
       "lon": -79.828,
       "lugar": "El Recreo (Durán)",
-      "detalle": "Sin calles anegadas nombradas hasta el 8 dic 06:25. La SNGR (7 dic 19:00) lista a Durán entre los cantones con cuerpos hídricos desbordados, sin sector. Último reporte con calles anegadas en El Recreo: segunda etapa bajo el agua (13 nov); contraflujo en el alcantarillado por la crecida del Guayas (5 dic) (ubicación aproximada).",
+      "detalle": "Sin calles anegadas nombradas hasta el 8 dic 18:20. La SNGR (7 dic) lista a Durán entre los cantones con cuerpos hídricos desbordados, sin sector; INAMHI prevé lluvia moderada esta noche. Último reporte con calles anegadas en El Recreo: segunda etapa bajo el agua (13 nov); contraflujo en el alcantarillado por la crecida del Guayas (5 dic) (ubicación aproximada).",
       "fuente": "SNGR, 7 dic (Extra); Metro Ecuador, 5 dic; último con calles: Radiocentro, 13 nov"
     },
     {
@@ -275,35 +275,35 @@
       "lon": -80.44,
       "lugar": "Canoa–San Vicente (San Vicente)",
       "detalle": "Cerrada; ruta alterna Chone–San Vicente (ubicación aproximada).",
-      "fuente": "ECU 911 (Extra, 7 dic 16:06)"
+      "fuente": "ECU 911, corte 8 dic 09:25 (El Comercio, 8 dic)"
     },
     {
       "lat": -0.88,
       "lon": -80.47,
-      "lugar": "Rocafuerte–Charapotó (Rocafuerte y Sucre)",
-      "detalle": "Vía cerrada (ubicación aproximada).",
-      "fuente": "ECU 911 (Extra, 7 dic 16:06)"
+      "lugar": "Rocafuerte–Charapotó y Rocafuerte–Tosagua (Rocafuerte)",
+      "detalle": "Rocafuerte–Charapotó cerrada el 7 dic; Rocafuerte–Tosagua con paso restringido el 8 dic (ubicación aproximada).",
+      "fuente": "ECU 911 (Extra, 7 dic 16:06; El Comercio, 8 dic)"
     },
     {
       "lat": -2.73,
       "lon": -79.45,
-      "lugar": "Cuenca–Molleturo–Naranjal, km 104 (Azuay)",
-      "detalle": "Cerrada otra vez la mañana del 7 dic cerca del km 104, tras la reapertura parcial del día anterior; alterna El Triunfo–La Troncal (ubicación aproximada).",
-      "fuente": "Extra, 7 dic 16:06"
+      "lugar": "Cuenca–Molleturo–Naranjal, km 71 a 101 (Azuay)",
+      "detalle": "Restricciones en los km 71, 80, 90, 92, 96, 98 y 101 y precaución en otros tramos; alterna El Triunfo–Manuel J. Calle–La Troncal–Cochancay. Molleturo declarada en emergencia por la Prefectura del Azuay (ubicación aproximada).",
+      "fuente": "ECU 911, corte 8 dic 09:25 (El Comercio, 8 dic); Extra, 8 dic 15:26"
     },
     {
       "lat": -0.32,
       "lon": -79.0,
-      "lugar": "Alóag–Santo Domingo, km 82–83 (Santo Domingo)",
-      "detalle": "Cerrada por deslizamiento de 9 a 10 m de material; alterna Santo Domingo–Las Mercedes–Los Bancos (ubicación aproximada).",
-      "fuente": "Extra, 7 dic 16:06; Primicias, 7 dic 14:20"
+      "lugar": "Alóag–Santo Domingo y Unión del Toachi, km 82–83 (Santo Domingo)",
+      "detalle": "Unión del Toachi–Santo Domingo cerrada en el km 82, reapertura prevista el viernes 11 dic; en el km 83 Primicias la reporta cerrada por nuevos desprendimientos y el ECU 911 con paso controlado solo para livianos y medianos. Alterna Santo Domingo–Las Mercedes–Los Bancos (ubicación aproximada).",
+      "fuente": "Primicias, 8 dic 11:08; El Comercio, 8 dic (corte 09:25)"
     },
     {
       "lat": -1.98,
       "lon": -80.755,
       "lugar": "Ruta del Spondylus, ingreso a Ayangue (Santa Elena)",
-      "detalle": "Socavón a 500 m del ingreso a la comuna Ayangue: un solo carril habilitado (ubicación aproximada).",
-      "fuente": "ECU 911 (Metro Ecuador, 7 dic 16:35); Primicias, 7 dic"
+      "detalle": "Socavón a 500 m del ingreso a la comuna Ayangue: vía parcialmente cerrada, un solo carril (ubicación aproximada).",
+      "fuente": "Primicias, 8 dic 11:08; ECU 911 (Metro Ecuador, 7 dic)"
     },
     {
       "lat": -1.35,
@@ -322,9 +322,9 @@
     {
       "lat": -3.62,
       "lon": -79.72,
-      "lugar": "Saracay–Balsas, sector Las Acacias, y La Avanzada–Saracay (El Oro)",
-      "detalle": "Socavón en Las Acacias y deslizamiento en La Florida; restricciones en La Avanzada–Saracay (ubicación aproximada).",
-      "fuente": "Machala Móvil, 7 dic"
+      "lugar": "Saracay–Balsas, sector Las Acacias (El Oro)",
+      "detalle": "Un solo carril en Las Acacias; Saracay–Piñas habilitada con precaución (ubicación aproximada).",
+      "fuente": "El Comercio y Primicias, 8 dic"
     },
     {
       "lat": -3.33,
@@ -332,7 +332,35 @@
       "lugar": "Pasaje–Casacay–Quera (Pasaje)",
       "detalle": "Circulación con restricciones (ubicación aproximada).",
       "fuente": "Machala Móvil, 7 dic"
+    },
+    {
+      "lat": -3.08,
+      "lon": -79.05,
+      "lugar": "Cuenca–Girón–Pasaje, km 32, El Cañaro (Azuay)",
+      "detalle": "Vía cerrada en el km 32; dos personas siguen desaparecidas tras el aluvión del 2 dic entre los km 41 y 45 (ubicación aproximada).",
+      "fuente": "ECU 911, corte 8 dic 09:25 (El Comercio, 8 dic); Extra, 8 dic 15:26"
+    },
+    {
+      "lat": -0.7,
+      "lon": -80.3,
+      "lugar": "Tosagua–Bahía de Caráquez (Tosagua y Sucre)",
+      "detalle": "Paso con restricciones (ubicación aproximada).",
+      "fuente": "ECU 911, corte 8 dic 09:25 (El Comercio, 8 dic)"
+    },
+    {
+      "lat": 0.17,
+      "lon": -79.99,
+      "lugar": "San José de Chamanga–Pedernales (Pedernales)",
+      "detalle": "Paso con restricciones (ubicación aproximada).",
+      "fuente": "ECU 911, corte 8 dic 09:25 (El Comercio, 8 dic)"
+    },
+    {
+      "lat": 0.5,
+      "lon": -79.95,
+      "lugar": "Y del Salto–Chamanga–Muisne (Muisne)",
+      "detalle": "Cerrada por hundimiento con tubería dañada (ubicación aproximada).",
+      "fuente": "ECU 911, corte 8 dic 09:25 (El Comercio, 8 dic)"
     }
   ],
-  "fuentes": "INAMHI (pronóstico 8 dic: Primicias, 7 dic 22:22), SNGR (corte 7 dic 19:00: Extra; balance: Prensa Latina y El Diario, 7 dic), ECU 911 (Metro Ecuador, 7 dic 16:35; Extra, 7 dic 16:06), Primicias (vías, 7 dic 14:20), Machala Móvil (Machala y vías de El Oro, 7 dic), INOCAR (pleamar 8 dic), Segura EP e INOCAR (aguajes: Metro Ecuador, 1 dic)"
+  "fuentes": "INAMHI (pronóstico 8–9 dic: El Universo 8 dic 13:47, Teleamazonas 8 dic 15:02, Metro Ecuador 8 dic), SNGR (SitRep 131, corte 7 dic 19:30: El Comercio y Extra, 8 dic), ECU 911 (vías, corte 8 dic 09:25: El Comercio; Primicias 8 dic 11:08; Metro Ecuador y Extra, 7 dic), Machala Móvil (7 y 8 dic), INOCAR (pleamares 8–11 dic: Metro Ecuador y Extra, 8 dic), Prensa Latina (San Vicente, 7 dic)"
 }
