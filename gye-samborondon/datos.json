@@ -1,33 +1,29 @@
 {
-  "actualizado": "2026-12-08T18:20:00-05:00",
-  "actualizado_texto": "martes 8 dic 2026, 18:20",
+  "actualizado": "2026-12-09T06:20:00-05:00",
+  "actualizado_texto": "miércoles 9 dic 2026, 06:20",
   "alertas": [
     {
       "tipo": "aviso",
-      "texto": "Sin calles anegadas reportadas en Guayaquil, Samborondón ni Durán desde el sábado 5: el mapa no tiene puntos de las últimas 36 h."
+      "texto": "Lluvia con truenos cerca de las 05:00 de hoy en el sur y norte de Guayaquil (av. 25 de Julio, Pedro Menéndez Gilbert, av. de las Américas, vía a Daule): calzada mojada, sin anegaciones reportadas. El mapa no tiene puntos de las últimas 36 h."
     },
     {
       "tipo": "marea",
-      "texto": "Aguaje hasta el 11 dic: pleamar hoy 19:17 (4,42 m), mañana 19:52 (4,40 m) y jueves 20:25 (4,36 m) en Guayaquil-río. La lluvia entre 18:30 y 21:30 es la de mayor riesgo de anegación."
+      "texto": "Aguaje hasta el 11 dic: pleamar hoy 07:16 (4,23 m) y 19:52 (4,40 m), jueves 20:25 (4,36 m) en Guayaquil-río. La lluvia entre 18:30 y 22:00 es la de mayor riesgo de anegación."
     },
     {
       "tipo": "aviso",
-      "texto": "INAMHI prevé lluvia moderada esta noche y madrugada (19:00 a 07:00) en Guayaquil, Durán y Samborondón; fuerte en Daule, Santa Lucía, Salitre y Balzar."
+      "texto": "INAMHI prevé lluvia leve hoy (07:00 a 19:00) en Guayaquil, Durán y Samborondón. ATM: reducir velocidad y evitar frenadas bruscas."
     },
     {
       "tipo": "aviso",
-      "texto": "Durán y Samborondón: sin anegaciones reportadas hoy. Precaución en El Recreo y en La Puntilla (Entre Ríos, Los Arcos) si llueve cerca de la pleamar de las 19:17."
+      "texto": "Durán y Samborondón: sin anegaciones reportadas desde el 5 dic. Precaución en El Recreo y en La Puntilla (Entre Ríos, Los Arcos) si llueve cerca de la pleamar de las 19:52."
     }
   ],
   "marea": {
-    "titulo": "Aguaje del 8 al 11 dic · pleamar hoy 19:17 (4,42 m)",
-    "altura": "4,42 m",
-    "texto": "Aguaje desde hoy martes 8 hasta el viernes 11 dic. Pleamar en Guayaquil-río: hoy 06:37 con 4,27 m y 19:17 con 4,42 m, la más alta del periodo; miércoles 19:52 (4,40 m), jueves 20:25 (4,36 m) y viernes 20:57 (4,32 m) (INOCAR, vía Metro Ecuador y Extra, 8 dic). El mayor riesgo es la lluvia entre las 18:30 y las 21:30, cuando el drenaje pluvial queda frenado. El Guayas sigue alto por las descargas de Daule-Peripa. Próximo aguaje: 23 al 26 dic.",
+    "titulo": "Aguaje del 8 al 11 dic · pleamar hoy 19:52 (4,40 m)",
+    "altura": "4,40 m",
+    "texto": "Aguaje hasta el viernes 11 dic. Pleamar en Guayaquil-río: hoy miércoles 9 a las 07:16 (4,23 m) y 19:52 (4,40 m); jueves 10 a las 07:51 (4,19 m) y 20:25 (4,36 m); viernes 11 a las 20:57 (4,32 m) (INOCAR, vía Metro Ecuador y Extra, 8 dic). El mayor riesgo es la lluvia entre las 18:30 y las 22:00, cuando el drenaje pluvial queda frenado. INAMHI prevé solo lluvia leve hoy en Guayaquil, Durán y Samborondón. Próximo aguaje: 23 al 26 dic.",
     "horas": [
-      {
-        "dia": "Mar 8",
-        "hora": "06:37 (4,27 m) y 19:17 (4,42 m)"
-      },
       {
         "dia": "Mié 9",
         "hora": "07:16 (4,23 m) y 19:52 (4,40 m)"
@@ -35,9 +31,13 @@
       {
         "dia": "Jue 10",
         "hora": "07:51 (4,19 m) y 20:25 (4,36 m)"
+      },
+      {
+        "dia": "Vie 11",
+        "hora": "~08:25 y 20:57 (4,32 m)"
       }
     ],
-    "nota": "Pleamares del 8 al 11 dic: tabla del INOCAR publicada por Metro Ecuador (8 dic, 09:38) y Extra (8 dic, 08:07). El nivel observado puede ser mayor por lluvia y caudal del río. Evitar zonas bajas y esteros unas 2 h antes y después de la pleamar."
+    "nota": "Pleamares del 8 al 11 dic: tabla del INOCAR publicada por Metro Ecuador y Extra (8 dic). La hora de la mañana del viernes es estimada (~). El nivel observado puede ser mayor por lluvia y caudal del río. Evitar zonas bajas y esteros unas 2 h antes y después de la pleamar."
   },
   "puntos": [],
   "recurrentes": [
@@ -118,7 +118,7 @@
       "lon": -79.828,
       "lugar": "El Recreo, etapas 1 a 4",
       "canton": "Durán",
-      "detalle": "Se inunda con frecuencia. SNGR (7 dic 19:00) lista a Durán entre los cantones con cuerpos hídricos desbordados, sin sector; 5 dic: contraflujo en el alcantarillado por la crecida del Guayas. Sin calles anegadas nombradas hasta el 8 dic 18:20. Último reporte con calles: segunda etapa bajo el agua (13 nov); antes, agua sobre las aceras en las etapas 1 a 4 (19 oct).",
+      "detalle": "Se inunda con frecuencia. SNGR (7 dic 19:00) lista a Durán entre los cantones con cuerpos hídricos desbordados, sin sector; 5 dic: contraflujo en el alcantarillado por la crecida del Guayas. Sin calles anegadas nombradas hasta el 9 dic 06:20 (el corte SNGR de la noche del 8 dic ya no lista a Durán). Último reporte con calles: segunda etapa bajo el agua (13 nov); antes, agua sobre las aceras en las etapas 1 a 4 (19 oct).",
       "fuente": "SNGR (Extra, 7 dic); Metro Ecuador, 5 dic; Radiocentro, 13 nov; Expreso y El Universo, 19 oct"
     },
     {
@@ -162,5 +162,5 @@
       "fuente": "El Universo, 9 nov"
     }
   ],
-  "fuentes": "INAMHI (pronóstico 8–9 dic: El Universo y Teleamazonas, 8 dic), INOCAR (pleamares 8–11 dic: Metro Ecuador y Extra, 8 dic), SNGR (SitRep 131, corte 7 dic 19:30: El Comercio, 8 dic), Segura EP (último reporte de calles: El Universo, 4 dic)"
+  "fuentes": "INAMHI (pronóstico 9 dic: El Comercio, 8 dic 20:53), El Universo (lluvia en Guayaquil, 9 dic 05:43), INOCAR (pleamares 8–11 dic: Metro Ecuador y Extra, 8 dic), SNGR (ríos, noche del 8 dic: Teleamazonas, 8 dic 22:13), Segura EP (último reporte de calles: El Universo, 4 dic)"
 }
