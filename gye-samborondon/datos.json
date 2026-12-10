@@ -1,43 +1,47 @@
 {
-  "actualizado": "2026-12-09T18:09:00-05:00",
-  "actualizado_texto": "miércoles 9 dic 2026, 18:09",
+  "actualizado": "2026-12-10T06:08:00-05:00",
+  "actualizado_texto": "jueves 10 dic 2026, 06:08",
   "alertas": [
     {
-      "tipo": "intransitable",
-      "texto": "Mañana del 9 dic: tormenta de hasta ~100 l/m² dejó 56 puntos con agua en el norte y noroeste de Guayaquil (Segura EP, 11:00). Vehículos atrapados en el túnel de Paraíso de la Flor, la Perimetral (Entrada de la 8) y la vía a Daule."
+      "tipo": "aviso",
+      "texto": "INAMHI, hoy jueves 10 dic de 07:00 a 19:00: lluvia fuerte en Guayas, con lo más intenso después del mediodía. Los puntos que se anegaron ayer en el norte y noroeste de Guayaquil pueden volver a llenarse."
     },
     {
       "tipo": "aviso",
-      "texto": "INAMHI prevé lluvia moderada esta noche y en la madrugada del jueves 10 en Guayaquil, Durán y Samborondón. Los puntos de la mañana pueden volver a anegarse."
+      "texto": "Clases presenciales suspendidas hoy en escuelas públicas de Guayaquil, Durán y Samborondón por las lluvias (Ministerio de Educación); menos tráfico escolar en la mañana."
+    },
+    {
+      "tipo": "intransitable",
+      "texto": "Ayer 9 dic: 56 puntos con agua en Guayaquil (Segura EP, 11:00) y vehículos atrapados en el túnel de Paraíso de la Flor, la Perimetral (Entrada de la 8), la vía a Daule y la av. Modesto Luque."
     },
     {
       "tipo": "marea",
-      "texto": "Aguaje hasta el 11 dic: pleamar hoy 19:52 (4,40 m) y mañana 07:51 (4,19 m) y 20:25 (4,36 m). SNGR reporta desborde en el Malecón 2000 y el estero Salado."
+      "texto": "Aguaje hasta el viernes 11: pleamar hoy 07:51 (4,19 m) y 20:25 (4,36 m). Lluvia en la tarde cerca de la pleamar de la noche frena el drenaje."
     },
     {
       "tipo": "aviso",
-      "texto": "Samborondón: congestión en los accesos de la vía Samborondón en la mañana, sin calles anegadas reportadas. Durán: sin anegaciones reportadas hoy. Precaución en La Puntilla y El Recreo si llueve cerca de la pleamar."
+      "texto": "Samborondón y Durán: sin calles anegadas reportadas el 9 dic. Precaución en La Puntilla (Entre Ríos, Los Arcos) y El Recreo si llueve fuerte en la tarde."
     }
   ],
   "marea": {
-    "titulo": "Aguaje hasta el 11 dic · pleamar hoy 19:52 (4,40 m)",
-    "altura": "4,40 m",
-    "texto": "Aguaje hasta el viernes 11 dic. Pleamar en Guayaquil-río: hoy miércoles 9 a las 07:16 (4,23 m) y 19:52 (4,40 m) (INOCAR, vía Segura EP y El Comercio, 9 dic); jueves 10 a las 07:51 (4,19 m) y 20:25 (4,36 m); viernes 11 a las 20:57 (4,32 m) (INOCAR, vía Metro Ecuador y Extra, 8 dic). INAMHI prevé lluvia moderada esta noche y en la madrugada del jueves en Guayaquil, Durán y Samborondón: la lluvia cerca de la pleamar de las 19:52 frena el drenaje. Próximo aguaje: 23 al 26 dic.",
+    "titulo": "Aguaje hasta el 11 dic · pleamar hoy 20:25 (4,36 m)",
+    "altura": "4,36 m",
+    "texto": "Aguaje hasta el viernes 11 dic. Pleamar en Guayaquil-río: hoy jueves 10 a las 07:51 (4,19 m) y 20:25 (4,36 m); viernes 11 a las 08:24 (4,15 m) y 20:57 (4,32 m) (INOCAR, vía Extra, 8 dic). INAMHI prevé lluvia fuerte en Guayas hoy, con lo más intenso después del mediodía: la lluvia cerca de la pleamar de la noche frena el drenaje. Próximo aguaje: 23 al 26 dic.",
     "horas": [
-      {
-        "dia": "Mié 9",
-        "hora": "07:16 (4,23 m) y 19:52 (4,40 m)"
-      },
       {
         "dia": "Jue 10",
         "hora": "07:51 (4,19 m) y 20:25 (4,36 m)"
       },
       {
         "dia": "Vie 11",
-        "hora": "~08:25 y 20:57 (4,32 m)"
+        "hora": "08:24 (4,15 m) y 20:57 (4,32 m)"
+      },
+      {
+        "dia": "Sáb 12",
+        "hora": "~09:00 y ~21:30 (fin del aguaje)"
       }
     ],
-    "nota": "Pleamares del 9 dic: Sala Situacional de Segura EP con datos del INOCAR (El Comercio, 9 dic). Del 10 y 11 dic: tabla del INOCAR publicada por Metro Ecuador y Extra (8 dic); la hora de la mañana del viernes es estimada (~). El nivel observado puede ser mayor por lluvia y caudal del río. Evitar zonas bajas y esteros unas 2 h antes y después de la pleamar."
+    "nota": "Pleamares del 10 y 11 dic: tabla del INOCAR publicada por Extra (8 dic). Las del sábado 12 son estimadas (~). El nivel observado puede ser mayor por lluvia y caudal del río. Evitar zonas bajas y esteros unas 2 h antes y después de la pleamar."
   },
   "puntos": [
     {
@@ -299,6 +303,36 @@
       "detalle": "Acumulación de agua (ubicación aproximada).",
       "fuente": "Segura EP, corte 9 dic 11:00 (El Universo, 9 dic 11:16)",
       "fecha": "9 dic, mañana"
+    },
+    {
+      "lat": -2.152,
+      "lon": -79.942,
+      "lugar": "Av. Modesto Luque, sector PECA",
+      "canton": "Guayaquil",
+      "nivel": "intransitable",
+      "detalle": "Desborde de un estero dejó agua sobre la vía; el ECU 911 recibió alerta por una persona en un vehículo atrapado (ubicación aproximada).",
+      "fuente": "ECU 911 (Metro Ecuador, 9 dic 10:23)",
+      "fecha": "9 dic, mañana"
+    },
+    {
+      "lat": -2.07,
+      "lon": -79.942,
+      "lugar": "Vía a Daule, km 15,5 (Academia Naval Almirante Illingworth)",
+      "canton": "Guayaquil",
+      "nivel": "acumulacion",
+      "detalle": "Acumulación de agua y tránsito lento, visto por cámaras del ECU 911 (ubicación aproximada).",
+      "fuente": "ECU 911 (Teleamazonas, 9 dic 11:25)",
+      "fecha": "9 dic, mañana"
+    },
+    {
+      "lat": -2.128,
+      "lon": -79.905,
+      "lugar": "Av. Benjamín Carrión y av. Felipe Pezo",
+      "canton": "Guayaquil",
+      "nivel": "acumulacion",
+      "detalle": "Acumulación de agua y tránsito lento, visto por cámaras del ECU 911 (ubicación aproximada).",
+      "fuente": "ECU 911 (Teleamazonas, 9 dic 11:25)",
+      "fecha": "9 dic, mañana"
     }
   ],
   "recurrentes": [
@@ -379,7 +413,7 @@
       "lon": -79.828,
       "lugar": "El Recreo, etapas 1 a 4",
       "canton": "Durán",
-      "detalle": "Se inunda con frecuencia. 9 dic: sin anegaciones reportadas en Durán (ECU 911 monitorea); INAMHI prevé lluvia moderada esta noche. 5 dic: contraflujo en el alcantarillado por la crecida del Guayas. Último reporte con calles: segunda etapa bajo el agua (13 nov); antes, agua sobre las aceras en las etapas 1 a 4 (19 oct).",
+      "detalle": "Se inunda con frecuencia. 9 dic: sin anegaciones reportadas en Durán; hoy 10 dic INAMHI prevé lluvia fuerte en Guayas en la tarde. 5 dic: contraflujo en el alcantarillado por la crecida del Guayas. Último reporte con calles: segunda etapa bajo el agua (13 nov); antes, agua sobre las aceras en las etapas 1 a 4 (19 oct).",
       "fuente": "Extra, 9 dic; Metro Ecuador, 5 dic; Radiocentro, 13 nov; Expreso y El Universo, 19 oct"
     },
     {
@@ -423,5 +457,5 @@
       "fuente": "El Universo, 9 nov"
     }
   ],
-  "fuentes": "Segura EP y Alcaldía de Guayaquil (56 puntos, corte 9 dic 11:00: El Universo 9 dic 11:16), El Comercio (vehículos atrapados, 9 dic 11:57; pleamar, 9 dic), ATM y ECU 911 (Extra, 9 dic), INAMHI (noche 9 y madrugada 10: El Universo, 9 dic 17:03), SNGR (corte 9 dic 11:00: Teleamazonas), Studiofutbol (Samborondón, 9 dic), INOCAR (pleamares 8–11 dic)"
+  "fuentes": "INAMHI (jueves 10 dic 07:00–19:00: El Diario y El Universo, 9 dic), Ministerio de Educación (Primicias y Extra, 9 dic), Segura EP y Alcaldía de Guayaquil (56 puntos, corte 9 dic 11:00: El Universo), ECU 911 (Teleamazonas 9 dic 11:25; Metro Ecuador 9 dic 10:23), El Comercio (vehículos atrapados, 9 dic), ATM (Extra, 9 dic), SNGR (corte 9 dic 11:00: Teleamazonas), INOCAR (pleamares 8–11 dic, vía Extra)"
 }
