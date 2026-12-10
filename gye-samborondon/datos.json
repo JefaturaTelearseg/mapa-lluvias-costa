@@ -1,32 +1,32 @@
 {
-  "actualizado": "2026-12-10T06:08:00-05:00",
-  "actualizado_texto": "jueves 10 dic 2026, 06:08",
+  "actualizado": "2026-12-10T18:10:00-05:00",
+  "actualizado_texto": "jueves 10 dic 2026, 18:10",
   "alertas": [
     {
       "tipo": "aviso",
-      "texto": "INAMHI, hoy jueves 10 dic de 07:00 a 19:00: lluvia fuerte en Guayas, con lo más intenso después del mediodía. Los puntos que se anegaron ayer en el norte y noroeste de Guayaquil pueden volver a llenarse."
-    },
-    {
-      "tipo": "aviso",
-      "texto": "Clases presenciales suspendidas hoy en escuelas públicas de Guayaquil, Durán y Samborondón por las lluvias (Ministerio de Educación); menos tráfico escolar en la mañana."
-    },
-    {
-      "tipo": "intransitable",
-      "texto": "Ayer 9 dic: 56 puntos con agua en Guayaquil (Segura EP, 11:00) y vehículos atrapados en el túnel de Paraíso de la Flor, la Perimetral (Entrada de la 8), la vía a Daule y la av. Modesto Luque."
+      "texto": "INAMHI, esta noche jueves 10 (19:00) a mañana viernes 11 (07:00): lluvia moderada en Guayaquil, Durán y Samborondón; fuerte en Daule, Nobol y Milagro. Hoy no se reportaron nuevas calles anegadas en los tres cantones hasta la tarde."
     },
     {
       "tipo": "marea",
-      "texto": "Aguaje hasta el viernes 11: pleamar hoy 07:51 (4,19 m) y 20:25 (4,36 m). Lluvia en la tarde cerca de la pleamar de la noche frena el drenaje."
+      "texto": "Aguaje hasta el viernes 11: pleamar hoy 20:25 (4,36 m) y mañana 08:24 (4,15 m) y 20:57 (4,32 m). Lluvia cerca de la pleamar frena el drenaje en zonas bajas."
+    },
+    {
+      "tipo": "intransitable",
+      "texto": "Ayer 9 dic: 56 puntos con agua en Guayaquil (Segura EP, 11:00) y vehículos atrapados en el túnel de Paraíso de la Flor, la Perimetral (Entrada de la 8), la vía a Daule y la av. Modesto Luque; pueden volver a llenarse si llueve fuerte."
     },
     {
       "tipo": "aviso",
-      "texto": "Samborondón y Durán: sin calles anegadas reportadas el 9 dic. Precaución en La Puntilla (Entre Ríos, Los Arcos) y El Recreo si llueve fuerte en la tarde."
+      "texto": "Samborondón y Durán: sin calles anegadas reportadas el 9 ni el 10 dic. Precaución esta noche en La Puntilla (Entre Ríos, Los Arcos) y El Recreo con la pleamar de las 20:25."
+    },
+    {
+      "tipo": "aviso",
+      "texto": "Interagua restablece desde las 05:00 de hoy el agua en el sur de Guayaquil (Guasmos, Suburbio, La Chala, entre otros) tras la falla en La Toma; puede haber baja presión."
     }
   ],
   "marea": {
     "titulo": "Aguaje hasta el 11 dic · pleamar hoy 20:25 (4,36 m)",
     "altura": "4,36 m",
-    "texto": "Aguaje hasta el viernes 11 dic. Pleamar en Guayaquil-río: hoy jueves 10 a las 07:51 (4,19 m) y 20:25 (4,36 m); viernes 11 a las 08:24 (4,15 m) y 20:57 (4,32 m) (INOCAR, vía Extra, 8 dic). INAMHI prevé lluvia fuerte en Guayas hoy, con lo más intenso después del mediodía: la lluvia cerca de la pleamar de la noche frena el drenaje. Próximo aguaje: 23 al 26 dic.",
+    "texto": "Aguaje hasta el viernes 11 dic. Pleamar en Guayaquil-río: hoy jueves 10 a las 20:25 (4,36 m); viernes 11 a las 08:24 (4,15 m) y 20:57 (4,32 m) (INOCAR, vía Extra, 8 dic). INAMHI prevé lluvia moderada en Guayaquil, Durán y Samborondón esta noche y madrugada, y fuerte en Daule, Milagro, Naranjal y Balao: la lluvia cerca de la pleamar frena el drenaje. Próximo aguaje: 23 al 26 dic.",
     "horas": [
       {
         "dia": "Jue 10",
@@ -413,8 +413,8 @@
       "lon": -79.828,
       "lugar": "El Recreo, etapas 1 a 4",
       "canton": "Durán",
-      "detalle": "Se inunda con frecuencia. 9 dic: sin anegaciones reportadas en Durán; hoy 10 dic INAMHI prevé lluvia fuerte en Guayas en la tarde. 5 dic: contraflujo en el alcantarillado por la crecida del Guayas. Último reporte con calles: segunda etapa bajo el agua (13 nov); antes, agua sobre las aceras en las etapas 1 a 4 (19 oct).",
-      "fuente": "Extra, 9 dic; Metro Ecuador, 5 dic; Radiocentro, 13 nov; Expreso y El Universo, 19 oct"
+      "detalle": "Se inunda con frecuencia. 9 y 10 dic: sin anegaciones reportadas en Durán; INAMHI prevé lluvia moderada esta noche. 5 dic: contraflujo en el alcantarillado por la crecida del Guayas. Último reporte con calles: segunda etapa bajo el agua (13 nov); antes, agua sobre las aceras en las etapas 1 a 4 (19 oct).",
+      "fuente": "Búsqueda en medios 10 dic sin reportes; Extra, 9 dic; Metro Ecuador, 5 dic; Radiocentro, 13 nov; Expreso y El Universo, 19 oct"
     },
     {
       "lat": -2.178,
@@ -457,5 +457,5 @@
       "fuente": "El Universo, 9 nov"
     }
   ],
-  "fuentes": "INAMHI (jueves 10 dic 07:00–19:00: El Diario y El Universo, 9 dic), Ministerio de Educación (Primicias y Extra, 9 dic), Segura EP y Alcaldía de Guayaquil (56 puntos, corte 9 dic 11:00: El Universo), ECU 911 (Teleamazonas 9 dic 11:25; Metro Ecuador 9 dic 10:23), El Comercio (vehículos atrapados, 9 dic), ATM (Extra, 9 dic), SNGR (corte 9 dic 11:00: Teleamazonas), INOCAR (pleamares 8–11 dic, vía Extra)"
+  "fuentes": "INAMHI (noche 10 a madrugada 11 dic: Teleamazonas y Primicias, 10 dic), Segura EP y Alcaldía de Guayaquil (56 puntos, corte 9 dic 11:00: El Universo), ECU 911 (Teleamazonas y Metro Ecuador, 9 dic), El Comercio (vehículos atrapados, 9 dic), Extra (Las Orquídeas, 9 dic; Interagua, 10 dic 08:38), SNGR (corte 10 dic 07:00: Radio Pichincha), INOCAR (pleamares 8–11 dic, vía Extra)"
 }
