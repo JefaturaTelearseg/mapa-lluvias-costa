@@ -1,340 +1,45 @@
 {
-  "actualizado": "2026-12-10T18:10:00-05:00",
-  "actualizado_texto": "jueves 10 dic 2026, 18:10",
+  "actualizado": "2026-12-11T06:08:00-05:00",
+  "actualizado_texto": "viernes 11 dic 2026, 06:08",
   "alertas": [
     {
       "tipo": "aviso",
-      "texto": "INAMHI, esta noche jueves 10 (19:00) a mañana viernes 11 (07:00): lluvia moderada en Guayaquil, Durán y Samborondón; fuerte en Daule, Nobol y Milagro. Hoy no se reportaron nuevas calles anegadas en los tres cantones hasta la tarde."
+      "texto": "Sin calles anegadas reportadas en Guayaquil, Durán ni Samborondón el 10 dic ni esta madrugada: el mapa no tiene puntos activos. Los reportes del 9 dic (56 puntos) ya superan las 36 h."
+    },
+    {
+      "tipo": "aviso",
+      "texto": "INAMHI, hoy viernes 11 (07:00 a 19:00): lluvia moderada en la mañana en Samborondón; leve en Guayaquil y Durán."
     },
     {
       "tipo": "marea",
-      "texto": "Aguaje hasta el viernes 11: pleamar hoy 20:25 (4,36 m) y mañana 08:24 (4,15 m) y 20:57 (4,32 m). Lluvia cerca de la pleamar frena el drenaje en zonas bajas."
-    },
-    {
-      "tipo": "intransitable",
-      "texto": "Ayer 9 dic: 56 puntos con agua en Guayaquil (Segura EP, 11:00) y vehículos atrapados en el túnel de Paraíso de la Flor, la Perimetral (Entrada de la 8), la vía a Daule y la av. Modesto Luque; pueden volver a llenarse si llueve fuerte."
+      "texto": "Último día de aguaje: pleamar hoy 08:24 (4,15 m) y 20:57 (4,32 m). Lluvia cerca de la pleamar frena el drenaje en zonas bajas."
     },
     {
       "tipo": "aviso",
-      "texto": "Samborondón y Durán: sin calles anegadas reportadas el 9 ni el 10 dic. Precaución esta noche en La Puntilla (Entre Ríos, Los Arcos) y El Recreo con la pleamar de las 20:25."
-    },
-    {
-      "tipo": "aviso",
-      "texto": "Interagua restablece desde las 05:00 de hoy el agua en el sur de Guayaquil (Guasmos, Suburbio, La Chala, entre otros) tras la falla en La Toma; puede haber baja presión."
+      "texto": "Samborondón y Durán: precaución en La Puntilla (Entre Ríos, Los Arcos, av. Samborondón) y El Recreo cerca de las pleamares; si llueve fuerte, el túnel de Paraíso de la Flor, la Perimetral y la vía a Daule se llenan rápido."
     }
   ],
   "marea": {
-    "titulo": "Aguaje hasta el 11 dic · pleamar hoy 20:25 (4,36 m)",
-    "altura": "4,36 m",
-    "texto": "Aguaje hasta el viernes 11 dic. Pleamar en Guayaquil-río: hoy jueves 10 a las 20:25 (4,36 m); viernes 11 a las 08:24 (4,15 m) y 20:57 (4,32 m) (INOCAR, vía Extra, 8 dic). INAMHI prevé lluvia moderada en Guayaquil, Durán y Samborondón esta noche y madrugada, y fuerte en Daule, Milagro, Naranjal y Balao: la lluvia cerca de la pleamar frena el drenaje. Próximo aguaje: 23 al 26 dic.",
+    "titulo": "Último día de aguaje · pleamar hoy 20:57 (4,32 m)",
+    "altura": "4,32 m",
+    "texto": "Hoy viernes 11 dic termina el aguaje. Pleamar en Guayaquil-río: 08:24 (4,15 m) y 20:57 (4,32 m) (INOCAR, vía Extra, 8 dic). INAMHI prevé lluvia moderada en la mañana en Samborondón, Daule, Milagro, Naranjal y Balao, y leve en Guayaquil y Durán: la lluvia cerca de la pleamar frena el drenaje. Próximo aguaje: 23 al 26 dic.",
     "horas": [
-      {
-        "dia": "Jue 10",
-        "hora": "07:51 (4,19 m) y 20:25 (4,36 m)"
-      },
       {
         "dia": "Vie 11",
         "hora": "08:24 (4,15 m) y 20:57 (4,32 m)"
       },
       {
         "dia": "Sáb 12",
-        "hora": "~09:00 y ~21:30 (fin del aguaje)"
+        "hora": "~09:00 y ~21:30"
+      },
+      {
+        "dia": "Dom 13",
+        "hora": "~09:40 y ~22:10"
       }
     ],
-    "nota": "Pleamares del 10 y 11 dic: tabla del INOCAR publicada por Extra (8 dic). Las del sábado 12 son estimadas (~). El nivel observado puede ser mayor por lluvia y caudal del río. Evitar zonas bajas y esteros unas 2 h antes y después de la pleamar."
+    "nota": "Pleamares del 11 dic: tabla del INOCAR publicada por Extra (8 dic). Las del sábado 12 y domingo 13 son estimadas (~), ya fuera del aguaje. El nivel observado puede ser mayor por lluvia y caudal del río. Evitar zonas bajas y esteros unas 2 h antes y después de la pleamar."
   },
-  "puntos": [
-    {
-      "lat": -2.112,
-      "lon": -79.958,
-      "lugar": "Túnel de Paraíso de la Flor (Perimetral y Modesto Luque)",
-      "canton": "Guayaquil",
-      "nivel": "intransitable",
-      "detalle": "Un auto quedó casi cubierto por el agua y fue retirado con retroexcavadora (ubicación aproximada).",
-      "fuente": "El Comercio, 9 dic 11:57; Segura EP, corte 9 dic 11:00 (El Universo, 9 dic 11:16)",
-      "fecha": "9 dic, mañana"
-    },
-    {
-      "lat": -2.143,
-      "lon": -79.951,
-      "lugar": "Perimetral, Entrada de la 8",
-      "canton": "Guayaquil",
-      "nivel": "intransitable",
-      "detalle": "Bus urbano atrapado y calzada cubierta por el agua (ubicación aproximada).",
-      "fuente": "El Comercio, 9 dic 11:57; El Universo, 9 dic 10:17",
-      "fecha": "9 dic, mañana"
-    },
-    {
-      "lat": -2.095,
-      "lon": -79.935,
-      "lugar": "Vía a Daule, km 11,5 (Parque California)",
-      "canton": "Guayaquil",
-      "nivel": "alto",
-      "detalle": "Agua bajo el puente; dos autos quedaron atrapados sobre el muro divisorio de la vía a Daule (ubicación aproximada).",
-      "fuente": "El Comercio, 9 dic 11:57; Segura EP, corte 9 dic 11:00 (El Universo, 9 dic 11:16)",
-      "fecha": "9 dic, mañana"
-    },
-    {
-      "lat": -2.08,
-      "lon": -79.94,
-      "lugar": "Vía a Daule, km 13,5 (calle 29A NO)",
-      "canton": "Guayaquil",
-      "nivel": "acumulacion",
-      "detalle": "Acumulación de agua (ubicación aproximada).",
-      "fuente": "Segura EP, corte 9 dic 11:00 (El Universo, 9 dic 11:16)",
-      "fecha": "9 dic, mañana"
-    },
-    {
-      "lat": -2.055,
-      "lon": -79.948,
-      "lugar": "Vía a Daule, km 17",
-      "canton": "Guayaquil",
-      "nivel": "acumulacion",
-      "detalle": "Acumulación de agua sobre la calzada (ubicación aproximada).",
-      "fuente": "ATM y Segura EP (Extra, 9 dic 10:58)",
-      "fecha": "9 dic, mañana"
-    },
-    {
-      "lat": -2.045,
-      "lon": -79.958,
-      "lugar": "Pascuales: Cinco Esquinas, av. Leónidas Plaza, Joya de los Sachas",
-      "canton": "Guayaquil",
-      "nivel": "acumulacion",
-      "detalle": "Agua a los tobillos cerca de las 10:00 en Cinco Esquinas; también Salitre y 28 de Agosto, Limoncocha (ubicación aproximada).",
-      "fuente": "El Universo, 9 dic 10:17; Segura EP, corte 9 dic 11:00 (El Universo, 9 dic 11:16)",
-      "fecha": "9 dic, mañana"
-    },
-    {
-      "lat": -2.085,
-      "lon": -79.925,
-      "lugar": "Bastión Popular, bloque 1",
-      "canton": "Guayaquil",
-      "nivel": "acumulacion",
-      "detalle": "Agua acumulada en las calles (ubicación aproximada).",
-      "fuente": "El Universo, 9 dic 10:17; Segura EP, corte 9 dic 11:00 (El Universo, 9 dic 11:16)",
-      "fecha": "9 dic, mañana"
-    },
-    {
-      "lat": -2.082,
-      "lon": -79.905,
-      "lugar": "Autopista Narcisa de Jesús (Mucho Lote 1 y 2)",
-      "canton": "Guayaquil",
-      "nivel": "alto",
-      "detalle": "Vehículos avanzan con dificultad cerca de la electrolinera (ubicación aproximada).",
-      "fuente": "El Comercio, 9 dic 11:57; Segura EP, corte 9 dic 11:00 (El Universo, 9 dic 11:16)",
-      "fecha": "9 dic, mañana"
-    },
-    {
-      "lat": -2.075,
-      "lon": -79.965,
-      "lugar": "Flor de Bastión, av. Manuela Garaicoa y calle 27 N",
-      "canton": "Guayaquil",
-      "nivel": "acumulacion",
-      "detalle": "Acumulación de agua (ubicación aproximada).",
-      "fuente": "Segura EP, corte 9 dic 11:00 (El Universo, 9 dic 11:16)",
-      "fecha": "9 dic, mañana"
-    },
-    {
-      "lat": -2.105,
-      "lon": -79.98,
-      "lugar": "Balerio Estacio, bloque 9",
-      "canton": "Guayaquil",
-      "nivel": "acumulacion",
-      "detalle": "Acumulación de agua; en el sector se reportó colapso de una vivienda por deslizamiento (ubicación aproximada).",
-      "fuente": "Segura EP, corte 9 dic 11:00 (El Universo, 9 dic 11:16)",
-      "fecha": "9 dic, mañana"
-    },
-    {
-      "lat": -2.07,
-      "lon": -79.985,
-      "lugar": "Socio Vivienda, calle Enner Parrales",
-      "canton": "Guayaquil",
-      "nivel": "acumulacion",
-      "detalle": "Acumulación de agua (ubicación aproximada).",
-      "fuente": "Segura EP, corte 9 dic 11:00 (El Universo, 9 dic 11:16)",
-      "fecha": "9 dic, mañana"
-    },
-    {
-      "lat": -2.105,
-      "lon": -79.95,
-      "lugar": "Perimetral y av. Honorato Vásquez",
-      "canton": "Guayaquil",
-      "nivel": "acumulacion",
-      "detalle": "Acumulación de agua (ubicación aproximada).",
-      "fuente": "Segura EP, corte 9 dic 11:00 (El Universo, 9 dic 11:16)",
-      "fecha": "9 dic, mañana"
-    },
-    {
-      "lat": -2.13,
-      "lon": -79.97,
-      "lugar": "Av. Casuarina",
-      "canton": "Guayaquil",
-      "nivel": "acumulacion",
-      "detalle": "Calle anegada vista por cámaras del ECU 911 (ubicación aproximada).",
-      "fuente": "ECU 911 (El Comercio, 9 dic 10:27)",
-      "fecha": "9 dic, mañana"
-    },
-    {
-      "lat": -2.065,
-      "lon": -79.915,
-      "lugar": "Urb. Las Orquídeas (Roberto Estrada y Hugo Delgado Cepeda)",
-      "canton": "Guayaquil",
-      "nivel": "alto",
-      "detalle": "Acumulación de agua; desborde del canal Las Orquídeas por la marea alta (ubicación aproximada).",
-      "fuente": "Fmmundo, 9 dic; Segura EP, corte 9 dic 11:00 (El Universo, 9 dic 11:16)",
-      "fecha": "9 dic, mañana"
-    },
-    {
-      "lat": -2.11,
-      "lon": -79.905,
-      "lugar": "Samanes 1 y 6",
-      "canton": "Guayaquil",
-      "nivel": "acumulacion",
-      "detalle": "Acumulación en Hermano Roberto Costa y Abel Victoriano, y en Elina Manzano y Francisco Rizzo (ubicación aproximada).",
-      "fuente": "Segura EP, corte 9 dic 11:00 (El Universo, 9 dic 11:16)",
-      "fecha": "9 dic, mañana"
-    },
-    {
-      "lat": -2.12,
-      "lon": -79.895,
-      "lugar": "Sauces 6 y 9 (av. Gabriel Roldós y Antonio Parra Velasco)",
-      "canton": "Guayaquil",
-      "nivel": "acumulacion",
-      "detalle": "Acumulación de agua (ubicación aproximada).",
-      "fuente": "Segura EP, corte 9 dic 11:00 (El Universo, 9 dic 11:16)",
-      "fecha": "9 dic, mañana"
-    },
-    {
-      "lat": -2.128,
-      "lon": -79.92,
-      "lugar": "Cdla. Martha de Roldós, sector 800",
-      "canton": "Guayaquil",
-      "nivel": "acumulacion",
-      "detalle": "Acumulación de agua (ubicación aproximada).",
-      "fuente": "Segura EP, corte 9 dic 11:00 (El Universo, 9 dic 11:16)",
-      "fecha": "9 dic, mañana"
-    },
-    {
-      "lat": -2.135,
-      "lon": -79.905,
-      "lugar": "Alborada 6.ª, 10.ª y 13.ª etapa (av. Francisco de Orellana)",
-      "canton": "Guayaquil",
-      "nivel": "acumulacion",
-      "detalle": "Acumulación de agua (ubicación aproximada).",
-      "fuente": "Segura EP, corte 9 dic 11:00 (El Universo, 9 dic 11:16)",
-      "fecha": "9 dic, mañana"
-    },
-    {
-      "lat": -2.145,
-      "lon": -79.907,
-      "lugar": "Av. Juan Tanca Marengo (Colegio Americano, José Antonio Gómez Gault, Santa Adriana)",
-      "canton": "Guayaquil",
-      "nivel": "acumulacion",
-      "detalle": "Calle anegada (ubicación aproximada).",
-      "fuente": "El Comercio, 9 dic 11:57; Segura EP, corte 9 dic 11:00 (El Universo, 9 dic 11:16)",
-      "fecha": "9 dic, mañana"
-    },
-    {
-      "lat": -2.15,
-      "lon": -79.895,
-      "lugar": "Garzota, av. Miguel Ángel Jijón Terán",
-      "canton": "Guayaquil",
-      "nivel": "acumulacion",
-      "detalle": "Acumulación de agua (ubicación aproximada).",
-      "fuente": "Segura EP, corte 9 dic 11:00 (El Universo, 9 dic 11:16)",
-      "fecha": "9 dic, mañana"
-    },
-    {
-      "lat": -2.16,
-      "lon": -79.895,
-      "lugar": "Kennedy Norte, José Castillo y Víctor Hugo Sicouret",
-      "canton": "Guayaquil",
-      "nivel": "acumulacion",
-      "detalle": "Acumulación de agua (ubicación aproximada).",
-      "fuente": "Segura EP, corte 9 dic 11:00 (El Universo, 9 dic 11:16)",
-      "fecha": "9 dic, mañana"
-    },
-    {
-      "lat": -2.165,
-      "lon": -79.915,
-      "lugar": "Urdesa: av. Las Aguas y Enrique Ortega; Víctor Emilio Estrada y Laureles",
-      "canton": "Guayaquil",
-      "nivel": "alto",
-      "detalle": "El agua cubrió la calzada (ubicación aproximada).",
-      "fuente": "El Universo, 9 dic 10:17; El Comercio, 9 dic 11:57",
-      "fecha": "9 dic, mañana"
-    },
-    {
-      "lat": -2.165,
-      "lon": -79.945,
-      "lugar": "Los Ceibos, av. Leopoldo Carrera y av. del Bombero",
-      "canton": "Guayaquil",
-      "nivel": "alto",
-      "detalle": "Zona anegada a las 10:00 (ubicación aproximada).",
-      "fuente": "El Universo, 9 dic 10:17; El Comercio, 9 dic 11:57",
-      "fecha": "9 dic, mañana"
-    },
-    {
-      "lat": -2.155,
-      "lon": -79.95,
-      "lugar": "Mapasingue Oeste, coop. 9 de Enero",
-      "canton": "Guayaquil",
-      "nivel": "acumulacion",
-      "detalle": "Acumulación de agua (ubicación aproximada).",
-      "fuente": "Segura EP, corte 9 dic 11:00 (El Universo, 9 dic 11:16)",
-      "fecha": "9 dic, mañana"
-    },
-    {
-      "lat": -2.175,
-      "lon": -79.885,
-      "lugar": "Cdla. Atarazana",
-      "canton": "Guayaquil",
-      "nivel": "acumulacion",
-      "detalle": "Acumulación de agua (ubicación aproximada).",
-      "fuente": "Segura EP, corte 9 dic 11:00 (El Universo, 9 dic 11:16)",
-      "fecha": "9 dic, mañana"
-    },
-    {
-      "lat": -2.205,
-      "lon": -79.925,
-      "lugar": "Av. Barcelona y av. 44 (estadio Barcelona)",
-      "canton": "Guayaquil",
-      "nivel": "acumulacion",
-      "detalle": "Acumulación de agua (ubicación aproximada).",
-      "fuente": "Segura EP, corte 9 dic 11:00 (El Universo, 9 dic 11:16)",
-      "fecha": "9 dic, mañana"
-    },
-    {
-      "lat": -2.152,
-      "lon": -79.942,
-      "lugar": "Av. Modesto Luque, sector PECA",
-      "canton": "Guayaquil",
-      "nivel": "intransitable",
-      "detalle": "Desborde de un estero dejó agua sobre la vía; el ECU 911 recibió alerta por una persona en un vehículo atrapado (ubicación aproximada).",
-      "fuente": "ECU 911 (Metro Ecuador, 9 dic 10:23)",
-      "fecha": "9 dic, mañana"
-    },
-    {
-      "lat": -2.07,
-      "lon": -79.942,
-      "lugar": "Vía a Daule, km 15,5 (Academia Naval Almirante Illingworth)",
-      "canton": "Guayaquil",
-      "nivel": "acumulacion",
-      "detalle": "Acumulación de agua y tránsito lento, visto por cámaras del ECU 911 (ubicación aproximada).",
-      "fuente": "ECU 911 (Teleamazonas, 9 dic 11:25)",
-      "fecha": "9 dic, mañana"
-    },
-    {
-      "lat": -2.128,
-      "lon": -79.905,
-      "lugar": "Av. Benjamín Carrión y av. Felipe Pezo",
-      "canton": "Guayaquil",
-      "nivel": "acumulacion",
-      "detalle": "Acumulación de agua y tránsito lento, visto por cámaras del ECU 911 (ubicación aproximada).",
-      "fuente": "ECU 911 (Teleamazonas, 9 dic 11:25)",
-      "fecha": "9 dic, mañana"
-    }
-  ],
+  "puntos": [],
   "recurrentes": [
     {
       "lat": -2.1405,
@@ -413,8 +118,8 @@
       "lon": -79.828,
       "lugar": "El Recreo, etapas 1 a 4",
       "canton": "Durán",
-      "detalle": "Se inunda con frecuencia. 9 y 10 dic: sin anegaciones reportadas en Durán; INAMHI prevé lluvia moderada esta noche. 5 dic: contraflujo en el alcantarillado por la crecida del Guayas. Último reporte con calles: segunda etapa bajo el agua (13 nov); antes, agua sobre las aceras en las etapas 1 a 4 (19 oct).",
-      "fuente": "Búsqueda en medios 10 dic sin reportes; Extra, 9 dic; Metro Ecuador, 5 dic; Radiocentro, 13 nov; Expreso y El Universo, 19 oct"
+      "detalle": "Se inunda con frecuencia. 9 al 11 dic: sin anegaciones reportadas en Durán; INAMHI prevé lluvia leve hoy. 5 dic: contraflujo en el alcantarillado por la crecida del Guayas. Último reporte con calles: segunda etapa bajo el agua (13 nov); antes, agua sobre las aceras en las etapas 1 a 4 (19 oct).",
+      "fuente": "Búsqueda en medios 11 dic sin reportes; Extra, 9 dic; Metro Ecuador, 5 dic; Radiocentro, 13 nov; Expreso y El Universo, 19 oct"
     },
     {
       "lat": -2.178,
@@ -457,5 +162,5 @@
       "fuente": "El Universo, 9 nov"
     }
   ],
-  "fuentes": "INAMHI (noche 10 a madrugada 11 dic: Teleamazonas y Primicias, 10 dic), Segura EP y Alcaldía de Guayaquil (56 puntos, corte 9 dic 11:00: El Universo), ECU 911 (Teleamazonas y Metro Ecuador, 9 dic), El Comercio (vehículos atrapados, 9 dic), Extra (Las Orquídeas, 9 dic; Interagua, 10 dic 08:38), SNGR (corte 10 dic 07:00: Radio Pichincha), INOCAR (pleamares 8–11 dic, vía Extra)"
+  "fuentes": "INAMHI (viernes 11 dic: Teleamazonas 10 dic 22:30 y El Comercio 10 dic), El Diario (clases virtuales y balance SNGR, 10 dic 21:44), búsqueda en medios sin nuevos puntos con agua en Guayaquil, Durán y Samborondón (10–11 dic), INOCAR (pleamares 8–11 dic, vía Extra)"
 }
