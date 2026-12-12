@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-12T06:10:00-05:00",
-  "actualizado_texto": "sábado 12 dic 2026, 06:10",
+  "actualizado": "2026-12-12T18:10:00-05:00",
+  "actualizado_texto": "sábado 12 dic 2026, 18:10",
   "alertas": [
     {
       "tipo": "aviso",
@@ -8,21 +8,21 @@
     },
     {
       "tipo": "aviso",
-      "texto": "INAMHI, hoy sábado 12 (07:00–19:00, más al final de la tarde): lluvia leve en Guayaquil y Samborondón, sin tormentas."
+      "texto": "INAMHI, esta noche (19:00) a mañana domingo 13 (07:00): lluvia leve en Guayaquil y Samborondón; Durán no figura en el pronóstico."
     },
     {
       "tipo": "marea",
-      "texto": "Sin aguaje, pero el INOCAR advierte marea alta hasta el lunes 14: pleamar hoy 21:29 (4,28 m) y domingo 22:01 (4,24 m)."
+      "texto": "Sin aguaje, pero marea alta hasta el lunes 14: pleamar esta noche 21:29 (4,28 m) y domingo 22:01 (4,24 m)."
     },
     {
       "tipo": "aviso",
-      "texto": "Samborondón y Durán: si llueve cerca de la pleamar de la noche, precaución en La Puntilla (Entre Ríos, Los Arcos, av. Samborondón) y en El Recreo."
+      "texto": "Samborondón y Durán: si llueve cerca de la pleamar de esta noche, precaución en La Puntilla (Entre Ríos, Los Arcos, av. Samborondón) y en El Recreo."
     }
   ],
   "marea": {
     "titulo": "Sin aguaje, pero marea alta · pleamar hoy 21:29 (4,28 m)",
     "altura": "4,28 m",
-    "texto": "El aguaje terminó el viernes 11, pero el INOCAR advierte marea alta en Guayaquil-río hasta el lunes 14: hoy sábado pleamares a las 08:58 (4,09 m) y 21:29 (4,28 m). Si la pleamar coincide con lluvia intensa puede haber anegaciones en zonas bajas y esteros. INAMHI prevé hoy solo lluvia leve en Guayaquil y Samborondón. Próximo aguaje: 23 al 26 dic.",
+    "texto": "El aguaje terminó el viernes 11, pero el INOCAR advierte marea alta en Guayaquil-río hasta el lunes 14: hoy sábado pleamar a las 21:29 (4,28 m) y el domingo a las 09:31 (4,03 m) y 22:01 (4,24 m). Si la pleamar coincide con lluvia puede haber anegaciones en zonas bajas y esteros. INAMHI prevé esta noche solo lluvia leve en Guayaquil y Samborondón. El INOCAR también advierte mar agitado en la costa hasta el 14 dic. Próximo aguaje: 23 al 26 dic.",
     "horas": [
       {
         "dia": "Sáb 12",
@@ -37,7 +37,7 @@
         "hora": "10:06 (3,96 m) y 22:35 (4,21 m)"
       }
     ],
-    "nota": "Pleamares del 12 al 14 dic: tabla del INOCAR publicada por El Universo (11 dic, 21:34). El nivel observado puede ser mayor por lluvia y caudal del río. Evitar zonas bajas y esteros unas 2 h antes y después de la pleamar."
+    "nota": "Pleamares del 12 al 14 dic: INOCAR (El Universo 11 dic 21:34; Vistazo y Extra, 12 dic). El nivel observado puede ser mayor por lluvia y caudal del río. Evitar zonas bajas y esteros unas 2 h antes y después de la pleamar."
   },
   "puntos": [],
   "recurrentes": [
@@ -118,8 +118,8 @@
       "lon": -79.828,
       "lugar": "El Recreo, etapas 1 a 4",
       "canton": "Durán",
-      "detalle": "Se inunda con frecuencia. 9 al 12 dic: sin anegaciones reportadas en Durán. 5 dic: contraflujo en el alcantarillado por la crecida del Guayas. Último reporte con calles: segunda etapa bajo el agua (13 nov); antes, agua sobre las aceras en las etapas 1 a 4 (19 oct).",
-      "fuente": "Búsqueda en medios 12 dic 06:00 sin reportes; Metro Ecuador, 5 dic; Radiocentro, 13 nov; Expreso y El Universo, 19 oct"
+      "detalle": "Se inunda con frecuencia. 9 al 12 dic (18:00): sin anegaciones reportadas en Durán. 5 dic: contraflujo en el alcantarillado por la crecida del Guayas. Último reporte con calles: segunda etapa bajo el agua (13 nov); antes, agua sobre las aceras en las etapas 1 a 4 (19 oct).",
+      "fuente": "Búsqueda en medios 12 dic 18:00 sin reportes; Metro Ecuador, 5 dic; Radiocentro, 13 nov; Expreso y El Universo, 19 oct"
     },
     {
       "lat": -2.178,
@@ -162,5 +162,5 @@
       "fuente": "El Universo, 9 nov"
     }
   ],
-  "fuentes": "INAMHI (El Universo 11 dic 20:49; Extra 11 dic 20:38), INOCAR (pleamares 12–14 dic: El Universo 11 dic 21:34), Primicias (11 dic), búsqueda en medios sin nuevos puntos con agua en Guayaquil, Durán y Samborondón (10–12 dic)"
+  "fuentes": "INAMHI (El Universo 12 dic 14:00; Primicias 12 dic 13:24), INOCAR (pleamares 12–14 dic: El Universo 11 dic 21:34, Vistazo 12 dic), El Universo (clima Guayaquil 12 dic), búsqueda en medios sin nuevos puntos con agua en Guayaquil, Durán y Samborondón (10–12 dic)"
 }
