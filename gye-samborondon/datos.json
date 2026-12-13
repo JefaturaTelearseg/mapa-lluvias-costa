@@ -1,18 +1,18 @@
 {
-  "actualizado": "2026-12-12T18:10:00-05:00",
-  "actualizado_texto": "sábado 12 dic 2026, 18:10",
+  "actualizado": "2026-12-13T06:30:00-05:00",
+  "actualizado_texto": "domingo 13 dic 2026, 06:30",
   "alertas": [
     {
       "tipo": "aviso",
-      "texto": "Sin calles anegadas reportadas en Guayaquil, Durán ni Samborondón del 10 al 12 dic: el mapa no tiene puntos activos."
+      "texto": "Sin calles anegadas reportadas en Guayaquil, Durán ni Samborondón del 10 al 13 dic: el mapa no tiene puntos activos."
     },
     {
       "tipo": "aviso",
-      "texto": "INAMHI, esta noche (19:00) a mañana domingo 13 (07:00): lluvia leve en Guayaquil y Samborondón; Durán no figura en el pronóstico."
+      "texto": "INAMHI, hoy domingo 13 (07:00 a 19:00): sin lluvia prevista en Guayaquil, Samborondón ni Durán; lluvias leves y moderadas en otros cantones de Guayas (Daule, Santa Lucía, Colimes, Pedro Carbo)."
     },
     {
       "tipo": "marea",
-      "texto": "Sin aguaje, pero marea alta hasta el lunes 14: pleamar esta noche 21:29 (4,28 m) y domingo 22:01 (4,24 m)."
+      "texto": "Sin aguaje, pero marea alta hasta el lunes 14: pleamar hoy 09:31 (4,03 m) y 22:01 (4,24 m); lunes 22:35 (4,21 m)."
     },
     {
       "tipo": "aviso",
@@ -20,14 +20,10 @@
     }
   ],
   "marea": {
-    "titulo": "Sin aguaje, pero marea alta · pleamar hoy 21:29 (4,28 m)",
-    "altura": "4,28 m",
-    "texto": "El aguaje terminó el viernes 11, pero el INOCAR advierte marea alta en Guayaquil-río hasta el lunes 14: hoy sábado pleamar a las 21:29 (4,28 m) y el domingo a las 09:31 (4,03 m) y 22:01 (4,24 m). Si la pleamar coincide con lluvia puede haber anegaciones en zonas bajas y esteros. INAMHI prevé esta noche solo lluvia leve en Guayaquil y Samborondón. El INOCAR también advierte mar agitado en la costa hasta el 14 dic. Próximo aguaje: 23 al 26 dic.",
+    "titulo": "Sin aguaje, pero marea alta · pleamar hoy 22:01 (4,24 m)",
+    "altura": "4,24 m",
+    "texto": "Sin aguaje (terminó el 11 dic), pero el INOCAR advierte marea alta en Guayaquil-río hasta el lunes 14: hoy domingo pleamar a las 09:31 (4,03 m) y 22:01 (4,24 m); el lunes 10:06 (3,96 m) y 22:35 (4,21 m). Si la pleamar coincide con lluvia puede haber anegaciones en zonas bajas y esteros. El INAMHI no prevé lluvia en Guayaquil hoy durante el día. El INOCAR advierte mar agitado en la costa hasta el 14 dic. Próximo aguaje: 23 al 26 dic.",
     "horas": [
-      {
-        "dia": "Sáb 12",
-        "hora": "08:58 (4,09 m) y 21:29 (4,28 m)"
-      },
       {
         "dia": "Dom 13",
         "hora": "09:31 (4,03 m) y 22:01 (4,24 m)"
@@ -35,9 +31,13 @@
       {
         "dia": "Lun 14",
         "hora": "10:06 (3,96 m) y 22:35 (4,21 m)"
+      },
+      {
+        "dia": "Mar 15",
+        "hora": "~10:45 (~3,9 m) y ~23:10 (~4,1 m)"
       }
     ],
-    "nota": "Pleamares del 12 al 14 dic: INOCAR (El Universo 11 dic 21:34; Vistazo y Extra, 12 dic). El nivel observado puede ser mayor por lluvia y caudal del río. Evitar zonas bajas y esteros unas 2 h antes y después de la pleamar."
+    "nota": "Pleamares del 13 y 14 dic: INOCAR (El Universo 11 dic 21:34; Vistazo y Extra, 12 dic); las del 15 dic (~) son estimadas. El nivel observado puede ser mayor por lluvia y caudal del río. Evitar zonas bajas y esteros unas 2 h antes y después de la pleamar."
   },
   "puntos": [],
   "recurrentes": [
@@ -118,8 +118,8 @@
       "lon": -79.828,
       "lugar": "El Recreo, etapas 1 a 4",
       "canton": "Durán",
-      "detalle": "Se inunda con frecuencia. 9 al 12 dic (18:00): sin anegaciones reportadas en Durán. 5 dic: contraflujo en el alcantarillado por la crecida del Guayas. Último reporte con calles: segunda etapa bajo el agua (13 nov); antes, agua sobre las aceras en las etapas 1 a 4 (19 oct).",
-      "fuente": "Búsqueda en medios 12 dic 18:00 sin reportes; Metro Ecuador, 5 dic; Radiocentro, 13 nov; Expreso y El Universo, 19 oct"
+      "detalle": "Se inunda con frecuencia. 9 al 13 dic (06:30): sin anegaciones reportadas en Durán. 5 dic: contraflujo en el alcantarillado por la crecida del Guayas. Último reporte con calles: segunda etapa bajo el agua (13 nov); antes, agua sobre las aceras en las etapas 1 a 4 (19 oct).",
+      "fuente": "Búsqueda en medios 13 dic 06:30 sin reportes; Metro Ecuador, 5 dic; Radiocentro, 13 nov; Expreso y El Universo, 19 oct"
     },
     {
       "lat": -2.178,
@@ -162,5 +162,5 @@
       "fuente": "El Universo, 9 nov"
     }
   ],
-  "fuentes": "INAMHI (El Universo 12 dic 14:00; Primicias 12 dic 13:24), INOCAR (pleamares 12–14 dic: El Universo 11 dic 21:34, Vistazo 12 dic), El Universo (clima Guayaquil 12 dic), búsqueda en medios sin nuevos puntos con agua en Guayaquil, Durán y Samborondón (10–12 dic)"
+  "fuentes": "INAMHI (El Universo 12 dic 20:30; Teleamazonas 12 dic 22:19; Extra 12 dic 14:50), INOCAR (pleamares 13-14 dic: El Universo 11 dic 21:34, Vistazo 12 dic), búsqueda en medios sin nuevos puntos con agua en Guayaquil, Durán y Samborondón (10-13 dic)"
 }

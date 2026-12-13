@@ -1,37 +1,33 @@
 {
-  "actualizado": "2026-12-12T18:10:00-05:00",
-  "actualizado_texto": "sábado 12 dic 2026, 18:10",
+  "actualizado": "2026-12-13T06:30:00-05:00",
+  "actualizado_texto": "domingo 13 dic 2026, 06:30",
   "alertas": [
     {
       "tipo": "aviso",
-      "texto": "INAMHI, esta noche (19:00) a mañana domingo 13 (07:00): lluvia moderada en todo Los Ríos, Pedro Carbo y en Machala, El Guabo, Huaquillas y Las Lajas; leve en Guayaquil, Samborondón, Daule, Milagro, Yaguachi, Playas, Manabí, Santa Elena y Santo Domingo."
+      "texto": "INAMHI, hoy domingo 13 (07:00 a 19:00): lluvias leves y puntualmente moderadas en la Costa, sin lluvias fuertes. Moderadas en Colimes, Naranjal, Pedro Carbo y Santa Lucía (Guayas), Baba y Urdaneta (Los Ríos), Paján, Olmedo, Pichincha y El Carmen (Manabí) y Zaruma; leve en Santa Elena y Santo Domingo."
     },
     {
       "tipo": "desborde",
-      "texto": "SNGR (11 dic): 14 ríos desbordados (10 en Guayas, 2 en Los Ríos) y 12-13 con nivel en aumento, 6 de ellos en Los Ríos. 59 fallecidos y más de 112.000 damnificados; sin muertes nuevas el sábado por la mañana."
+      "texto": "SNGR (sábado 12): 14 ríos desbordados (Guayas, Los Ríos y Zamora Chinchipe) y 9 con tendencia a subir. 60 fallecidos y más de 225.000 afectados y damnificados desde el 29 de agosto."
     },
     {
       "tipo": "via",
-      "texto": "ECU 911/MIT (11 dic): cerradas Alóag–Santo Domingo (km 82-83) y Ayampe–La Rinconada (Ruta del Spondylus); Babahoyo–Jujan con agua en la calzada; paso parcial Canoa–San Vicente, Tosagua–Bahía y Rocafuerte–Tosagua."
+      "texto": "Ruta del Spondylus sigue cerrada en Ayampe–Cinco Cerros: el MIT instala un puente Bailey y prevé reabrir antes de Navidad. Alóag–Santo Domingo cerrada (km 82-83)."
     },
     {
       "tipo": "inundacion",
-      "texto": "Sin calles anegadas reportadas en Guayaquil, Durán ni Samborondón del 10 al 12 dic; hoy solo llovizna aislada prevista."
+      "texto": "Sin calles anegadas reportadas en Guayaquil, Durán ni Samborondón del 10 al 13 dic; hoy el INAMHI no prevé lluvia en Guayaquil durante el día."
     },
     {
       "tipo": "marea",
-      "texto": "Sin aguaje, pero marea alta hasta el lunes 14: pleamar esta noche 21:29 (4,28 m) en Guayaquil-río. Precaución en zonas bajas y esteros entre 19:30 y 23:30, sobre todo si llueve."
+      "texto": "Sin aguaje, pero marea alta hasta el lunes 14: pleamar hoy 09:31 (4,03 m) y 22:01 (4,24 m) en Guayaquil-río. Precaución en zonas bajas y esteros entre 20:00 y 24:00."
     }
   ],
   "marea": {
-    "titulo": "Sin aguaje, pero marea alta · pleamar hoy 21:29 (4,28 m)",
-    "altura": "4,28 m",
-    "texto": "El aguaje terminó el viernes 11, pero el INOCAR advierte marea alta en Guayaquil-río hasta el lunes 14: hoy sábado pleamar a las 21:29 (4,28 m) y el domingo a las 09:31 (4,03 m) y 22:01 (4,24 m). Si la pleamar coincide con lluvia puede haber anegaciones en zonas bajas y esteros. INAMHI prevé esta noche solo lluvia leve en Guayaquil y Samborondón. El INOCAR también advierte mar agitado en la costa hasta el 14 dic. Próximo aguaje: 23 al 26 dic.",
+    "titulo": "Sin aguaje, pero marea alta · pleamar hoy 22:01 (4,24 m)",
+    "altura": "4,24 m",
+    "texto": "Sin aguaje (terminó el 11 dic), pero el INOCAR advierte marea alta en Guayaquil-río hasta el lunes 14: hoy domingo pleamar a las 09:31 (4,03 m) y 22:01 (4,24 m); el lunes 10:06 (3,96 m) y 22:35 (4,21 m). Si la pleamar coincide con lluvia puede haber anegaciones en zonas bajas y esteros. El INAMHI no prevé lluvia en Guayaquil hoy durante el día. El INOCAR advierte mar agitado en la costa hasta el 14 dic. Próximo aguaje: 23 al 26 dic.",
     "horas": [
-      {
-        "dia": "Sáb 12",
-        "hora": "08:58 (4,09 m) y 21:29 (4,28 m)"
-      },
       {
         "dia": "Dom 13",
         "hora": "09:31 (4,03 m) y 22:01 (4,24 m)"
@@ -39,9 +35,13 @@
       {
         "dia": "Lun 14",
         "hora": "10:06 (3,96 m) y 22:35 (4,21 m)"
+      },
+      {
+        "dia": "Mar 15",
+        "hora": "~10:45 (~3,9 m) y ~23:10 (~4,1 m)"
       }
     ],
-    "nota": "Pleamares del 12 al 14 dic: INOCAR (El Universo 11 dic 21:34; Vistazo y Extra, 12 dic). El nivel observado puede ser mayor por lluvia y caudal del río. Evitar zonas bajas y esteros unas 2 h antes y después de la pleamar.",
+    "nota": "Pleamares del 13 y 14 dic: INOCAR (El Universo 11 dic 21:34; Vistazo y Extra, 12 dic); las del 15 dic (~) son estimadas. El nivel observado puede ser mayor por lluvia y caudal del río. Evitar zonas bajas y esteros unas 2 h antes y después de la pleamar.",
     "zonas": [
       {
         "lat": -2.23,
@@ -74,7 +74,7 @@
         "titulo": "Puerto Bolívar y costa de El Oro"
       }
     ],
-    "zonas_texto": "Zona baja o cercana a esteros. Sin aguaje (terminó el 11 dic), pero el INOCAR advierte marea alta hasta el lunes 14: pleamar hoy 21:29 (4,28 m). Precaución en la noche en el sur de Guayaquil y el estero Salado, La Puntilla (Entre Ríos, Los Arcos), las riberas de Samborondón y Durán, Taura y Puerto Bolívar si coincide con lluvia."
+    "zonas_texto": "Zona baja o cercana a esteros. Sin aguaje (terminó el 11 dic), pero el INOCAR advierte marea alta hasta el lunes 14: pleamar hoy 22:01 (4,24 m). Precaución en la noche en el sur de Guayaquil y el estero Salado, La Puntilla (Entre Ríos, Los Arcos), las riberas de Samborondón y Durán, Taura y Puerto Bolívar si coincide con lluvia."
   },
   "tramos": [
     {
@@ -82,15 +82,15 @@
       "riesgo": "medio",
       "nombre": "Troncal Sur: Durán – Machala – Arenillas",
       "clientes": "AQ1 y Biomar",
-      "situacion": "INAMHI esta noche: lluvia moderada en Machala, El Guabo, Huaquillas y Las Lajas; leve en Pasaje, Santa Rosa, Piñas, Marcabelí, Milagro y Yaguachi. Sin desbordes nuevos reportados en el corredor; la SNGR mantenía registros en Naranjal y una quebrada desbordada en Arenillas (corte 10 dic). Marea alta esta noche en Taura y Puerto Bolívar.",
-      "recomendacion": "Salir y circular con precaución; reducir la velocidad entre Durán, Taura, Naranjal, Balao y Tenguel y en Machala, Huaquillas y Arenillas–Las Lajas, sobre todo de noche, y no cruzar tramos con agua."
+      "situacion": "INAMHI hoy (07:00-19:00): moderada en Naranjal y Zaruma; leve en Pasaje, Las Lajas, Marcabelí, Chilla y Atahualpa. Anoche se preveía lluvia moderada en Machala, El Guabo y Huaquillas. Sin desbordes ni vías cerradas nuevas reportadas en el corredor. Marea alta esta noche (22:01) en Taura y Puerto Bolívar.",
+      "recomendacion": "Salir y circular con precaución; reducir la velocidad entre Durán, Taura, Naranjal, Balao y Tenguel y en Machala, Santa Rosa y Arenillas, y no cruzar tramos con agua."
     },
     {
       "id": "urb",
       "riesgo": "medio",
       "nombre": "Guayaquil, Samborondón y Durán",
       "clientes": "AQ1 y Biomar",
-      "situacion": "Guayaquil, Samborondón y Durán: sin calles anegadas reportadas del 10 al 12 dic. INAMHI: esta noche lluvia leve en Guayaquil y Samborondón (Durán no figura en el pronóstico). Sin aguaje, pero marea alta: pleamar 21:29 (4,28 m) hoy y 22:01 (4,24 m) el domingo.",
+      "situacion": "Guayaquil, Samborondón y Durán: sin calles anegadas reportadas del 10 al 13 dic. INAMHI: hoy sin lluvia prevista en Guayaquil, Samborondón ni Durán durante el día. Sin aguaje, pero marea alta: pleamar 22:01 (4,24 m) hoy y 22:35 (4,21 m) el lunes.",
       "recomendacion": "Salir y circular con precaución; si llueve cerca de la pleamar de la noche, tomar con cuidado la av. Samborondón y La Puntilla (Entre Ríos, Los Arcos), El Recreo en Durán y el sur de Guayaquil; no cruzar calles ni túneles con agua."
     },
     {
@@ -98,24 +98,24 @@
       "riesgo": "alto",
       "nombre": "Vía a la Costa y Ruta del Spondylus",
       "clientes": "Biomar (AQ1 hasta Chongón y Cerecita)",
-      "situacion": "Ruta del Spondylus cerrada en Ayampe–La Rinconada por un hundimiento (ECU 911, 11 dic), con deslizamientos en Río Chico, Machalilla, Ayampe y Cinco Cerros; el MIT monta un puente Bailey en Cinco Cerros, sin fecha de reapertura. Alterna por Guayas y Jipijapa. Vía a la Costa, Playas y Santa Elena sin novedades; INAMHI: lluvia leve esta noche en Playas y Santa Elena. INOCAR: mar agitado hasta el 14 dic.",
-      "recomendacion": "Salir y circular con precaución en la Vía a la Costa, Progreso, Playas y Posorja; no usar la Ruta del Spondylus hacia el norte de Santa Elena (Ayampe, Cinco Cerros) y tomar la ruta por Jipijapa; no cruzar ríos, puentes bajos ni tramos con agua."
+      "situacion": "Ruta del Spondylus cerrada en Ayampe–Cinco Cerros (límite Santa Elena–Manabí): el MIT instala un puente Bailey (unos 10 días desde el 11 dic) y prevé reabrir antes de Navidad; también hay trabajos en un socavón en Ayangue. Vía a la Costa, Playas y Santa Elena sin novedades; INAMHI: lluvia leve hoy en Santa Elena. INOCAR: mar agitado hasta el 14 dic.",
+      "recomendacion": "Salir y circular con precaución en la Vía a la Costa, Progreso, Playas y Posorja; no usar la Ruta del Spondylus hacia el norte de Santa Elena (Ayampe, Cinco Cerros) y tomar la ruta por Jipijapa; reducir la velocidad en Ayangue y no cruzar tramos con agua."
     },
     {
       "id": "manabi",
-      "riesgo": "alto",
+      "riesgo": "medio",
       "nombre": "Guayaquil – Manabí hasta Pedernales",
       "clientes": "AQ1 y Biomar",
-      "situacion": "MIT/ECU 911 (11 dic): Puerto Cayo–Puerto López–La Rinconada afectada por deslizamientos y Ayampe–La Rinconada cerrada. Paso parcial en Canoa–San Vicente, Tosagua–Bahía y Rocafuerte–Tosagua. INAMHI esta noche: solo lluvia leve en Manabí (Rocafuerte, Tosagua, San Vicente, Sucre, Jama, Paján, Santa Ana, El Carmen, entre otros).",
-      "recomendacion": "Salir y circular con precaución; no usar la ruta costera por Puerto López y Ayampe; para Bahía y San Vicente prever paso parcial en Tosagua y Rocafuerte, reducir la velocidad en Jipijapa, Portoviejo y Pedernales y no cruzar quebradas ni tramos con agua."
+      "situacion": "Ruta costera Puerto López–Ayampe cerrada en Cinco Cerros (puente Bailey en instalación). INAMHI hoy: moderada en Paján, Olmedo, Pichincha y El Carmen; leve en Jipijapa, Chone, Santa Ana, Junín, 24 de Mayo y Flavio Alfaro. San Vicente sigue en emergencia por el aluvión del 5 dic. Sin nuevos cierres reportados en la ruta por Jipijapa y Portoviejo.",
+      "recomendacion": "Salir y circular con precaución; no usar la ruta costera por Puerto López y Ayampe; reducir la velocidad en Jipijapa, Paján, Portoviejo, San Vicente y Pedernales y no cruzar quebradas ni tramos con agua."
     },
     {
       "id": "quevedo",
       "riesgo": "alto",
       "nombre": "Guayaquil – Quevedo – Santo Domingo",
       "clientes": "AQ1",
-      "situacion": "SNGR (11 dic): 14 ríos desbordados (10 en Guayas, 2 en Los Ríos: Daule, Pula, Salitre, Vinces, Baba) y 6 cuerpos de agua en aumento en Los Ríos. Babahoyo–Jujan con agua en la calzada: buses por el paso lateral de Jujan. Alóag–Santo Domingo cerrada (km 82-83). INAMHI esta noche: lluvia moderada en todo Los Ríos y Pedro Carbo; leve en Daule, Santa Lucía, Palestina, Balzar, El Empalme y Santo Domingo.",
-      "recomendacion": "Salir y circular con precaución; reducir la velocidad entre Daule, Santa Lucía, Palestina, Balzar, El Empalme, Quevedo y Santo Domingo; evitar Salitre, las riberas del Daule y Babahoyo–Jujan con vehículos livianos; no usar Alóag–Santo Domingo y no cruzar tramos con agua."
+      "situacion": "SNGR (sábado 12): 14 ríos desbordados, sobre todo en Guayas y Los Ríos (Daule, Salitre, Vinces, Baba), y 9 con tendencia a subir. INAMHI hoy: moderada en Colimes, Santa Lucía, Pedro Carbo, Baba y Urdaneta; leve en Daule, Balzar, Palestina, El Empalme, Quevedo, Buena Fe y Santo Domingo. Alóag–Santo Domingo cerrada (km 82-83).",
+      "recomendacion": "Salir y circular con precaución; reducir la velocidad entre Daule, Santa Lucía, Palestina, Balzar, El Empalme, Quevedo y Santo Domingo; evitar Salitre y las riberas del Daule con vehículos livianos; no usar Alóag–Santo Domingo y no cruzar tramos con agua."
     }
   ],
   "desbordes": [
@@ -124,63 +124,63 @@
       "lon": -79.82,
       "lugar": "Ríos Salitre y Vinces (Salitre)",
       "detalle": "Varios puntos desbordados en el cantón; calles del centro inundadas (ubicación aproximada de la cabecera cantonal).",
-      "fuente": "SNGR, corte 10 dic: registros en Guayas (Colimes, Daule, Salitre, Santa Lucía, Naranjal…) y Los Ríos (Ecuador 221 y El Diario, 10 dic); SNGR 11 dic 15:01: 14 ríos desbordados, sobre todo en Guayas y Los Ríos (Primicias, 11 dic)"
+      "fuente": "SNGR (sábado 12): 14 ríos desbordados en Guayas, Los Ríos y Zamora Chinchipe (El Universo 12 dic 19:00; Vistazo 12 dic 11:16); ríos nombrados según el corte del 10 dic (Ecuador 221 y El Diario, 10 dic)"
     },
     {
       "lat": -1.86,
       "lon": -79.98,
       "lugar": "Ríos Daule y Pula (Daule)",
       "detalle": "Ríos desbordados en el cantón (ubicación de la cabecera cantonal).",
-      "fuente": "SNGR, corte 10 dic: registros en Guayas (Colimes, Daule, Salitre, Santa Lucía, Naranjal…) y Los Ríos (Ecuador 221 y El Diario, 10 dic); SNGR 11 dic 15:01: 14 ríos desbordados, sobre todo en Guayas y Los Ríos (Primicias, 11 dic)"
+      "fuente": "SNGR (sábado 12): 14 ríos desbordados en Guayas, Los Ríos y Zamora Chinchipe (El Universo 12 dic 19:00; Vistazo 12 dic 11:16); ríos nombrados según el corte del 10 dic (Ecuador 221 y El Diario, 10 dic)"
     },
     {
       "lat": -1.71,
       "lon": -80.0,
       "lugar": "Río Daule en Santa Lucía (Santa Lucía)",
       "detalle": "Río Daule desbordado aguas arriba (ubicación aproximada de la cabecera cantonal).",
-      "fuente": "SNGR, corte 10 dic: registros en Guayas (Colimes, Daule, Salitre, Santa Lucía, Naranjal…) y Los Ríos (Ecuador 221 y El Diario, 10 dic); SNGR 11 dic 15:01: 14 ríos desbordados, sobre todo en Guayas y Los Ríos (Primicias, 11 dic)"
+      "fuente": "SNGR (sábado 12): 14 ríos desbordados en Guayas, Los Ríos y Zamora Chinchipe (El Universo 12 dic 19:00; Vistazo 12 dic 11:16); ríos nombrados según el corte del 10 dic (Ecuador 221 y El Diario, 10 dic)"
     },
     {
       "lat": -1.545,
       "lon": -80.01,
       "lugar": "Río Daule en Colimes (Colimes)",
       "detalle": "Río Daule desbordado; tormenta anoche en Colimes (ubicación aproximada de la cabecera cantonal).",
-      "fuente": "SNGR, corte 10 dic: registros en Guayas (Colimes, Daule, Salitre, Santa Lucía, Naranjal…) y Los Ríos (Ecuador 221 y El Diario, 10 dic); SNGR 11 dic 15:01: 14 ríos desbordados, sobre todo en Guayas y Los Ríos (Primicias, 11 dic)"
+      "fuente": "SNGR (sábado 12): 14 ríos desbordados en Guayas, Los Ríos y Zamora Chinchipe (El Universo 12 dic 19:00; Vistazo 12 dic 11:16); ríos nombrados según el corte del 10 dic (Ecuador 221 y El Diario, 10 dic)"
     },
     {
       "lat": -1.85,
       "lon": -79.6,
       "lugar": "Río Caracol, Pimocha (Babahoyo)",
       "detalle": "Uno de los 5 puntos desbordados en Los Ríos (ubicación aproximada).",
-      "fuente": "SNGR, corte 10 dic: registros en Guayas (Colimes, Daule, Salitre, Santa Lucía, Naranjal…) y Los Ríos (Ecuador 221 y El Diario, 10 dic); SNGR 11 dic 15:01: 14 ríos desbordados, sobre todo en Guayas y Los Ríos (Primicias, 11 dic)"
+      "fuente": "SNGR (sábado 12): 14 ríos desbordados en Guayas, Los Ríos y Zamora Chinchipe (El Universo 12 dic 19:00; Vistazo 12 dic 11:16); ríos nombrados según el corte del 10 dic (Ecuador 221 y El Diario, 10 dic)"
     },
     {
       "lat": -0.95,
       "lon": -79.48,
       "lugar": "Río Baba (Buena Fe)",
       "detalle": "Río desbordado (ubicación aproximada de la cabecera cantonal).",
-      "fuente": "SNGR, corte 10 dic: registros en Guayas (Colimes, Daule, Salitre, Santa Lucía, Naranjal…) y Los Ríos (Ecuador 221 y El Diario, 10 dic); SNGR 11 dic 15:01: 14 ríos desbordados, sobre todo en Guayas y Los Ríos (Primicias, 11 dic)"
+      "fuente": "SNGR (sábado 12): 14 ríos desbordados en Guayas, Los Ríos y Zamora Chinchipe (El Universo 12 dic 19:00; Vistazo 12 dic 11:16); ríos nombrados según el corte del 10 dic (Ecuador 221 y El Diario, 10 dic)"
     },
     {
       "lat": -0.95,
       "lon": -79.35,
       "lugar": "Río Baba (Valencia)",
       "detalle": "Río desbordado (ubicación aproximada de la cabecera cantonal).",
-      "fuente": "SNGR, corte 10 dic: registros en Guayas (Colimes, Daule, Salitre, Santa Lucía, Naranjal…) y Los Ríos (Ecuador 221 y El Diario, 10 dic); SNGR 11 dic 15:01: 14 ríos desbordados, sobre todo en Guayas y Los Ríos (Primicias, 11 dic)"
+      "fuente": "SNGR (sábado 12): 14 ríos desbordados en Guayas, Los Ríos y Zamora Chinchipe (El Universo 12 dic 19:00; Vistazo 12 dic 11:16); ríos nombrados según el corte del 10 dic (Ecuador 221 y El Diario, 10 dic)"
     },
     {
       "lat": -1.18,
       "lon": -79.5,
       "lugar": "Río Mocache (Mocache)",
       "detalle": "Uno de los 5 puntos desbordados en Los Ríos (ubicación aproximada de la cabecera cantonal).",
-      "fuente": "SNGR, corte 10 dic: registros en Guayas (Colimes, Daule, Salitre, Santa Lucía, Naranjal…) y Los Ríos (Ecuador 221 y El Diario, 10 dic); SNGR 11 dic 15:01: 14 ríos desbordados, sobre todo en Guayas y Los Ríos (Primicias, 11 dic)"
+      "fuente": "SNGR (sábado 12): 14 ríos desbordados en Guayas, Los Ríos y Zamora Chinchipe (El Universo 12 dic 19:00; Vistazo 12 dic 11:16); ríos nombrados según el corte del 10 dic (Ecuador 221 y El Diario, 10 dic)"
     },
     {
       "lat": -1.43,
       "lon": -79.75,
       "lugar": "Río La Reveza (Palenque)",
       "detalle": "Uno de los 5 puntos desbordados en Los Ríos (ubicación aproximada de la cabecera cantonal).",
-      "fuente": "SNGR, corte 10 dic: registros en Guayas (Colimes, Daule, Salitre, Santa Lucía, Naranjal…) y Los Ríos (Ecuador 221 y El Diario, 10 dic); SNGR 11 dic 15:01: 14 ríos desbordados, sobre todo en Guayas y Los Ríos (Primicias, 11 dic)"
+      "fuente": "SNGR (sábado 12): 14 ríos desbordados en Guayas, Los Ríos y Zamora Chinchipe (El Universo 12 dic 19:00; Vistazo 12 dic 11:16); ríos nombrados según el corte del 10 dic (Ecuador 221 y El Diario, 10 dic)"
     }
   ],
   "inundaciones": [
@@ -188,15 +188,15 @@
       "lat": -2.1355,
       "lon": -79.863,
       "lugar": "Entre Ríos, La Puntilla (Samborondón)",
-      "detalle": "Sin calles anegadas reportadas del 9 al 12 dic; esta noche marea alta (pleamar 21:29, 4,28 m) y lluvia leve prevista. Último reporte con agua: la SNGR ubicó el desborde del río Daule en la ciudadela (corte 30 nov 23:00) (ubicación aproximada).",
-      "fuente": "Búsqueda en medios 12 dic 18:00 sin reportes; INAMHI (El Universo, 11 dic 20:49); último reporte conocido: SNGR, corte 30 nov 23:00 (Teleamazonas, 1 dic)"
+      "detalle": "Sin calles anegadas reportadas del 9 al 13 dic; esta noche marea alta (pleamar 22:01, 4,24 m). Último reporte con agua: la SNGR ubicó el desborde del río Daule en la ciudadela (corte 30 nov 23:00) (ubicación aproximada).",
+      "fuente": "Búsqueda en medios 13 dic 06:30 sin reportes; INAMHI (El Universo, 12 dic 20:30); último reporte conocido: SNGR, corte 30 nov 23:00 (Teleamazonas, 1 dic)"
     },
     {
       "lat": -2.165,
       "lon": -79.828,
       "lugar": "El Recreo (Durán)",
-      "detalle": "Sin calles anegadas reportadas en Durán del 9 al 12 dic (solo lluvias leves el 11 dic). Último reporte con calles anegadas en El Recreo: segunda etapa bajo el agua (13 nov); contraflujo en el alcantarillado por la crecida del Guayas (5 dic) (ubicación aproximada).",
-      "fuente": "Búsqueda en medios 12 dic 18:00 sin reportes; Primicias, 11 dic (lluvias leves); Metro Ecuador, 5 dic; último con calles: Radiocentro, 13 nov"
+      "detalle": "Sin calles anegadas reportadas en Durán del 9 al 13 dic. Último reporte con calles anegadas en El Recreo: segunda etapa bajo el agua (13 nov); contraflujo en el alcantarillado por la crecida del Guayas (5 dic) (ubicación aproximada).",
+      "fuente": "Búsqueda en medios 13 dic 06:30 sin reportes; Metro Ecuador, 5 dic; último con calles: Radiocentro, 13 nov"
     }
   ],
   "vias": [
@@ -204,43 +204,8 @@
       "lat": -1.72,
       "lon": -80.77,
       "lugar": "Ruta del Spondylus, Ayampe–La Rinconada y Cinco Cerros (Santa Elena)",
-      "detalle": "Cerrada por un socavón en la calzada; deslizamientos en Ayampe y Cinco Cerros, donde el MIT monta un puente Bailey, sin fecha de reapertura. Alterna por Guayas y Jipijapa (ubicación aproximada).",
-      "fuente": "ECU 911 (Extra, 11 dic 11:43); MIT (Primicias, 11 dic 10:14)"
-    },
-    {
-      "lat": -1.5,
-      "lon": -80.78,
-      "lugar": "Puerto Cayo–Puerto López–Machalilla (Manabí)",
-      "detalle": "Deslizamientos en Río Chico y Machalilla en el corredor Puerto Cayo–Puerto López–La Rinconada (ubicación aproximada).",
-      "fuente": "MIT (Primicias, 11 dic 10:14); Red Vial Estatal 10 dic (Extra, 11 dic)"
-    },
-    {
-      "lat": -0.52,
-      "lon": -80.44,
-      "lugar": "Canoa–San Vicente (San Vicente)",
-      "detalle": "Paso parcial (ubicación aproximada).",
-      "fuente": "ECU 911/MIT (Extra, 11 dic 11:43)"
-    },
-    {
-      "lat": -0.79,
-      "lon": -80.3,
-      "lugar": "Tosagua–Bahía (Tosagua)",
-      "detalle": "Paso parcial (ubicación aproximada).",
-      "fuente": "ECU 911/MIT (Extra, 11 dic 11:43)"
-    },
-    {
-      "lat": -0.93,
-      "lon": -80.35,
-      "lugar": "Rocafuerte–Tosagua (Rocafuerte)",
-      "detalle": "Paso parcial (ubicación aproximada).",
-      "fuente": "ECU 911/MIT (Extra, 11 dic 11:43)"
-    },
-    {
-      "lat": -1.85,
-      "lon": -79.56,
-      "lugar": "Babahoyo–Jujan, E25 (Babahoyo)",
-      "detalle": "Agua sobre la calzada: restricción para vehículos livianos; buses e interprovinciales desviados por el paso lateral de Jujan (ubicación aproximada).",
-      "fuente": "ECU 911, boletín del 10 dic (Extra, 11 dic 11:43)"
+      "detalle": "Cerrada por el colapso de la calzada en Cinco Cerros, cerca de Ayampe; el MIT instala un puente Bailey (unos 10 días desde el 11 dic) y prevé reabrir antes de Navidad. Trabajos también en un socavón en Ayangue. Alterna por Guayas y Jipijapa (ubicación aproximada).",
+      "fuente": "MIT (Extra, 11 dic 14:36; Vistazo y El Comercio, 10-11 dic); ECU 911 (Extra, 11 dic 11:43)"
     },
     {
       "lat": -0.32,
@@ -250,5 +215,5 @@
       "fuente": "ECU 911/MIT (Extra y Primicias, 11 dic)"
     }
   ],
-  "fuentes": "INAMHI (noche 12–13 dic: El Universo 12 dic 14:00, Primicias 12 dic 13:24), SNGR (11 dic: Vistazo 12 dic 11:16, La República 12 dic), ECU 911/MIT (vías: Extra 11 dic 11:43, Primicias 11 dic), INOCAR (pleamares 12–14 dic: El Universo 11 dic 21:34, Vistazo 12 dic; mar agitado: Primicias 12 dic)"
+  "fuentes": "INAMHI (domingo 13: El Universo 12 dic 20:30, Teleamazonas 12 dic 22:19; noche 12-13: Extra 12 dic 14:50, El Diario 12 dic), SNGR (12 dic: El Universo 19:00, Teleamazonas 19:08, Primicias 16:40, Vistazo 11:16), MIT/ECU 911 (vías: Extra 11 dic), INOCAR (pleamares 13-14 dic: El Universo 11 dic 21:34, Vistazo 12 dic)"
 }
