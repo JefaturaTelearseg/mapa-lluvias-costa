@@ -1,33 +1,29 @@
 {
-  "actualizado": "2026-12-17T06:07:00-05:00",
-  "actualizado_texto": "jueves 17 dic 2026, 06:07",
+  "actualizado": "2026-12-17T18:20:00-05:00",
+  "actualizado_texto": "jueves 17 dic 2026, 18:20",
   "alertas": [
     {
-      "tipo": "aviso",
-      "texto": "INAMHI: hoy jueves (07:00 a 19:00) lluvia fuerte en Guayaquil y moderada en Durán y Samborondón (alerta vigente hasta el sábado 19, 18:00)."
+      "tipo": "inundacion",
+      "texto": "17 dic: lluvias intermitentes en Guayaquil; Segura EP reportó acumulación en Juan Tanca Marengo y Guillermo Cubillo, Mapasingue (Enrique Ortega Moreira, Limoncocha), la Perimetral (Guamote) y Miraflores (calle Ilanes)."
     },
     {
-      "tipo": "inundacion",
-      "texto": "16 dic: Segura EP llegó a 69 puntos con agua en Guayaquil (Los Ceibos, Urdesa, centro, Mucho Lote 2, Guasmo, Fertisa, Flor de Bastión). Sin reportes nuevos de la noche al cierre (17 dic, 06:00)."
+      "tipo": "aviso",
+      "texto": "Samborondón: calzada mojada en el km 3 de la av. Samborondón, sin anegaciones. Durán: sin calles anegadas reportadas. Si llueve, precaución en La Puntilla (Entre Ríos, Los Arcos), Ciudad Celeste, El Recreo y Primavera."
+    },
+    {
+      "tipo": "aviso",
+      "texto": "INAMHI: esta noche y madrugada del viernes 18 la lluvia fuerte se concentra fuera de la ciudad (Naranjal, Balao, Tenguel, Puná, Milagro). Alerta por lluvias vigente hasta el sábado 19."
     },
     {
       "tipo": "marea",
-      "texto": "Pleamar hoy a las 12:27 (3,79 m) en Guayaquil-río. Sin aguaje (próximo: 23 al 26 dic)."
-    },
-    {
-      "tipo": "aviso",
-      "texto": "Samborondón y Durán: sin calles anegadas reportadas tras las lluvias del 16 dic. Si llueve, precaución en La Puntilla (Entre Ríos, Los Arcos, av. Samborondón), Ciudad Celeste, El Recreo y Primavera."
+      "texto": "Sin aguaje (próximo: 23 al 26 dic). Próximas pleamares en Guayaquil-río: ~00:45 y ~13:20 del viernes 18 (estimadas)."
     }
   ],
   "marea": {
     "titulo": "Sin aguaje · pleamar hoy 12:27 (3,79 m)",
     "altura": "3,79 m",
-    "texto": "Sin aguaje (próximo: 23 al 26 dic). INOCAR: pleamar hoy jueves a las 12:27 (3,79 m) en Guayaquil-río; el periodo de pleamares altas termina hoy. El INAMHI prevé lluvia fuerte hoy (07:00 a 19:00) en Guayaquil y moderada en Durán y Samborondón: precaución en zonas bajas y esteros si llueve cerca del mediodía.",
+    "texto": "Sin aguaje (próximo: 23 al 26 dic). INOCAR: la pleamar de hoy jueves fue a las 12:27 (3,79 m) en Guayaquil-río; las próximas, cerca de las 00:45 y 13:20 del viernes 18 (estimadas). Esta noche el INAMHI prevé lluvia fuerte en Naranjal, Balao, Tenguel y Puná: precaución en esteros y zonas bajas si coincide con la pleamar.",
     "horas": [
-      {
-        "dia": "Jue 17",
-        "hora": "12:27 (3,79 m)"
-      },
       {
         "dia": "Vie 18",
         "hora": "~00:45 y ~13:20 (estimadas)"
@@ -35,11 +31,55 @@
       {
         "dia": "Sáb 19",
         "hora": "~01:30 y ~14:10 (estimadas)"
+      },
+      {
+        "dia": "Dom 20",
+        "hora": "~02:15 y ~14:55 (estimadas)"
       }
     ],
-    "nota": "Pleamar del 17 dic: INOCAR (El Diario 15 dic 08:04; La República 16 dic); 18 y 19 dic estimados (~). Oleaje: INOCAR, mar agitado hasta el 17 dic, olas de hasta 1,50 m en Santa Elena y Guayas (La República 16 dic). El nivel observado puede ser mayor por lluvia y caudal del río. Evitar zonas bajas y esteros unas 2 h antes y después de la pleamar."
+    "nota": "Pleamar del 17 dic: INOCAR (Primicias 17 dic 12:16; El Diario 15 dic). 18 al 20 dic estimados (~). El nivel observado puede ser mayor por lluvia y caudal del río. Evitar zonas bajas y esteros unas 2 h antes y después de la pleamar."
   },
   "puntos": [
+    {
+      "lat": -2.143,
+      "lon": -79.903,
+      "lugar": "Av. Juan Tanca Marengo y Guillermo Cubillo",
+      "canton": "Guayaquil",
+      "nivel": "acumulacion",
+      "detalle": "Acumulación de agua; la lluvia también llegó al tramo del Registro Civil Municipal (ubicación aproximada).",
+      "fuente": "Segura EP (Primicias, 17 dic 12:16; El Universo, 17 dic 13:01)",
+      "fecha": "17 dic, mañana"
+    },
+    {
+      "lat": -2.152,
+      "lon": -79.92,
+      "lugar": "Dr. Enrique Ortega Moreira y segundo pasaje 32 NO (Mapasingue)",
+      "canton": "Guayaquil",
+      "nivel": "acumulacion",
+      "detalle": "Acumulación de agua; Emapag desplegó unidades (ubicación aproximada).",
+      "fuente": "Segura EP (Primicias, 17 dic 12:16; El Universo, 17 dic 13:01)",
+      "fecha": "17 dic, mañana"
+    },
+    {
+      "lat": -2.151,
+      "lon": -79.924,
+      "lugar": "Limoncocha y primer callejón 26 NO (Mapasingue)",
+      "canton": "Guayaquil",
+      "nivel": "acumulacion",
+      "detalle": "Acumulación de agua (ubicación aproximada).",
+      "fuente": "Segura EP (Primicias, 17 dic 12:16)",
+      "fecha": "17 dic, mañana"
+    },
+    {
+      "lat": -2.172,
+      "lon": -79.912,
+      "lugar": "Calle Ilanes, frente a la Universidad Casa Grande (Miraflores)",
+      "canton": "Guayaquil",
+      "nivel": "acumulacion",
+      "detalle": "Acumulación de agua (ubicación aproximada).",
+      "fuente": "Segura EP (Primicias, 17 dic 12:16)",
+      "fecha": "17 dic, mañana"
+    },
     {
       "lat": -2.168,
       "lon": -79.942,
@@ -429,8 +469,8 @@
       "lon": -79.828,
       "lugar": "El Recreo, etapas 1 a 4",
       "canton": "Durán",
-      "detalle": "Se inunda con frecuencia. 16 y 17 dic: sin anegaciones reportadas en Durán tras la tormenta del 16; lluvia moderada prevista hoy. 5 dic: contraflujo en el alcantarillado por la crecida del Guayas. Último reporte con calles: segunda etapa bajo el agua (13 nov); antes, agua sobre las aceras en las etapas 1 a 4 (19 oct).",
-      "fuente": "Búsqueda en medios 17 dic 06:00 sin reportes; Metro Ecuador, 5 dic; Radiocentro, 13 nov; Expreso y El Universo, 19 oct"
+      "detalle": "Se inunda con frecuencia. 16 y 17 dic: sin anegaciones reportadas en Durán. 5 dic: contraflujo en el alcantarillado por la crecida del Guayas. Último reporte con calles: segunda etapa bajo el agua (13 nov); antes, agua sobre las aceras en las etapas 1 a 4 (19 oct).",
+      "fuente": "Búsqueda en medios 17 dic 18:00 sin reportes; Metro Ecuador, 5 dic; Radiocentro, 13 nov; Expreso y El Universo, 19 oct"
     },
     {
       "lat": -2.178,
@@ -473,5 +513,5 @@
       "fuente": "El Universo, 9 nov"
     }
   ],
-  "fuentes": "Segura EP, ATM y ECU 911 (Metro Ecuador 16 dic 14:24; El Universo 16 dic 10:41 y 13:01; Extra 16 dic 08:21, 08:49, 08:56 y 17:15; Primicias 16 dic 06:43), INAMHI (pronóstico del 17 dic: Extra 16 dic 19:50; El Universo 16 dic 22:57), INOCAR (pleamares: El Diario 15 dic 08:04), búsqueda en medios sin reportes nuevos en Guayaquil, Durán y Samborondón (17 dic, 06:00)"
+  "fuentes": "Segura EP y Centro de Monitoreo de Samborondón (Primicias 17 dic 12:16; El Universo 17 dic 13:01), Segura EP, ATM y ECU 911 del 16 dic (Metro Ecuador 16 dic 14:24; El Universo 16 dic 10:41 y 13:01; Extra 16 dic 08:21, 08:49 y 08:56; Primicias 16 dic 06:43), INAMHI (El Diario 17 dic 17:11; Teleamazonas 17 dic 16:42), INOCAR (Primicias 17 dic), búsqueda sin reportes nuevos en Durán (17 dic, 18:00)"
 }
