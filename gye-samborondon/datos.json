@@ -1,33 +1,29 @@
 {
-  "actualizado": "2026-12-16T18:20:00-05:00",
-  "actualizado_texto": "miércoles 16 dic 2026, 18:20",
+  "actualizado": "2026-12-17T06:07:00-05:00",
+  "actualizado_texto": "jueves 17 dic 2026, 06:07",
   "alertas": [
     {
-      "tipo": "inundacion",
-      "texto": "Tormenta de esta mañana: agua en al menos 61 puntos de Guayaquil (Segura EP, ECU 911). Av. del Bombero (Los Ceibos) con tránsito restringido desde las 07:00; a las 13:00 seguía el agua en las av. Quito y Machala."
+      "tipo": "aviso",
+      "texto": "INAMHI: hoy jueves (07:00 a 19:00) lluvia fuerte en Guayaquil y moderada en Durán y Samborondón (alerta vigente hasta el sábado 19, 18:00)."
     },
     {
-      "tipo": "aviso",
-      "texto": "INAMHI: lluvia fuerte esta noche (19:00 a 07:00) en Guayaquil, Durán y Samborondón (advertencia n.° 93, hasta el sábado 19)."
+      "tipo": "inundacion",
+      "texto": "16 dic: Segura EP llegó a 69 puntos con agua en Guayaquil (Los Ceibos, Urdesa, centro, Mucho Lote 2, Guasmo, Fertisa, Flor de Bastión). Sin reportes nuevos de la noche al cierre (17 dic, 06:00)."
     },
     {
       "tipo": "marea",
-      "texto": "Pleamar alta esta noche a las 23:57 (4,19 m) en Guayaquil-río, coincidiendo con la lluvia prevista; mañana jueves 12:27 (3,79 m). Sin aguaje (próximo: 23 al 26 dic)."
+      "texto": "Pleamar hoy a las 12:27 (3,79 m) en Guayaquil-río. Sin aguaje (próximo: 23 al 26 dic)."
     },
     {
       "tipo": "aviso",
-      "texto": "Samborondón y Durán: sin calles anegadas reportadas hoy. Si llueve cerca de la pleamar, precaución en La Puntilla (Entre Ríos, Los Arcos, av. Samborondón), Ciudad Celeste, El Recreo y Primavera."
+      "texto": "Samborondón y Durán: sin calles anegadas reportadas tras las lluvias del 16 dic. Si llueve, precaución en La Puntilla (Entre Ríos, Los Arcos, av. Samborondón), Ciudad Celeste, El Recreo y Primavera."
     }
   ],
   "marea": {
-    "titulo": "Sin aguaje · pleamar hoy 23:57 (4,19 m)",
-    "altura": "4,19 m",
-    "texto": "Sin aguaje (próximo: 23 al 26 dic), pero el INOCAR advierte pleamares altas hasta el 17 dic en Guayaquil-río: esta noche a las 23:57 (4,19 m) y mañana jueves a las 12:27 (3,79 m). El INAMHI prevé lluvia fuerte esta noche (19:00 a 07:00) en Guayaquil, Durán y Samborondón: alto riesgo de anegación en zonas bajas y esteros si la lluvia coincide con la pleamar.",
+    "titulo": "Sin aguaje · pleamar hoy 12:27 (3,79 m)",
+    "altura": "3,79 m",
+    "texto": "Sin aguaje (próximo: 23 al 26 dic). INOCAR: pleamar hoy jueves a las 12:27 (3,79 m) en Guayaquil-río; el periodo de pleamares altas termina hoy. El INAMHI prevé lluvia fuerte hoy (07:00 a 19:00) en Guayaquil y moderada en Durán y Samborondón: precaución en zonas bajas y esteros si llueve cerca del mediodía.",
     "horas": [
-      {
-        "dia": "Mié 16",
-        "hora": "23:57 (4,19 m)"
-      },
       {
         "dia": "Jue 17",
         "hora": "12:27 (3,79 m)"
@@ -35,9 +31,13 @@
       {
         "dia": "Vie 18",
         "hora": "~00:45 y ~13:20 (estimadas)"
+      },
+      {
+        "dia": "Sáb 19",
+        "hora": "~01:30 y ~14:10 (estimadas)"
       }
     ],
-    "nota": "Pleamares del 16 y 17 dic: INOCAR (El Diario 15 dic 08:04; La República 16 dic); 18 dic estimado (~). Oleaje: INOCAR, mar agitado hasta el 17 dic, olas de hasta 1,50 m en Santa Elena y Guayas (La República 16 dic). El nivel observado puede ser mayor por lluvia y caudal del río. Evitar zonas bajas y esteros unas 2 h antes y después de la pleamar."
+    "nota": "Pleamar del 17 dic: INOCAR (El Diario 15 dic 08:04; La República 16 dic); 18 y 19 dic estimados (~). Oleaje: INOCAR, mar agitado hasta el 17 dic, olas de hasta 1,50 m en Santa Elena y Guayas (La República 16 dic). El nivel observado puede ser mayor por lluvia y caudal del río. Evitar zonas bajas y esteros unas 2 h antes y después de la pleamar."
   },
   "puntos": [
     {
@@ -259,6 +259,96 @@
       "detalle": "Acumulación de agua.",
       "fuente": "ECU 911 (El Universo, 16 dic 10:41)",
       "fecha": "16 dic, mañana"
+    },
+    {
+      "lat": -2.24,
+      "lon": -79.885,
+      "lugar": "Fertisa, coop. Brisas del Salado",
+      "canton": "Guayaquil",
+      "nivel": "acumulacion",
+      "detalle": "Acumulación de agua (actualización de Segura EP de las 13:40).",
+      "fuente": "Segura EP (Metro Ecuador, 16 dic 14:24)",
+      "fecha": "16 dic, mediodía"
+    },
+    {
+      "lat": -2.197,
+      "lon": -79.893,
+      "lugar": "Av. del Ejército y Capitán Nájera (centro)",
+      "canton": "Guayaquil",
+      "nivel": "acumulacion",
+      "detalle": "Acumulación de agua (actualización de Segura EP de las 13:40).",
+      "fuente": "Segura EP (Metro Ecuador, 16 dic 14:24)",
+      "fecha": "16 dic, mediodía"
+    },
+    {
+      "lat": -2.199,
+      "lon": -79.888,
+      "lugar": "Cuenca y Tungurahua",
+      "canton": "Guayaquil",
+      "nivel": "acumulacion",
+      "detalle": "Acumulación de agua (actualización de Segura EP de las 13:40).",
+      "fuente": "Segura EP (Metro Ecuador, 16 dic 14:24)",
+      "fecha": "16 dic, mediodía"
+    },
+    {
+      "lat": -2.105,
+      "lon": -79.915,
+      "lugar": "Mucho Lote 2, autopista Narcisa de Jesús",
+      "canton": "Guayaquil",
+      "nivel": "acumulacion",
+      "detalle": "Acumulación de agua (actualización de Segura EP de las 13:40).",
+      "fuente": "Segura EP (Metro Ecuador, 16 dic 14:24)",
+      "fecha": "16 dic, mediodía"
+    },
+    {
+      "lat": -2.198,
+      "lon": -79.885,
+      "lugar": "Los Ríos y Cuenca (centro)",
+      "canton": "Guayaquil",
+      "nivel": "acumulacion",
+      "detalle": "Acumulación de agua (actualización de Segura EP de las 13:40).",
+      "fuente": "Segura EP (Metro Ecuador, 16 dic 14:24)",
+      "fecha": "16 dic, mediodía"
+    },
+    {
+      "lat": -2.188,
+      "lon": -79.888,
+      "lugar": "Av. Quito y Letamendi (centro)",
+      "canton": "Guayaquil",
+      "nivel": "acumulacion",
+      "detalle": "Acumulación de agua (actualización de Segura EP de las 13:40).",
+      "fuente": "Segura EP (Metro Ecuador, 16 dic 14:24)",
+      "fecha": "16 dic, mediodía"
+    },
+    {
+      "lat": -2.189,
+      "lon": -79.896,
+      "lugar": "Lizardo García y Calicuchima",
+      "canton": "Guayaquil",
+      "nivel": "acumulacion",
+      "detalle": "Acumulación de agua (actualización de Segura EP de las 13:40).",
+      "fuente": "Segura EP (Metro Ecuador, 16 dic 14:24)",
+      "fecha": "16 dic, mediodía"
+    },
+    {
+      "lat": -2.187,
+      "lon": -79.893,
+      "lugar": "Antepara y Gómez Rendón",
+      "canton": "Guayaquil",
+      "nivel": "acumulacion",
+      "detalle": "Acumulación de agua (actualización de Segura EP de las 13:40).",
+      "fuente": "Segura EP (Metro Ecuador, 16 dic 14:24)",
+      "fecha": "16 dic, mediodía"
+    },
+    {
+      "lat": -2.083,
+      "lon": -79.96,
+      "lugar": "Flor de Bastión, bloque 5",
+      "canton": "Guayaquil",
+      "nivel": "alto",
+      "detalle": "Reportada como sector inundado.",
+      "fuente": "Segura EP (Metro Ecuador, 16 dic 14:24)",
+      "fecha": "16 dic, mediodía"
     }
   ],
   "recurrentes": [
@@ -339,8 +429,8 @@
       "lon": -79.828,
       "lugar": "El Recreo, etapas 1 a 4",
       "canton": "Durán",
-      "detalle": "Se inunda con frecuencia. 16 dic: sin anegaciones reportadas en Durán tras la tormenta de la mañana; lluvia fuerte prevista esta noche. 5 dic: contraflujo en el alcantarillado por la crecida del Guayas. Último reporte con calles: segunda etapa bajo el agua (13 nov); antes, agua sobre las aceras en las etapas 1 a 4 (19 oct).",
-      "fuente": "Búsqueda en medios 16 dic 18:00 sin reportes; Metro Ecuador, 5 dic; Radiocentro, 13 nov; Expreso y El Universo, 19 oct"
+      "detalle": "Se inunda con frecuencia. 16 y 17 dic: sin anegaciones reportadas en Durán tras la tormenta del 16; lluvia moderada prevista hoy. 5 dic: contraflujo en el alcantarillado por la crecida del Guayas. Último reporte con calles: segunda etapa bajo el agua (13 nov); antes, agua sobre las aceras en las etapas 1 a 4 (19 oct).",
+      "fuente": "Búsqueda en medios 17 dic 06:00 sin reportes; Metro Ecuador, 5 dic; Radiocentro, 13 nov; Expreso y El Universo, 19 oct"
     },
     {
       "lat": -2.178,
@@ -383,5 +473,5 @@
       "fuente": "El Universo, 9 nov"
     }
   ],
-  "fuentes": "Segura EP, ATM y ECU 911 (El Universo 16 dic 10:41 y 13:01; Extra 16 dic 08:21, 08:49 y 08:56; Primicias 16 dic 06:43), INAMHI (pronóstico de la noche: El Comercio 16 dic 14:54), INOCAR (pleamares: El Diario 15 dic 08:04), búsqueda en medios sin reportes en Durán y Samborondón (16 dic, 18:00)"
+  "fuentes": "Segura EP, ATM y ECU 911 (Metro Ecuador 16 dic 14:24; El Universo 16 dic 10:41 y 13:01; Extra 16 dic 08:21, 08:49, 08:56 y 17:15; Primicias 16 dic 06:43), INAMHI (pronóstico del 17 dic: Extra 16 dic 19:50; El Universo 16 dic 22:57), INOCAR (pleamares: El Diario 15 dic 08:04), búsqueda en medios sin reportes nuevos en Guayaquil, Durán y Samborondón (17 dic, 06:00)"
 }
