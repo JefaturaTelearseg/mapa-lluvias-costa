@@ -1,28 +1,32 @@
 {
-  "actualizado": "2026-12-17T18:20:00-05:00",
-  "actualizado_texto": "jueves 17 dic 2026, 18:20",
+  "actualizado": "2026-12-18T06:40:00-05:00",
+  "actualizado_texto": "viernes 18 dic 2026, 06:40",
   "alertas": [
     {
+      "tipo": "aviso",
+      "texto": "Noche del 17 dic: llovizna en el norte, centro y sur de Guayaquil con calzada mojada (Eloy Alfaro, Cuenca, Narcisa de Jesús, Perimetral, Pedro Menéndez Gilbert), sin anegaciones reportadas."
+    },
+    {
       "tipo": "inundacion",
-      "texto": "17 dic: lluvias intermitentes en Guayaquil; Segura EP reportó acumulación en Juan Tanca Marengo y Guillermo Cubillo, Mapasingue (Enrique Ortega Moreira, Limoncocha), la Perimetral (Guamote) y Miraflores (calle Ilanes)."
+      "texto": "17 dic en la mañana: Segura EP reportó acumulación en Juan Tanca Marengo y Guillermo Cubillo, Mapasingue (Enrique Ortega Moreira, Limoncocha) y Miraflores (calle Ilanes)."
     },
     {
       "tipo": "aviso",
-      "texto": "Samborondón: calzada mojada en el km 3 de la av. Samborondón, sin anegaciones. Durán: sin calles anegadas reportadas. Si llueve, precaución en La Puntilla (Entre Ríos, Los Arcos), Ciudad Celeste, El Recreo y Primavera."
+      "texto": "Samborondón y Durán: sin calles anegadas reportadas. Si llueve, precaución en La Puntilla (Entre Ríos, Los Arcos), Ciudad Celeste, El Recreo y Primavera."
     },
     {
       "tipo": "aviso",
-      "texto": "INAMHI: esta noche y madrugada del viernes 18 la lluvia fuerte se concentra fuera de la ciudad (Naranjal, Balao, Tenguel, Puná, Milagro). Alerta por lluvias vigente hasta el sábado 19."
+      "texto": "INAMHI: lluvia moderada hoy viernes 18 de 07:00 a 19:00 en Guayaquil, Samborondón y Durán; fuerte en Puná y Tenguel. Alerta por lluvias vigente hasta el sábado 19."
     },
     {
       "tipo": "marea",
-      "texto": "Sin aguaje (próximo: 23 al 26 dic). Próximas pleamares en Guayaquil-río: ~00:45 y ~13:20 del viernes 18 (estimadas)."
+      "texto": "Sin aguaje (próximo: 23 al 26 dic). Pleamar de hoy en Guayaquil-río cerca de las 13:20 (estimada)."
     }
   ],
   "marea": {
-    "titulo": "Sin aguaje · pleamar hoy 12:27 (3,79 m)",
-    "altura": "3,79 m",
-    "texto": "Sin aguaje (próximo: 23 al 26 dic). INOCAR: la pleamar de hoy jueves fue a las 12:27 (3,79 m) en Guayaquil-río; las próximas, cerca de las 00:45 y 13:20 del viernes 18 (estimadas). Esta noche el INAMHI prevé lluvia fuerte en Naranjal, Balao, Tenguel y Puná: precaución en esteros y zonas bajas si coincide con la pleamar.",
+    "titulo": "Sin aguaje · pleamar hoy ~13:20 (~3,7 m, estimada)",
+    "altura": "~3,7 m",
+    "texto": "Sin aguaje (próximo: 23 al 26 dic, de máxima intensidad). Pleamares de hoy viernes en Guayaquil-río cerca de las 00:45 y 13:20 (estimadas; no se encontró la tabla de INOCAR para hoy). El INAMHI prevé lluvia fuerte de 07:00 a 19:00 en Naranjal, Balao, Tenguel, Puná y El Guabo: precaución en esteros y zonas bajas si coincide con la pleamar.",
     "horas": [
       {
         "dia": "Vie 18",
@@ -37,7 +41,7 @@
         "hora": "~02:15 y ~14:55 (estimadas)"
       }
     ],
-    "nota": "Pleamar del 17 dic: INOCAR (Primicias 17 dic 12:16; El Diario 15 dic). 18 al 20 dic estimados (~). El nivel observado puede ser mayor por lluvia y caudal del río. Evitar zonas bajas y esteros unas 2 h antes y después de la pleamar."
+    "nota": "Horas y altura del 18 al 20 dic estimadas (~) a partir de la pleamar INOCAR del 17 dic (12:27, 3,79 m; Primicias 17 dic). Próximo aguaje 23–26 dic (INOCAR, Extra 8 dic). El nivel observado puede ser mayor por lluvia y caudal del río. Evitar zonas bajas y esteros unas 2 h antes y después de la pleamar."
   },
   "puntos": [
     {
@@ -79,316 +83,6 @@
       "detalle": "Acumulación de agua (ubicación aproximada).",
       "fuente": "Segura EP (Primicias, 17 dic 12:16)",
       "fecha": "17 dic, mañana"
-    },
-    {
-      "lat": -2.168,
-      "lon": -79.942,
-      "lugar": "Av. del Bombero y Av. Leopoldo Carrera (Los Ceibos)",
-      "canton": "Guayaquil",
-      "nivel": "alto",
-      "detalle": "Tránsito restringido desde las 07:00; Emapag e Interagua desfogaban el agua con maquinaria; la lluvia se intensificó otra vez a las 11:50.",
-      "fuente": "El Universo 16 dic 13:01; Extra 16 dic 08:21",
-      "fecha": "16 dic, mañana y mediodía"
-    },
-    {
-      "lat": -2.17,
-      "lon": -79.913,
-      "lugar": "Av. Víctor Emilio Estrada, de Las Monjas a Miraflores (Urdesa)",
-      "canton": "Guayaquil",
-      "nivel": "alto",
-      "detalle": "Agua a la mitad de las llantas en las intersecciones, sobre todo para carros bajos; tránsito lento.",
-      "fuente": "Segura EP (Extra, 16 dic 08:56)",
-      "fecha": "16 dic, mañana"
-    },
-    {
-      "lat": -2.171,
-      "lon": -79.905,
-      "lugar": "Av. Víctor Emilio Estrada y Av. Otto Arosemena (Urdesa)",
-      "canton": "Guayaquil",
-      "nivel": "acumulacion",
-      "detalle": "Acumulación de agua.",
-      "fuente": "ECU 911 (El Universo, 16 dic 10:41)",
-      "fecha": "16 dic, mañana"
-    },
-    {
-      "lat": -2.165,
-      "lon": -79.908,
-      "lugar": "Alfredo Pareja Diezcanseco y Jiguas (Urdesa)",
-      "canton": "Guayaquil",
-      "nivel": "acumulacion",
-      "detalle": "Acumulación de agua.",
-      "fuente": "ECU 911 (El Universo, 16 dic 10:41)",
-      "fecha": "16 dic, mañana"
-    },
-    {
-      "lat": -2.165,
-      "lon": -79.898,
-      "lugar": "Av. Kennedy, ingreso a Urdesa",
-      "canton": "Guayaquil",
-      "nivel": "acumulacion",
-      "detalle": "Acumulación de agua y congestión.",
-      "fuente": "ATM y ECU 911 (Extra, 16 dic 08:21)",
-      "fecha": "16 dic, mañana"
-    },
-    {
-      "lat": -2.177,
-      "lon": -79.889,
-      "lugar": "Exteriores del estadio Modelo Alberto Spencer",
-      "canton": "Guayaquil",
-      "nivel": "alto",
-      "detalle": "El agua cubría gran parte de la vía y llegaba a las aceras.",
-      "fuente": "Segura EP (Extra, 16 dic 08:49)",
-      "fecha": "16 dic, mañana"
-    },
-    {
-      "lat": -2.195,
-      "lon": -79.889,
-      "lugar": "Av. Quito y Av. Machala (centro)",
-      "canton": "Guayaquil",
-      "nivel": "acumulacion",
-      "detalle": "Seguían con acumulación a las 13:00, además de las intersecciones con Cuenca, Brasil y Manabí.",
-      "fuente": "El Universo, 16 dic 13:01",
-      "fecha": "16 dic, mediodía"
-    },
-    {
-      "lat": -2.19,
-      "lon": -79.893,
-      "lugar": "Av. 9 de Octubre y Lizardo García (centro)",
-      "canton": "Guayaquil",
-      "nivel": "acumulacion",
-      "detalle": "Acumulación de agua.",
-      "fuente": "ATM y ECU 911 (Extra 16 dic 08:21; El Universo 16 dic 10:41)",
-      "fecha": "16 dic, mañana"
-    },
-    {
-      "lat": -2.199,
-      "lon": -79.892,
-      "lugar": "García Moreno y Manabí (centro)",
-      "canton": "Guayaquil",
-      "nivel": "acumulacion",
-      "detalle": "Acumulación de agua.",
-      "fuente": "ECU 911 (El Universo, 16 dic 10:41)",
-      "fecha": "16 dic, mañana"
-    },
-    {
-      "lat": -2.189,
-      "lon": -79.901,
-      "lugar": "Tungurahua y Quisquís",
-      "canton": "Guayaquil",
-      "nivel": "acumulacion",
-      "detalle": "Acumulación de agua.",
-      "fuente": "ECU 911 (El Universo, 16 dic 10:41)",
-      "fecha": "16 dic, mañana"
-    },
-    {
-      "lat": -2.177,
-      "lon": -79.884,
-      "lugar": "Av. Pedro Menéndez Gilbert y Dr. Roberto Gilbert Elizalde",
-      "canton": "Guayaquil",
-      "nivel": "acumulacion",
-      "detalle": "Acumulación de agua.",
-      "fuente": "ATM y ECU 911 (Extra, 16 dic 08:21)",
-      "fecha": "16 dic, mañana"
-    },
-    {
-      "lat": -2.166,
-      "lon": -79.89,
-      "lugar": "Av. de las Américas y Elías Jácome Guerrero",
-      "canton": "Guayaquil",
-      "nivel": "acumulacion",
-      "detalle": "Acumulación de agua.",
-      "fuente": "ECU 911 (El Universo, 16 dic 10:41)",
-      "fecha": "16 dic, mañana"
-    },
-    {
-      "lat": -2.157,
-      "lon": -79.896,
-      "lugar": "Av. Francisco de Orellana",
-      "canton": "Guayaquil",
-      "nivel": "acumulacion",
-      "detalle": "Acumulación de agua.",
-      "fuente": "ATM y ECU 911 (Extra, 16 dic 08:21)",
-      "fecha": "16 dic, mañana"
-    },
-    {
-      "lat": -2.173,
-      "lon": -79.885,
-      "lugar": "Ciudadela La Atarazana",
-      "canton": "Guayaquil",
-      "nivel": "acumulacion",
-      "detalle": "Acumulación de agua.",
-      "fuente": "ECU 911 (El Universo, 16 dic 10:41)",
-      "fecha": "16 dic, mañana"
-    },
-    {
-      "lat": -2.155,
-      "lon": -79.921,
-      "lugar": "Mapasingue Este, coop. Quisquís (Enrique Ortega y Costanera)",
-      "canton": "Guayaquil",
-      "nivel": "acumulacion",
-      "detalle": "Acumulación de agua.",
-      "fuente": "ECU 911 (El Universo, 16 dic 10:41)",
-      "fecha": "16 dic, mañana"
-    },
-    {
-      "lat": -2.135,
-      "lon": -79.917,
-      "lugar": "Martha de Roldós (calle 18D NO y av. 38B NO)",
-      "canton": "Guayaquil",
-      "nivel": "acumulacion",
-      "detalle": "Acumulación de agua.",
-      "fuente": "ECU 911 (El Universo, 16 dic 10:41)",
-      "fecha": "16 dic, mañana"
-    },
-    {
-      "lat": -2.244,
-      "lon": -79.894,
-      "lugar": "Av. 25 de Julio y Roberto Serrano",
-      "canton": "Guayaquil",
-      "nivel": "acumulacion",
-      "detalle": "Acumulación de agua en varios tramos de la av. 25 de Julio (también al pie de Almagro, sentido sur).",
-      "fuente": "ECU 911 (El Universo, 16 dic 10:41)",
-      "fecha": "16 dic, mañana"
-    },
-    {
-      "lat": -2.24,
-      "lon": -79.9,
-      "lugar": "Ciudadela Las Acacias (Aurora Estrada hasta el Parque Municipal)",
-      "canton": "Guayaquil",
-      "nivel": "acumulacion",
-      "detalle": "Acumulación de agua.",
-      "fuente": "ECU 911 (El Universo, 16 dic 10:41)",
-      "fecha": "16 dic, mañana"
-    },
-    {
-      "lat": -2.257,
-      "lon": -79.889,
-      "lugar": "Guasmo Central, Floresta 1 (av. José María Sáenz y Padilla)",
-      "canton": "Guayaquil",
-      "nivel": "acumulacion",
-      "detalle": "Acumulación de agua.",
-      "fuente": "ECU 911 (El Universo, 16 dic 10:41)",
-      "fecha": "16 dic, mañana"
-    },
-    {
-      "lat": -2.235,
-      "lon": -79.877,
-      "lugar": "Av. Domingo Comín",
-      "canton": "Guayaquil",
-      "nivel": "acumulacion",
-      "detalle": "Acumulación de agua.",
-      "fuente": "ATM y ECU 911 (Extra, 16 dic 08:21)",
-      "fecha": "16 dic, mañana"
-    },
-    {
-      "lat": -2.112,
-      "lon": -79.948,
-      "lugar": "Vía Perimetral, coop. El Fortín (bloque 13)",
-      "canton": "Guayaquil",
-      "nivel": "acumulacion",
-      "detalle": "Acumulación de agua; también tramos de la Perimetral reportados por la ATM.",
-      "fuente": "ECU 911 (El Universo 16 dic 10:41); ATM (Primicias 16 dic 06:43)",
-      "fecha": "16 dic, mañana"
-    },
-    {
-      "lat": -2.126,
-      "lon": -79.958,
-      "lugar": "Paraíso de la Flor (av. Modesto Luque y Perimetral)",
-      "canton": "Guayaquil",
-      "nivel": "acumulacion",
-      "detalle": "Acumulación de agua.",
-      "fuente": "ECU 911 (El Universo, 16 dic 10:41)",
-      "fecha": "16 dic, mañana"
-    },
-    {
-      "lat": -2.24,
-      "lon": -79.885,
-      "lugar": "Fertisa, coop. Brisas del Salado",
-      "canton": "Guayaquil",
-      "nivel": "acumulacion",
-      "detalle": "Acumulación de agua (actualización de Segura EP de las 13:40).",
-      "fuente": "Segura EP (Metro Ecuador, 16 dic 14:24)",
-      "fecha": "16 dic, mediodía"
-    },
-    {
-      "lat": -2.197,
-      "lon": -79.893,
-      "lugar": "Av. del Ejército y Capitán Nájera (centro)",
-      "canton": "Guayaquil",
-      "nivel": "acumulacion",
-      "detalle": "Acumulación de agua (actualización de Segura EP de las 13:40).",
-      "fuente": "Segura EP (Metro Ecuador, 16 dic 14:24)",
-      "fecha": "16 dic, mediodía"
-    },
-    {
-      "lat": -2.199,
-      "lon": -79.888,
-      "lugar": "Cuenca y Tungurahua",
-      "canton": "Guayaquil",
-      "nivel": "acumulacion",
-      "detalle": "Acumulación de agua (actualización de Segura EP de las 13:40).",
-      "fuente": "Segura EP (Metro Ecuador, 16 dic 14:24)",
-      "fecha": "16 dic, mediodía"
-    },
-    {
-      "lat": -2.105,
-      "lon": -79.915,
-      "lugar": "Mucho Lote 2, autopista Narcisa de Jesús",
-      "canton": "Guayaquil",
-      "nivel": "acumulacion",
-      "detalle": "Acumulación de agua (actualización de Segura EP de las 13:40).",
-      "fuente": "Segura EP (Metro Ecuador, 16 dic 14:24)",
-      "fecha": "16 dic, mediodía"
-    },
-    {
-      "lat": -2.198,
-      "lon": -79.885,
-      "lugar": "Los Ríos y Cuenca (centro)",
-      "canton": "Guayaquil",
-      "nivel": "acumulacion",
-      "detalle": "Acumulación de agua (actualización de Segura EP de las 13:40).",
-      "fuente": "Segura EP (Metro Ecuador, 16 dic 14:24)",
-      "fecha": "16 dic, mediodía"
-    },
-    {
-      "lat": -2.188,
-      "lon": -79.888,
-      "lugar": "Av. Quito y Letamendi (centro)",
-      "canton": "Guayaquil",
-      "nivel": "acumulacion",
-      "detalle": "Acumulación de agua (actualización de Segura EP de las 13:40).",
-      "fuente": "Segura EP (Metro Ecuador, 16 dic 14:24)",
-      "fecha": "16 dic, mediodía"
-    },
-    {
-      "lat": -2.189,
-      "lon": -79.896,
-      "lugar": "Lizardo García y Calicuchima",
-      "canton": "Guayaquil",
-      "nivel": "acumulacion",
-      "detalle": "Acumulación de agua (actualización de Segura EP de las 13:40).",
-      "fuente": "Segura EP (Metro Ecuador, 16 dic 14:24)",
-      "fecha": "16 dic, mediodía"
-    },
-    {
-      "lat": -2.187,
-      "lon": -79.893,
-      "lugar": "Antepara y Gómez Rendón",
-      "canton": "Guayaquil",
-      "nivel": "acumulacion",
-      "detalle": "Acumulación de agua (actualización de Segura EP de las 13:40).",
-      "fuente": "Segura EP (Metro Ecuador, 16 dic 14:24)",
-      "fecha": "16 dic, mediodía"
-    },
-    {
-      "lat": -2.083,
-      "lon": -79.96,
-      "lugar": "Flor de Bastión, bloque 5",
-      "canton": "Guayaquil",
-      "nivel": "alto",
-      "detalle": "Reportada como sector inundado.",
-      "fuente": "Segura EP (Metro Ecuador, 16 dic 14:24)",
-      "fecha": "16 dic, mediodía"
     }
   ],
   "recurrentes": [
@@ -469,8 +163,8 @@
       "lon": -79.828,
       "lugar": "El Recreo, etapas 1 a 4",
       "canton": "Durán",
-      "detalle": "Se inunda con frecuencia. 16 y 17 dic: sin anegaciones reportadas en Durán. 5 dic: contraflujo en el alcantarillado por la crecida del Guayas. Último reporte con calles: segunda etapa bajo el agua (13 nov); antes, agua sobre las aceras en las etapas 1 a 4 (19 oct).",
-      "fuente": "Búsqueda en medios 17 dic 18:00 sin reportes; Metro Ecuador, 5 dic; Radiocentro, 13 nov; Expreso y El Universo, 19 oct"
+      "detalle": "Se inunda con frecuencia. 16 al 18 dic: sin anegaciones reportadas en Durán. 5 dic: contraflujo en el alcantarillado por la crecida del Guayas. Último reporte con calles: segunda etapa bajo el agua (13 nov); antes, agua sobre las aceras en las etapas 1 a 4 (19 oct).",
+      "fuente": "Búsqueda en medios 18 dic 06:40 sin reportes; Metro Ecuador, 5 dic; Radiocentro, 13 nov; Expreso y El Universo, 19 oct"
     },
     {
       "lat": -2.178,
@@ -513,5 +207,5 @@
       "fuente": "El Universo, 9 nov"
     }
   ],
-  "fuentes": "Segura EP y Centro de Monitoreo de Samborondón (Primicias 17 dic 12:16; El Universo 17 dic 13:01), Segura EP, ATM y ECU 911 del 16 dic (Metro Ecuador 16 dic 14:24; El Universo 16 dic 10:41 y 13:01; Extra 16 dic 08:21, 08:49 y 08:56; Primicias 16 dic 06:43), INAMHI (El Diario 17 dic 17:11; Teleamazonas 17 dic 16:42), INOCAR (Primicias 17 dic), búsqueda sin reportes nuevos en Durán (17 dic, 18:00)"
+  "fuentes": "Segura EP y Centro de Monitoreo de Samborondón (Primicias 17 dic 12:16; El Universo 17 dic 13:01), El Universo (llovizna noche 17 dic, 21:33), INAMHI (El Comercio 17 dic 21:10; El Universo 17 dic 22:37; Primicias 17 dic 19:21), INOCAR (Primicias 17 dic; Extra 8 dic), búsqueda sin reportes nuevos en Durán y Samborondón (18 dic, 06:40)"
 }
