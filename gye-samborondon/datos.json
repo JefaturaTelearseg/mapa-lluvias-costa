@@ -1,36 +1,36 @@
 {
-  "actualizado": "2026-12-18T18:05:00-05:00",
-  "actualizado_texto": "viernes 18 dic 2026, 18:05",
+  "actualizado": "2026-12-19T06:10:00-05:00",
+  "actualizado_texto": "sábado 19 dic 2026, 06:10",
   "alertas": [
     {
-      "tipo": "inundacion",
-      "texto": "Madrugada del 18 dic: lluvia fuerte dejó entre 29 y 44 sectores con agua en Guayaquil (Segura EP); en Pascuales (coop. 5 de Diciembre) el agua pasó de 50 cm y entró a casas."
+      "tipo": "aviso",
+      "texto": "Madrugada del 19 dic: sin reportes nuevos de calles con agua en Guayaquil, Samborondón ni Durán. Los puntos del mapa son de la lluvia fuerte del 18 dic (29 a 44 sectores, Segura EP)."
     },
     {
       "tipo": "inundacion",
-      "texto": "Acumulación en Sauces VI y VII, Samanes, Bastión Popular, Mucho Lote, Montebello (Marcel Laniado), Urdesa, Los Ceibos, la Perimetral, av. 25 de Julio, Guasmo y barrio Cuba. Árbol caído en 6 de Marzo y Franco Dávila."
+      "texto": "18 dic: Pascuales (coop. 5 de Diciembre) con más de 50 cm y agua en casas; acumulación en Sauces, Samanes, Bastión, Montebello, Urdesa, Los Ceibos, la Perimetral, av. 25 de Julio y Guasmo."
     },
     {
       "tipo": "aviso",
-      "texto": "Samborondón: el COE cantonal declaró hoy la emergencia por lluvias por 90 días y refuerza el control en La Puntilla en marea alta. Samborondón y Durán: sin calles anegadas reportadas hoy."
+      "texto": "Samborondón en emergencia por lluvias (COE cantonal, 18 dic): control reforzado en La Puntilla en marea alta. Durán: sin calles anegadas reportadas."
     },
     {
       "tipo": "aviso",
-      "texto": "INAMHI: lluvia moderada esta noche y madrugada del sábado 19 en Guayaquil, Durán y Samborondón; advertencia 93 vigente hasta las 18:00 del sábado. Clases no presenciales en planteles fiscales."
+      "texto": "INAMHI: hoy sábado de 07:00 a 19:00, lluvia ligera en Guayaquil, Durán y Samborondón; advertencia 93 vigente hasta las 18:00."
     },
     {
       "tipo": "marea",
-      "texto": "Sin aguaje (próximo: 23 al 26 dic). Próxima pleamar en Guayaquil-río ~01:30 del sábado 19 (estimada)."
+      "texto": "Sin aguaje (próximo: 23 al 26 dic). Pleamar de hoy en Guayaquil-río ~14:10 (estimada)."
     }
   ],
   "marea": {
-    "titulo": "Sin aguaje · próxima pleamar ~01:30 del sáb 19 (~3,7 m, estimada)",
+    "titulo": "Sin aguaje · pleamar de hoy ~14:10 (~3,7 m, estimada)",
     "altura": "~3,7 m",
-    "texto": "Sin aguaje (próximo: 23 al 26 dic, de máxima intensidad). La pleamar de hoy viernes en Guayaquil-río fue cerca de las 13:20 (estimada); las próximas, sábado 19 cerca de las 01:30 y 14:10 (estimadas; no se encontró la tabla de INOCAR). INAMHI prevé lluvia moderada esta noche en Guayaquil, Durán y Samborondón: precaución en zonas bajas si coincide con la pleamar.",
+    "texto": "Sin aguaje (próximo: 23 al 26 dic, de máxima intensidad, INOCAR). La pleamar de hoy sábado en Guayaquil-río será cerca de las 14:10 (estimada; no se encontró la tabla de INOCAR). INAMHI prevé lluvia ligera hoy en Guayaquil, Durán y Samborondón: precaución en zonas bajas si coincide con la pleamar.",
     "horas": [
       {
         "dia": "Sáb 19",
-        "hora": "~01:30 y ~14:10 (estimadas)"
+        "hora": "~14:10 (estimada; la de ~01:30 ya pasó)"
       },
       {
         "dia": "Dom 20",
@@ -41,7 +41,7 @@
         "hora": "~03:00 y ~15:40 (estimadas)"
       }
     ],
-    "nota": "Horas y altura del 19 al 21 dic estimadas (~) a partir de la pleamar INOCAR del 17 dic (12:27, 3,79 m; Primicias 17 dic). Próximo aguaje 23–26 dic (INOCAR, Extra 8 dic). El nivel observado puede ser mayor por lluvia y caudal del río. Evitar zonas bajas y esteros unas 2 h antes y después de la pleamar."
+    "nota": "Horas y altura del 19 al 21 dic estimadas (~) a partir de las pleamares INOCAR del 16 dic (11:30, 3,83 m; El Comercio) y 17 dic (12:27; Primicias). Próximo aguaje 23–26 dic (INOCAR, Primicias 16 dic). El nivel observado puede ser mayor por lluvia y caudal del río. Evitar zonas bajas y esteros unas 2 h antes y después de la pleamar."
   },
   "puntos": [
     {
@@ -281,7 +281,7 @@
       "lon": -79.8655,
       "lugar": "Los Arcos (La Puntilla)",
       "canton": "Samborondón",
-      "detalle": "Punto crítico de inundación identificado por el Municipio (COE cantonal, 18 dic: emergencia por lluvias y control reforzado en marea alta); sin anegación reportada el 18 dic. Último reporte: Arcos Plaza volvió a anegarse con la lluvia y la marea alta.",
+      "detalle": "Punto crítico de inundación identificado por el Municipio (COE cantonal, 18 dic: emergencia por lluvias y control reforzado en marea alta); sin anegación reportada el 18 dic ni en la madrugada del 19 dic. Último reporte: Arcos Plaza volvió a anegarse con la lluvia y la marea alta.",
       "fuente": "COE de Samborondón (Extra, 18 dic 16:25); Municipio de Samborondón (Diario Extra, 27 oct)"
     },
     {
@@ -289,7 +289,7 @@
       "lon": -79.863,
       "lugar": "Entre Ríos (La Puntilla)",
       "canton": "Samborondón",
-      "detalle": "Punto crítico de inundación identificado por el Municipio (COE cantonal, 18 dic: emergencia por lluvias y control reforzado en marea alta); sin anegación reportada el 18 dic. Último reporte: la SNGR ubicó el desborde del río Daule en la ciudadela (corte 30 nov 23:00; el corte del 2 dic ya no lo lista). Antes, anegaciones en varias vías con la pleamar de 4,42 m (24 nov) y calles sin distinguir veredas ni calzadas (27 oct).",
+      "detalle": "Punto crítico de inundación identificado por el Municipio (COE cantonal, 18 dic: emergencia por lluvias y control reforzado en marea alta); sin anegación reportada el 18 dic ni en la madrugada del 19 dic. Último reporte: la SNGR ubicó el desborde del río Daule en la ciudadela (corte 30 nov 23:00; el corte del 2 dic ya no lo lista). Antes, anegaciones en varias vías con la pleamar de 4,42 m (24 nov) y calles sin distinguir veredas ni calzadas (27 oct).",
       "fuente": "COE de Samborondón (Extra, 18 dic 16:25); SNGR (Teleamazonas, 1 dic); Última Hora Ecuador (El Comercio, 24 nov); Municipio de Samborondón (Diario Extra, 27 oct)"
     },
     {
@@ -297,7 +297,7 @@
       "lon": -79.871,
       "lugar": "Parque Histórico (La Puntilla)",
       "canton": "Samborondón",
-      "detalle": "Punto crítico de inundación identificado por el Municipio (COE cantonal, 18 dic: emergencia por lluvias y control reforzado en marea alta); sin anegación reportada el 18 dic. Último reporte: Av. Río Esmeraldas, junto al Parque Histórico, volvió a anegarse.",
+      "detalle": "Punto crítico de inundación identificado por el Municipio (COE cantonal, 18 dic: emergencia por lluvias y control reforzado en marea alta); sin anegación reportada el 18 dic ni en la madrugada del 19 dic. Último reporte: Av. Río Esmeraldas, junto al Parque Histórico, volvió a anegarse.",
       "fuente": "COE de Samborondón (Extra, 18 dic 16:25); Municipio de Samborondón (Diario Extra, 27 oct)"
     },
     {
@@ -305,7 +305,7 @@
       "lon": -79.86,
       "lugar": "Av. Diana Quintana (La Puntilla)",
       "canton": "Samborondón",
-      "detalle": "Punto crítico de inundación identificado por el Municipio (COE cantonal, 18 dic: emergencia por lluvias y control reforzado en marea alta); sin anegación reportada el 18 dic. Último reporte: Volvió a anegarse con la lluvia y la marea alta.",
+      "detalle": "Punto crítico de inundación identificado por el Municipio (COE cantonal, 18 dic: emergencia por lluvias y control reforzado en marea alta); sin anegación reportada el 18 dic ni en la madrugada del 19 dic. Último reporte: Volvió a anegarse con la lluvia y la marea alta.",
       "fuente": "COE de Samborondón (Extra, 18 dic 16:25); Municipio de Samborondón (Diario Extra, 27 oct)"
     },
     {
@@ -313,7 +313,7 @@
       "lon": -79.7245,
       "lugar": "Mercado Municipal (cabecera cantonal)",
       "canton": "Samborondón",
-      "detalle": "Punto crítico de inundación identificado por el Municipio (COE cantonal, 18 dic: emergencia por lluvias y control reforzado en marea alta); sin anegación reportada el 18 dic. Último reporte: Alrededores del mercado volvieron a anegarse.",
+      "detalle": "Punto crítico de inundación identificado por el Municipio (COE cantonal, 18 dic: emergencia por lluvias y control reforzado en marea alta); sin anegación reportada el 18 dic ni en la madrugada del 19 dic. Último reporte: Alrededores del mercado volvieron a anegarse.",
       "fuente": "COE de Samborondón (Extra, 18 dic 16:25); Municipio de Samborondón (Diario Extra, 27 oct)"
     },
     {
@@ -321,7 +321,7 @@
       "lon": -79.7255,
       "lugar": "Plaza Cívica (cabecera cantonal)",
       "canton": "Samborondón",
-      "detalle": "Punto crítico de inundación identificado por el Municipio (COE cantonal, 18 dic: emergencia por lluvias y control reforzado en marea alta); sin anegación reportada el 18 dic. Último reporte: Volvió a anegarse con la lluvia y la marea alta.",
+      "detalle": "Punto crítico de inundación identificado por el Municipio (COE cantonal, 18 dic: emergencia por lluvias y control reforzado en marea alta); sin anegación reportada el 18 dic ni en la madrugada del 19 dic. Último reporte: Volvió a anegarse con la lluvia y la marea alta.",
       "fuente": "COE de Samborondón (Extra, 18 dic 16:25); Municipio de Samborondón (Diario Extra, 27 oct)"
     },
     {
@@ -353,8 +353,8 @@
       "lon": -79.828,
       "lugar": "El Recreo, etapas 1 a 4",
       "canton": "Durán",
-      "detalle": "Se inunda con frecuencia. 16 al 18 dic (tarde): sin anegaciones reportadas en Durán. 5 dic: contraflujo en el alcantarillado por la crecida del Guayas. Último reporte con calles: segunda etapa bajo el agua (13 nov); antes, agua sobre las aceras en las etapas 1 a 4 (19 oct).",
-      "fuente": "Búsqueda en medios 18 dic 18:05 sin reportes; Metro Ecuador, 5 dic; Radiocentro, 13 nov; Expreso y El Universo, 19 oct"
+      "detalle": "Se inunda con frecuencia. 16 al 19 dic (madrugada): sin anegaciones reportadas en Durán. 5 dic: contraflujo en el alcantarillado por la crecida del Guayas. Último reporte con calles: segunda etapa bajo el agua (13 nov); antes, agua sobre las aceras en las etapas 1 a 4 (19 oct).",
+      "fuente": "Búsqueda en medios 19 dic 06:10 sin reportes; Metro Ecuador, 5 dic; Radiocentro, 13 nov; Expreso y El Universo, 19 oct"
     },
     {
       "lat": -2.178,
@@ -397,5 +397,5 @@
       "fuente": "El Universo, 9 nov"
     }
   ],
-  "fuentes": "Segura EP (Extra 18 dic 07:46; El Universo 18 dic 07:00 y 12:10; Vistazo 18 dic 07:00; Primicias 18 dic 06:28), COE de Samborondón (Extra 18 dic 16:25), INAMHI (Primicias 18 dic 16:56; El Diario 18 dic 16:09), INOCAR (Primicias 17 dic; Extra 8 dic), búsqueda sin reportes de calles en Durán y Samborondón (18 dic, 18:05)"
+  "fuentes": "Segura EP (Extra 18 dic 07:46; El Universo 18 dic 07:00 y 12:10; Vistazo 18 dic 07:00), COE de Samborondón (Extra 18 dic 16:25), INAMHI (Teleamazonas 18 dic 22:18; El Oriente 18 dic; Primicias 18 dic 16:56), INOCAR (El Comercio 16 dic; Primicias 16 y 17 dic), búsqueda sin reportes nuevos de calles en Guayaquil, Durán y Samborondón (19 dic, 06:10)"
 }
