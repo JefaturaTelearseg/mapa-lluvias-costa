@@ -1,47 +1,47 @@
 {
-  "actualizado": "2026-12-19T06:10:00-05:00",
-  "actualizado_texto": "sábado 19 dic 2026, 06:10",
+  "actualizado": "2026-12-19T18:15:00-05:00",
+  "actualizado_texto": "sábado 19 dic 2026, 18:15",
   "alertas": [
     {
+      "tipo": "via",
+      "texto": "Vía Guayaquil–Santa Elena con cierre total en la comuna Zapotal por desborde de un río; desvíos en el peaje. También cerrados: Ruta del Spondylus Montañita–Olón (Playa Bruja), Santa Elena–Ancón (Tambo), San Vicente–Chone y Machalilla–Ayampe (ECU 911, 19 dic)."
+    },
+    {
       "tipo": "desborde",
-      "texto": "SNGR (corte 19:00 del 18 dic): 39 ríos y esteros desbordados en el país (Manabí 13, Esmeraldas 7, Guayas 6, Santa Elena 6). Nuevos en ruta: río Tixay (Naranjal), estero Los Monos y río Venecia (Milagro), quebrada km 18 (Santa Rosa), río Tambo (Ancón)."
+      "texto": "SNGR (19 dic): 48 ríos y esteros desbordados (Guayas 14, Manabí 14, Esmeraldas 7, Santa Elena 7, Los Ríos 4, El Oro 2). En ruta: ríos Balao, Tenguel y Milagro, estero Los Monos, río Zapotal y río Buenavista (El Oro)."
     },
     {
       "tipo": "aviso",
-      "texto": "INAMHI: advertencia 93 vigente hasta las 18:00 de hoy sábado. Hoy de 07:00 a 19:00, lluvia moderada en Milagro, Naranjal, Balzar, Pedro Carbo, Pasaje, Quevedo, Buena Fe, Santa Elena y Santo Domingo; ligera en Guayaquil, Durán, Samborondón y Machala."
-    },
-    {
-      "tipo": "via",
-      "texto": "Manabí: quebradas y río Alcatraz desbordados en San Vicente (vía a Jama y Pedernales con bloqueos); río Burro en Manta. Ruta del Spondylus: Olón con un solo carril. Esmeraldas: E15 Pines–Cabuyal sin paso hacia Rioverde."
+      "texto": "INAMHI, noche de hoy 19:00 a 07:00 del domingo: lluvia moderada en Durán, Samborondón, Daule, Naranjal, Balao, Pedro Carbo, Santa Lucía, Palestina y Santo Domingo; ligera en Guayaquil, Playas, Milagro y Manabí."
     },
     {
       "tipo": "inundacion",
-      "texto": "Guayaquil: sin reportes nuevos de calles con agua esta madrugada (último: 29 a 44 sectores el 18 dic, Segura EP). Durán y Samborondón: sin calles anegadas reportadas."
+      "texto": "Milagro: 5 sectores con calles inundadas por el río Milagro (ECU 911, 19 dic). E25 Babahoyo–Jujan con 45 a 53 cm de agua, tránsito desviado. Guayaquil, Durán y Samborondón: sin calles anegadas reportadas hoy."
     },
     {
       "tipo": "marea",
-      "texto": "Sin aguaje (próximo: 23 al 26 dic). Pleamar de hoy en Guayaquil-río ~14:10 (estimada)."
+      "texto": "Sin aguaje (próximo: 23 al 26 dic). Pleamar de hoy en Guayaquil-río: 3,86 m a las 14:37 (Segura EP/INOCAR)."
     }
   ],
   "marea": {
-    "titulo": "Sin aguaje · pleamar de hoy ~14:10 (~3,7 m, estimada)",
-    "altura": "~3,7 m",
-    "texto": "Sin aguaje (próximo: 23 al 26 dic, de máxima intensidad, INOCAR). La pleamar de hoy sábado en Guayaquil-río será cerca de las 14:10 (estimada; no se encontró la tabla de INOCAR). INAMHI prevé lluvia ligera hoy en Guayaquil, Durán y Samborondón: precaución en zonas bajas si coincide con la pleamar.",
+    "titulo": "Sin aguaje · pleamar de hoy 14:37 (3,86 m)",
+    "altura": "3,86 m",
+    "texto": "Sin aguaje (próximo: 23 al 26 dic, de máxima intensidad, INOCAR). La pleamar de hoy sábado en Guayaquil-río fue de 3,86 m a las 14:37 (bajamar 1,02 m a las 08:45). La próxima será en la madrugada del domingo. INAMHI prevé lluvia moderada esta noche en Durán y Samborondón y ligera en Guayaquil: precaución en zonas bajas si coincide con la pleamar.",
     "horas": [
       {
         "dia": "Sáb 19",
-        "hora": "~14:10 (estimada; la de ~01:30 ya pasó)"
+        "hora": "14:37 (3,86 m, ya pasó)"
       },
       {
         "dia": "Dom 20",
-        "hora": "~02:15 y ~14:55 (estimadas)"
+        "hora": "~03:00 y ~15:20 (estimadas)"
       },
       {
         "dia": "Lun 21",
-        "hora": "~03:00 y ~15:40 (estimadas)"
+        "hora": "~03:45 y ~16:05 (estimadas)"
       }
     ],
-    "nota": "Horas y altura del 19 al 21 dic estimadas (~) a partir de las pleamares INOCAR del 16 dic (11:30, 3,83 m; El Comercio) y 17 dic (12:27; Primicias). Próximo aguaje 23–26 dic (INOCAR, Primicias 16 dic). El nivel observado puede ser mayor por lluvia y caudal del río. Evitar zonas bajas y esteros unas 2 h antes y después de la pleamar.",
+    "nota": "Pleamar y bajamar del 19 dic: Segura EP con datos de INAMHI e INOCAR (El Universo, 19 dic 08:20). Horas del 20 y 21 dic estimadas (~). Próximo aguaje 23–26 dic (INOCAR, Primicias 16 dic). El nivel observado puede ser mayor por lluvia y caudal del río. Evitar zonas bajas y esteros unas 2 h antes y después de la pleamar.",
     "zonas": [
       {
         "lat": -2.23,
@@ -74,48 +74,48 @@
         "titulo": "Puerto Bolívar y costa de El Oro"
       }
     ],
-    "zonas_texto": "Zona baja o cercana a esteros. Sin aguaje; pleamares normales (hoy ~14:10). Con lluvia moderada prevista hoy en Naranjal, Milagro, Los Ríos y Santa Elena: precaución en Taura, Puná, Puerto Bolívar, el sur de Guayaquil y las riberas de Samborondón y Durán."
+    "zonas_texto": "Zona baja o cercana a esteros. Sin aguaje; pleamares normales (hoy 3,86 m a las 14:37). Con lluvia moderada prevista esta noche en Durán, Samborondón, Naranjal y Balao y ríos desbordados en Balao y Tenguel: precaución en Taura, Puná, Puerto Bolívar, el sur de Guayaquil y las riberas de Samborondón y Durán."
   },
   "tramos": [
     {
       "id": "sur",
-      "riesgo": "medio",
+      "riesgo": "alto",
       "nombre": "Troncal Sur: Durán – Machala – Arenillas",
       "clientes": "AQ1 y Biomar",
-      "situacion": "SNGR (18 dic, 19:00): desbordados el río Tixay en el recinto San Francisco (Jesús María, Naranjal), el estero Los Monos y el río Venecia (Milagro, Roberto Astudillo) y una quebrada en el km 18 de La Victoria (Santa Rosa). INAMHI hoy: lluvia moderada en Naranjal, Milagro, Yaguachi y Pasaje; ligera en Machala, El Guabo, Santa Rosa, Arenillas y Huaquillas. Sin cierres de la Troncal reportados.",
-      "recomendacion": "Salir y circular con precaución; reducir la velocidad entre Taura, Naranjal, Balao, Tenguel y Machala, y en Santa Rosa; evitar los recintos de Jesús María y los bordes de esteros; no cruzar tramos con agua."
+      "situacion": "SNGR (19 dic): desbordados los ríos Balao y Tenguel, el río Milagro y el estero Los Monos (Guayas), el río Tixay en Jesús María (Naranjal), y en El Oro el río Buenavista, la quebrada Chilola y una quebrada en el km 18 de La Victoria (Santa Rosa). ECU 911: 4 novedades viales en El Oro (19 dic). INAMHI esta noche: lluvia moderada en Naranjal, Balao y cantones de El Oro. Sin cierres de la Troncal reportados.",
+      "recomendacion": "Salir y circular con precaución; reducir la velocidad entre Taura, Naranjal, Balao, Tenguel y Machala, y en Santa Rosa y Pasaje; atención en los puentes de los ríos Balao y Tenguel; evitar los recintos de Jesús María y los bordes de esteros; no cruzar tramos con agua."
     },
     {
       "id": "urb",
       "riesgo": "medio",
       "nombre": "Guayaquil, Samborondón y Durán",
       "clientes": "AQ1 y Biomar",
-      "situacion": "Guayaquil: sin reportes nuevos de calles con agua en la madrugada del 19 dic; el 18 dic hubo 29 a 44 sectores con agua (Pascuales con agua en casas, Sauces, Samanes, Bastión, Urdesa, Los Ceibos, la Perimetral, av. 25 de Julio, Guasmo). Samborondón: COE cantonal en emergencia por lluvias (18 dic), sin calles anegadas reportadas. Durán: sin calles anegadas reportadas. INAMHI hoy: lluvia ligera en los tres cantones; advertencia hasta las 18:00.",
-      "recomendacion": "Salir y circular con precaución; si llueve evitar Pascuales, Sauces, Bastión, la Perimetral, Urdesa, la av. 25 de Julio y el Guasmo; en Samborondón, La Puntilla (Los Arcos, Entre Ríos, Diana Quintana) y Ciudad Celeste; en Durán, El Recreo y Primavera; no cruzar calles, túneles ni pasos a desnivel con agua."
+      "situacion": "Guayaquil: sábado con cielo parcialmente despejado y sin calles anegadas reportadas hoy; socavón en la vía a Daule km 14,5 (19 dic); los últimos sectores con agua son del 18 dic (sur, av. 25 de Julio y Guasmo). Samborondón: emergencia cantonal por lluvias hasta por 90 días (COE, 18 dic), sin calles anegadas reportadas hoy. Durán: sin calles anegadas reportadas. INAMHI esta noche: lluvia moderada en Durán y Samborondón, ligera en Guayaquil.",
+      "recomendacion": "Salir y circular con precaución; en la vía a Daule reducir la velocidad en el km 14,5; si llueve evitar Pascuales, Sauces, Bastión, la Perimetral, la av. 25 de Julio y el Guasmo; en Samborondón, La Puntilla (Los Arcos, Entre Ríos, Diana Quintana) y Ciudad Celeste; en Durán, El Recreo y Primavera; no cruzar calles, túneles ni pasos a desnivel con agua."
     },
     {
       "id": "costa",
       "riesgo": "alto",
       "nombre": "Vía a la Costa y Ruta del Spondylus",
       "clientes": "Biomar (AQ1 hasta Chongón y Cerecita)",
-      "situacion": "SNGR (18 dic, 19:00): 6 ríos desbordados en Santa Elena: Tambo (comuna Prosperidad, Ancón), Grande (Cerro Alto) y La Bellita, Dos Bocas, Sube y Baja y Bejuco en Julio Moreno–Sacachún. Ruta del Spondylus: deslizamiento en Olón con un solo carril (18 dic); el último reporte del socavón Ayampe–Cinco Cerros hacia Puerto López es del 17 dic. INAMHI hoy: lluvia moderada en Santa Elena (ligera en Salinas y La Libertad).",
-      "recomendacion": "Salir y circular con precaución en la Vía a la Costa, Progreso, Playas y Posorja; evitar la Ruta del Spondylus al norte de Santa Elena hacia Puerto López (tomar la ruta por Jipijapa); en Olón respetar el paso por un carril; evitar la vía Julio Moreno–Sacachún y no cruzar ríos ni tramos con agua."
+      "situacion": "Cierre total de la vía Guayaquil–Santa Elena en la comuna Zapotal por desborde de un río, con desvíos (ECU 911, 19 dic). Cerrados también la Ruta del Spondylus Montañita–Olón (Playa Bruja), Santa Elena–Ancón (Tambo) y Machalilla–Ayampe hacia Puerto López. SNGR (19 dic): 7 ríos desbordados en Santa Elena (Zapotal, Tambo, Grande, La Bellita, Dos Bocas, Sube y Baja, Bejuco). Clases presenciales suspendidas en Santa Elena.",
+      "recomendacion": "Salir y circular con precaución en la Vía a la Costa hasta Progreso, Playas y Posorja; hacia Santa Elena seguir los desvíos de la CTE en Zapotal; no usar la Ruta del Spondylus al norte de Santa Elena ni hacia Puerto López (tomar la ruta por Jipijapa); evitar Ancón, Julio Moreno–Sacachún y no cruzar ríos ni tramos con agua."
     },
     {
       "id": "manabi",
       "riesgo": "alto",
       "nombre": "Guayaquil – Manabí hasta Pedernales",
       "clientes": "AQ1 y Biomar",
-      "situacion": "SNGR (18 dic, 19:00): 13 ríos y quebradas desbordados en Manabí: río Burro (Manta y Tarqui), Pacoche (Santa Marianita), quebrada en la vía Montecristi–Jaramijó, río Grande (Santa Ana), ríos Danda, Garrapata y Colorado (Chone) y quebradas Bálsamo, El Tillal, La Pega, Rancho Rojo y río Alcatraz (San Vicente). Bloqueos por agua y lodo entre Sucre, San Vicente, Jama y Pedernales (18 dic). INAMHI hoy: moderada en Santa Ana, Paján y El Carmen; ligera en Manta, Portoviejo, Jipijapa y Pedernales.",
-      "recomendacion": "Salir y circular con precaución; evitar Tarqui y la av. 4 de Noviembre en Manta, la vía Montecristi–Jaramijó y la av. Metropolitana en Portoviejo; no usar la ruta costera por Puerto López y Ayampe; hacia Pedernales preferir la E383 o la E15 Jama–Pedernales y evitar el puente El Alcatraz; no cruzar quebradas ni tramos con agua."
+      "situacion": "San Vicente declarado zona de desastre: quebradas El Tillal, Rancho Rojo, Bálsamo, La Pega y el río Alcatraz desbordados; 120 familias evacuadas (19 dic). Vías San Vicente–Chone y Machalilla–Ayampe cerradas; ECU 911 reporta 10 novedades viales en Manabí. En Manta, ríos Burro y Manta desbordados en Tarqui. SNGR (19 dic): 14 cuerpos hídricos desbordados en Manabí (Garrapata, Grande y otros). INAMHI esta noche: lluvia ligera en Manta, Portoviejo, Jipijapa, San Vicente y Pedernales.",
+      "recomendacion": "Salir y circular con precaución; evitar San Vicente, Tarqui y la av. 4 de Noviembre en Manta y la vía Montecristi–Jaramijó; no usar San Vicente–Chone ni la ruta costera por Puerto López y Ayampe; hacia Pedernales preferir la E383 o la E15 Jama–Pedernales; no cruzar quebradas ni tramos con agua."
     },
     {
       "id": "quevedo",
       "riesgo": "alto",
       "nombre": "Guayaquil – Quevedo – Santo Domingo",
       "clientes": "AQ1",
-      "situacion": "SNGR (18 dic, 19:00): siguen desbordados el río Pula en Laurel (Daule), Dos Bocas y estero Venega (Pedro Carbo), San Pablo y Chilintomo (Babahoyo) y Catarama (Urdaneta); nuevo el estero Hondo en Puerto Pechiche (Puebloviejo). En Esmeraldas, río Santíma en Quinindé. INAMHI hoy: lluvia moderada en Balzar, Colimes, Palestina, Santa Lucía, El Empalme, Quevedo, Buena Fe, Valencia, Ventanas y Santo Domingo.",
-      "recomendacion": "Salir y circular con precaución; reducir la velocidad entre Daule, Santa Lucía, Palestina, Balzar, El Empalme, Buena Fe, Quevedo y Santo Domingo; evitar las riberas del Daule y El Laurel con vehículos livianos y no cruzar tramos con agua."
+      "situacion": "SNGR (19 dic): siguen desbordados el río Pula (Daule), Dos Bocas y estero Venega (Pedro Carbo), San Pablo, Chilintomo y Catarama y estero Hondo (Los Ríos); 7 ríos de Los Ríos en alerta (Babahoyo, Caracol, Las Balsas, Tigrera, Calabí, Oncebi). Deslizamiento en la Alóag–Santo Domingo. INAMHI esta noche: lluvia moderada en Daule, Santa Lucía, Palestina y Santo Domingo; ligera en Balzar y El Empalme.",
+      "recomendacion": "Salir y circular con precaución; reducir la velocidad entre Daule, Santa Lucía, Palestina, Balzar, El Empalme, Buena Fe, Quevedo y Santo Domingo; evitar las riberas del Daule y El Laurel con vehículos livianos; no cruzar tramos con agua."
     }
   ],
   "desbordes": [
@@ -145,7 +145,7 @@
       "lon": -79.6,
       "lugar": "Estero Los Monos (Milagro)",
       "detalle": "Nuevo: desbordado en los recintos Los Monos (18 dic) (ubicación aproximada).",
-      "fuente": "SNGR, corte 19:00 18 dic (reporte de cuerpos hídricos n.º 590; Teleamazonas 18 dic 21:07)"
+      "fuente": "SNGR, corte 19:00 18 dic (Teleamazonas 18 dic 21:07); sigue en la lista SNGR del 19 dic (Teleamazonas 19 dic 08:00)"
     },
     {
       "lat": -2.05,
@@ -173,42 +173,42 @@
       "lon": -79.49,
       "lugar": "Río San Pablo, Clemente Baquerizo (Babahoyo)",
       "detalle": "Sigue desbordado en la vía a Montalvo, frente al basurero (desde el 11 dic) (ubicación aproximada).",
-      "fuente": "SNGR, corte 19:00 18 dic (reporte de cuerpos hídricos n.º 590; Teleamazonas 18 dic 21:07)"
+      "fuente": "SNGR, corte 19:00 18 dic (Teleamazonas 18 dic 21:07); sigue en la lista SNGR del 19 dic (Teleamazonas 19 dic 08:00)"
     },
     {
       "lat": -1.94,
       "lon": -79.55,
       "lugar": "Río Chilintomo, Febres Cordero (Babahoyo)",
       "detalle": "Sigue desbordado en el recinto La Golconda (desde el 11 dic) (ubicación aproximada).",
-      "fuente": "SNGR, corte 19:00 18 dic (reporte de cuerpos hídricos n.º 590; Teleamazonas 18 dic 21:07)"
+      "fuente": "SNGR, corte 19:00 18 dic (Teleamazonas 18 dic 21:07); sigue en la lista SNGR del 19 dic (Teleamazonas 19 dic 08:00)"
     },
     {
       "lat": -1.6,
       "lon": -79.47,
       "lugar": "Río Catarama, Ricaurte (Urdaneta)",
       "detalle": "Sigue desbordado en el recinto La Hojita (desde el 12 dic) (ubicación aproximada).",
-      "fuente": "SNGR, corte 19:00 18 dic (reporte de cuerpos hídricos n.º 590; Teleamazonas 18 dic 21:07)"
+      "fuente": "SNGR, corte 19:00 18 dic (Teleamazonas 18 dic 21:07); sigue en la lista SNGR del 19 dic (Teleamazonas 19 dic 08:00)"
     },
     {
       "lat": -1.55,
       "lon": -79.53,
       "lugar": "Estero Hondo, Puerto Pechiche (Puebloviejo)",
       "detalle": "Nuevo: desbordado (18 dic) (ubicación aproximada).",
-      "fuente": "SNGR, corte 19:00 18 dic (reporte de cuerpos hídricos n.º 590; Teleamazonas 18 dic 21:07)"
+      "fuente": "SNGR, corte 19:00 18 dic (Teleamazonas 18 dic 21:07); sigue en la lista SNGR del 19 dic (Teleamazonas 19 dic 08:00)"
     },
     {
       "lat": -2.32,
       "lon": -80.83,
       "lugar": "Río Tambo, comuna Prosperidad (Santa Elena)",
       "detalle": "Nuevo: desbordado en San José de Ancón (18 dic) (ubicación aproximada).",
-      "fuente": "SNGR, corte 19:00 18 dic (reporte de cuerpos hídricos n.º 590; Teleamazonas 18 dic 21:07)"
+      "fuente": "SNGR, corte 19:00 18 dic (Teleamazonas 18 dic 21:07); sigue en la lista SNGR del 19 dic (Teleamazonas 19 dic 08:00)"
     },
     {
       "lat": -2.3,
       "lon": -80.47,
       "lugar": "Ríos La Bellita, Dos Bocas, Sube y Baja y Bejuco, Julio Moreno (Santa Elena)",
       "detalle": "Desbordados en la comuna Sacachún, Sube y Baja y la vía Julio Moreno–Sacachún (ubicación aproximada).",
-      "fuente": "SNGR, corte 19:00 18 dic (reporte de cuerpos hídricos n.º 590; Teleamazonas 18 dic 21:07)"
+      "fuente": "SNGR, corte 19:00 18 dic (Teleamazonas 18 dic 21:07); sigue en la lista SNGR del 19 dic (Teleamazonas 19 dic 08:00)"
     },
     {
       "lat": -0.955,
@@ -243,65 +243,86 @@
       "lon": -80.37,
       "lugar": "Río Grande (Santa Ana)",
       "detalle": "Nuevo: desbordado en La Dolorosa, Vuelta Larga, Progreso y Camino Viejo (18 dic) (ubicación aproximada).",
-      "fuente": "SNGR, corte 19:00 18 dic (reporte de cuerpos hídricos n.º 590; Teleamazonas 18 dic 21:07)"
+      "fuente": "SNGR, corte 19:00 18 dic (Teleamazonas 18 dic 21:07); sigue en la lista SNGR del 19 dic (Teleamazonas 19 dic 08:00)"
     },
     {
       "lat": -0.7,
       "lon": -80.1,
       "lugar": "Ríos Danda, Garrapata y Colorado (Chone)",
       "detalle": "Nuevos: desbordados en Boyacá, el sur de Chone y Ricaurte (18 dic) (ubicación aproximada).",
-      "fuente": "SNGR, corte 19:00 18 dic (reporte de cuerpos hídricos n.º 590; Teleamazonas 18 dic 21:07)"
+      "fuente": "SNGR, corte 19:00 18 dic (Teleamazonas 18 dic 21:07); sigue en la lista SNGR del 19 dic (Teleamazonas 19 dic 08:00)"
     },
     {
       "lat": 0.87,
       "lon": -79.85,
       "lugar": "Río Atacames y estero Tigre (Atacames)",
       "detalle": "Nuevos: desbordados en varios sectores (18 dic) (ubicación aproximada).",
-      "fuente": "SNGR, corte 19:00 18 dic (reporte de cuerpos hídricos n.º 590; Teleamazonas 18 dic 21:07)"
+      "fuente": "SNGR, corte 19:00 18 dic (Teleamazonas 18 dic 21:07); sigue en la lista SNGR del 19 dic (Teleamazonas 19 dic 08:00)"
     },
     {
       "lat": 0.55,
       "lon": -79.9,
       "lugar": "Ríos Salima, Bilsa, Repartidero y Canuto (Muisne)",
       "detalle": "Nuevos: desbordados en Salima y San Gregorio (18 dic) (ubicación aproximada).",
-      "fuente": "SNGR, corte 19:00 18 dic (reporte de cuerpos hídricos n.º 590; Teleamazonas 18 dic 21:07)"
+      "fuente": "SNGR, corte 19:00 18 dic (Teleamazonas 18 dic 21:07); sigue en la lista SNGR del 19 dic (Teleamazonas 19 dic 08:00)"
     },
     {
       "lat": 0.33,
       "lon": -79.47,
       "lugar": "Río Santíma, Rosa Zárate (Quinindé)",
       "detalle": "Desbordado en el recinto Santa Rosa (ubicación aproximada).",
-      "fuente": "SNGR, corte 19:00 18 dic (reporte de cuerpos hídricos n.º 590; Teleamazonas 18 dic 21:07)"
+      "fuente": "SNGR, corte 19:00 18 dic (Teleamazonas 18 dic 21:07); sigue en la lista SNGR del 19 dic (Teleamazonas 19 dic 08:00)"
+    },
+    {
+      "lat": -2.91,
+      "lon": -79.81,
+      "lugar": "Río Balao (Balao)",
+      "detalle": "Desbordado (19 dic), cerca de la Troncal Sur (ubicación aproximada).",
+      "fuente": "SNGR (Teleamazonas 19 dic 08:00)"
+    },
+    {
+      "lat": -2.99,
+      "lon": -79.79,
+      "lugar": "Río Tenguel, Tenguel (Guayaquil)",
+      "detalle": "Desbordado (19 dic), cerca de la Troncal Sur (ubicación aproximada).",
+      "fuente": "SNGR (Teleamazonas 19 dic 08:00)"
+    },
+    {
+      "lat": -2.13,
+      "lon": -79.585,
+      "lugar": "Río Milagro (Milagro)",
+      "detalle": "Desbordado; inundó cinco sectores de la ciudad (19 dic) (ubicación aproximada).",
+      "fuente": "SNGR (Teleamazonas 19 dic 08:00); ECU 911 (Metro Ecuador 19 dic 10:50)"
+    },
+    {
+      "lat": -2.31,
+      "lon": -80.6,
+      "lugar": "Río Zapotal (Santa Elena)",
+      "detalle": "Desbordado; obligó al cierre total de la vía Guayaquil–Santa Elena en la comuna Zapotal (19 dic) (ubicación aproximada).",
+      "fuente": "SNGR (Teleamazonas 19 dic 08:00); ECU 911 (Vistazo 19 dic 10:32)"
+    },
+    {
+      "lat": -3.36,
+      "lon": -79.8,
+      "lugar": "Río Buenavista (Pasaje)",
+      "detalle": "Desbordado (19 dic) (ubicación aproximada de la parroquia Buenavista).",
+      "fuente": "SNGR (Teleamazonas 19 dic 08:00)"
     }
   ],
   "inundaciones": [
     {
-      "lat": -2.07,
-      "lon": -79.945,
-      "lugar": "Pascuales y norte de Guayaquil (Guayaquil)",
-      "detalle": "Madrugada del 18 dic: Pascuales con agua de más de 50 cm que entró a casas (cooperativa 5 de Diciembre); acumulación en Sauces VI y VII, Samanes, Bastión Popular, Flor de Bastión, Mucho Lote 1, Montebello y vía a Daule km 13,5. Ver el mapa de calles.",
-      "fuente": "Segura EP (Extra 18 dic 07:46; El Universo 18 dic 07:00; Vistazo 18 dic 07:00)"
-    },
-    {
-      "lat": -2.168,
-      "lon": -79.915,
-      "lugar": "Urdesa, Los Ceibos y Perimetral (Guayaquil)",
-      "detalle": "Madrugada del 18 dic: acumulación en av. Víctor Emilio Estrada (Urdesa), Leopoldo Carrera (Los Ceibos), la Perimetral y av. Barcelona.",
-      "fuente": "Segura EP (Vistazo y El Universo, 18 dic 07:00)"
-    },
-    {
       "lat": -2.25,
       "lon": -79.887,
       "lugar": "Sur de Guayaquil, av. 25 de Julio y Guasmo (Guayaquil)",
-      "detalle": "18 dic: acumulación en la av. 25 de Julio (Juan Péndola, Pío Jaramillo, Clemente Huerta), Esteros, Malvinas y barrio Cuba; agua en casas en el Guasmo (coop. Mariuxi Febres-Cordero).",
-      "fuente": "Segura EP (Vistazo 18 dic 07:00); El Universo 18 dic 12:10"
+      "detalle": "18 dic (último reporte; sin calles con agua reportadas el 19 dic): acumulación en la av. 25 de Julio (Pío Jaramillo, Juan Péndola), barrio Cuba; agua en casas en el Guasmo (coop. Mariuxi Febres-Cordero).",
+      "fuente": "El Universo 18 dic 12:10; El Universo 19 dic 08:20 (sin novedades)"
     },
     {
       "lat": -0.955,
       "lon": -80.72,
       "lugar": "Tarqui y Jocay (Manta)",
-      "detalle": "18 dic: el desborde del río Burro anegó la av. 4 de Noviembre, las calles J10 y J17 y los barrios Tarqui y Jocay; agua en viviendas.",
-      "fuente": "ECU 911 (El Comercio 18 dic 08:50); El Diario 18 dic 15:22"
+      "detalle": "18 y 19 dic: los ríos Burro y Manta desbordados anegaron la av. 4 de Noviembre, el barrio 8 de Abril, Tarqui y Jocay; agua en viviendas.",
+      "fuente": "ECU 911 (El Comercio 18 dic 08:50); La República 19 dic 10:49"
     },
     {
       "lat": -1.055,
@@ -314,22 +335,22 @@
       "lat": -2.134,
       "lon": -79.594,
       "lugar": "Centro de Milagro (Milagro)",
-      "detalle": "18 dic: calles inundadas en las avenidas Río Napo y Paquisha y en Pedro Carbo y Amazonas, Juan Montalvo y García Moreno (ubicación aproximada).",
-      "fuente": "El Diario, 18 dic 15:22"
+      "detalle": "19 dic: ECU 911 reporta cinco sectores inundados por el desborde del río Milagro: av. Río Napo y Paquisha, 24 de Mayo y Rocafuerte, Amazonas y Pedro Carbo, parroquia Chobo (junto a la UE Abelardo Flores) y Juan Montalvo entre García Moreno y V. Torres (ubicación aproximada).",
+      "fuente": "ECU 911 (Metro Ecuador 19 dic 10:50; El Comercio 19 dic 13:10)"
     },
     {
       "lat": -2.1355,
       "lon": -79.863,
       "lugar": "Entre Ríos, La Puntilla (Samborondón)",
-      "detalle": "19 dic, 06:10: sin calles anegadas reportadas; el COE cantonal declaró la emergencia por lluvias (18 dic) y vigila Los Arcos, Entre Ríos, Parque Histórico y Diana Quintana en marea alta. Último reporte con agua: desborde del río Daule en la ciudadela (SNGR, corte 30 nov) (ubicación aproximada).",
-      "fuente": "Búsqueda en medios 19 dic 06:10 sin reportes; COE de Samborondón (Extra, 18 dic 16:25); último con agua: SNGR, corte 30 nov 23:00 (Teleamazonas, 1 dic)"
+      "detalle": "19 dic, 18:15: sin calles anegadas reportadas; emergencia cantonal por lluvias hasta por 90 días (COE, 18 dic); el Municipio vigila Los Arcos, Entre Ríos, Parque Histórico y Diana Quintana en marea alta. INAMHI prevé lluvia moderada esta noche. Último reporte con agua: desborde del río Daule en la ciudadela (SNGR, corte 30 nov) (ubicación aproximada).",
+      "fuente": "Búsqueda en medios 19 dic 18:15 sin reportes; COE de Samborondón (Extra, 18 dic 16:25); último con agua: SNGR, corte 30 nov 23:00 (Teleamazonas, 1 dic)"
     },
     {
       "lat": -2.165,
       "lon": -79.828,
       "lugar": "El Recreo (Durán)",
-      "detalle": "19 dic, 06:10: sin calles anegadas reportadas en Durán. Último reporte con calles anegadas en El Recreo: segunda etapa bajo el agua (13 nov); contraflujo en el alcantarillado por la crecida del Guayas (5 dic) (ubicación aproximada).",
-      "fuente": "Búsqueda en medios 19 dic 06:10 sin reportes; Metro Ecuador, 5 dic; último con calles: Radiocentro, 13 nov"
+      "detalle": "19 dic, 18:15: sin calles anegadas reportadas en Durán; INAMHI prevé lluvia moderada esta noche. Último reporte con calles anegadas en El Recreo: segunda etapa bajo el agua (13 nov); contraflujo en el alcantarillado por la crecida del Guayas (5 dic) (ubicación aproximada).",
+      "fuente": "Búsqueda en medios 19 dic 18:15 sin reportes; INAMHI (El Comercio 19 dic 17:27); Metro Ecuador, 5 dic; último con calles: Radiocentro, 13 nov"
     }
   ],
   "vias": [
@@ -337,15 +358,15 @@
       "lat": -0.6,
       "lon": -80.41,
       "lugar": "Vía San Vicente–Canoa–Jama, puente El Alcatraz (San Vicente)",
-      "detalle": "18 dic: bloqueos por agua y deslizamientos en las carreteras que conectan Sucre, San Vicente, Jama y Pedernales; la SNGR reporta el río Alcatraz y cuatro quebradas desbordadas en San Vicente (corte 19:00 18 dic). Alternas hacia Pedernales: E383 San Antonio–San Vicente o E15 Jama–Pedernales (ubicación aproximada).",
-      "fuente": "El Diario 18 dic 15:22; SNGR, corte 19:00 18 dic (reporte de cuerpos hídricos n.º 590; Teleamazonas 18 dic 21:07)"
+      "detalle": "19 dic: vía San Vicente–Chone cerrada; bloqueos por agua y deslizamientos entre Sucre, San Vicente, Jama y Pedernales (18 dic); cantón declarado zona de desastre. Alternas hacia Pedernales: E383 o E15 Jama–Pedernales (ubicación aproximada).",
+      "fuente": "ECU 911 (El Comercio 19 dic 13:10); La República 19 dic 10:49; El Diario 18 dic 15:22"
     },
     {
       "lat": -1.79,
       "lon": -80.757,
-      "lugar": "E15, Olón (Santa Elena)",
-      "detalle": "18 dic: deslizamiento deja habilitado un solo carril de la Ruta del Spondylus (ubicación aproximada).",
-      "fuente": "El Diario, 18 dic 15:22"
+      "lugar": "E15, Montañita–Olón, sector Playa Bruja (Santa Elena)",
+      "detalle": "19 dic: cierre total de la Ruta del Spondylus entre Montañita y Olón (el 18 dic había un solo carril por un deslizamiento) (ubicación aproximada).",
+      "fuente": "ECU 911 (Vistazo 19 dic 10:32); El Diario 18 dic 15:22"
     },
     {
       "lat": -0.94,
@@ -360,7 +381,42 @@
       "lugar": "E15, tramo Pines–Cabuyal (Rioverde)",
       "detalle": "18 dic: el agua impide el paso hacia Rioverde; en Cabuyal colapsó un tramo por un deslave (ubicación aproximada).",
       "fuente": "El Diario, 18 dic 15:22"
+    },
+    {
+      "lat": -2.315,
+      "lon": -80.6,
+      "lugar": "Vía Guayaquil–Santa Elena, comuna Zapotal (Santa Elena)",
+      "detalle": "19 dic: cierre total por el desborde de un río; desvíos en el peaje (ubicación aproximada).",
+      "fuente": "ECU 911 (Vistazo 19 dic 10:32)"
+    },
+    {
+      "lat": -2.29,
+      "lon": -80.84,
+      "lugar": "Vía Santa Elena–Ancón, sector Tambo (Santa Elena)",
+      "detalle": "19 dic: tramo cerrado (río Tambo desbordado) (ubicación aproximada).",
+      "fuente": "ECU 911 (Vistazo 19 dic 10:32)"
+    },
+    {
+      "lat": -1.6,
+      "lon": -80.74,
+      "lugar": "E15, Machalilla–Ayampe (Puerto López)",
+      "detalle": "19 dic: cierre (ubicación aproximada).",
+      "fuente": "ECU 911 (El Comercio 19 dic 13:10)"
+    },
+    {
+      "lat": -1.88,
+      "lon": -79.53,
+      "lugar": "E25 Babahoyo–Jujan (Babahoyo / Simón Bolívar)",
+      "detalle": "19 dic: agua de 45 a 53 cm sobre la calzada; CTE y Transvial desvían el tránsito (ubicación aproximada).",
+      "fuente": "El Comercio 19 dic 13:10"
+    },
+    {
+      "lat": -2.06,
+      "lon": -79.945,
+      "lugar": "Vía a Daule km 14,5 (Guayaquil)",
+      "detalle": "19 dic: socavón en la vía (ubicación aproximada).",
+      "fuente": "La República 19 dic 10:49"
     }
   ],
-  "fuentes": "SNGR (reporte de cuerpos hídricos n.º 590, corte 19:00 18 dic; Teleamazonas 18 dic 21:07), INAMHI (advertencia 93 hasta 19 dic 18:00; pronóstico 19 dic 07:00–19:00: Teleamazonas 18 dic 22:18, El Oriente 18 dic; Primicias 18 dic 16:56), Segura EP (Extra 18 dic 07:46; El Universo 18 dic 07:00 y 12:10; Vistazo 18 dic), ECU 911 y Manta (El Comercio 18 dic 08:50), vías (El Diario 18 dic 15:22), COE Samborondón (Extra 18 dic 16:25), INOCAR (El Comercio 16 dic; Primicias 16 y 17 dic), búsqueda sin reportes nuevos el 19 dic 06:10"
+  "fuentes": "SNGR (cuerpos hídricos: Teleamazonas 19 dic 08:00 y 18 dic 21:07; informe 153: Vistazo 19 dic 10:32), ECU 911 (El Comercio 19 dic 13:10; Metro Ecuador 19 dic 10:50; Vistazo 19 dic), INAMHI (El Comercio 19 dic 17:27), INOCAR/Segura EP (El Universo 19 dic 08:20), La República 19 dic, COE Samborondón (Extra 18 dic 16:25), El Universo 18 dic 12:10, El Diario 18 dic 15:22"
 }
