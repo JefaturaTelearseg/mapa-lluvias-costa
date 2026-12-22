@@ -1,47 +1,47 @@
 {
-  "actualizado": "2026-12-21T18:05:00-05:00",
-  "actualizado_texto": "lunes 21 dic 2026, 18:05",
+  "actualizado": "2026-12-22T06:15:00-05:00",
+  "actualizado_texto": "martes 22 dic 2026, 06:15",
   "alertas": [
     {
       "tipo": "aviso",
-      "texto": "INAMHI Advertencia N.º 94 vigente desde esta tarde hasta las 16:00 del viernes 25 dic: lluvias moderadas a fuertes en Esmeraldas, Santo Domingo, Los Ríos, Guayas, Manabí, Santa Elena y El Oro; tormentas en Guayaquil, Los Ríos y Santo Domingo."
+      "texto": "INAMHI Advertencia N.º 94 vigente hasta las 16:00 del viernes 25 dic: lluvias moderadas a fuertes en toda la Costa. Hoy martes, lluvias fuertes en Balao, Naranjal, Tenguel, El Empalme, Los Ríos (Quevedo, Buena Fe, Ventanas) y toda la costa de Manabí."
     },
     {
       "tipo": "desborde",
-      "texto": "SNGR (21 dic, 07:00): 23 ríos y esteros desbordados, 17 en Guayas y 6 en Los Ríos. En ruta: Balao, Tenguel, Milagro y Tixay (Troncal Sur), La Camarona y Chirimoya (vía a la Costa) y el río Daule en Colimes, Palestina y Santa Lucía; 29 más en aumento."
-    },
-    {
-      "tipo": "via",
-      "texto": "Cerradas (21 dic): E15 en La Rinconada (Ayampe) y Cinco Cerros (Puerto Cayo–Puerto López), Bahía–San Vicente en Alcatraz y Alóag–Santo Domingo km 83. E25 Babahoyo–Jujan con agua, solo livianos y buses."
+      "texto": "SNGR (21 dic, 07:00): 23 ríos y esteros desbordados (17 en Guayas, 6 en Los Ríos): Balao, Tenguel, Milagro, Tixay, La Camarona, Chirimoya y Daule (Colimes, Palestina, Santa Lucía). Madrugada del 22: Manta activó sirenas por desborde inminente del río Burro."
     },
     {
       "tipo": "inundacion",
-      "texto": "Lunes 21: acumulación de agua junto al malecón de Laurel (Daule); en Guayaquil solo calzadas mojadas (ATM); sin calles anegadas reportadas en Durán ni Samborondón."
+      "texto": "Madrugada 22 dic en Manabí: corrientes de agua en las av. 15 de Abril y Guayaquil (Portoviejo), sectores inundados en El Carmen, acumulación en Pedernales y Manta, lodo en Puerto López. Sin calles anegadas reportadas en Guayaquil, Durán ni Samborondón."
+    },
+    {
+      "tipo": "via",
+      "texto": "Cerradas: E15 en La Rinconada (Ayampe) y Cinco Cerros (Puerto Cayo–Puerto López), Bahía–San Vicente en Alcatraz y Alóag–Santo Domingo km 83 (reapertura prevista el 24 dic). Agua sobre Briceño–Canoa y deslizamiento parcial en San Lorenzo–El Aromo (Manta)."
     },
     {
       "tipo": "marea",
-      "texto": "Sin aguaje hoy; pleamar 3,80 m a las 16:04. Aguaje fuerte del 23 al 26 dic, con pleamares nocturnas de 4,47 m (23) a 4,68 m (26, 21:21) (INOCAR)."
+      "texto": "Pleamar de esta madrugada 4,17 m en Guayaquil, Durán y Samborondón (COE Nacional); siguiente ~17:17. Aguaje fuerte del 23 al 26 dic, con pleamares nocturnas de 4,47 m (23) a 4,68 m (26, 21:21) (INOCAR)."
     }
   ],
   "marea": {
-    "titulo": "Sin aguaje · pleamar de hoy 3,80 m a las 16:04",
-    "altura": "3,80 m",
-    "texto": "Sin aguaje hoy; la pleamar de hoy lunes en Guayaquil fue de 3,80 m a las 16:04. El aguaje de máxima intensidad va del miércoles 23 al sábado 26 dic (INOCAR), con las mareas más altas en la noche: 4,47 m el 23 a las 18:53, 4,57 m el 24 a las 19:46, 4,64 m el 25 a las 20:35 y 4,68 m el 26 a las 21:21. INOCAR advierte que pueden superarse por el calentamiento del mar, la lluvia y el caudal del río. Mar de fondo en la costa hasta el 26 dic.",
+    "titulo": "Previa al aguaje · pleamar de hoy 4,17 m (madrugada)",
+    "altura": "4,17 m",
+    "texto": "Sin aguaje todavía: el COE Nacional advirtió que las lluvias coincidían con la pleamar de la madrugada de hoy martes (mayor riesgo de 01:00 a 06:00), con 4,17 m en Guayaquil, Daule, Durán y Samborondón, 2,68 m en Machala y 3 m en Esmeraldas. La siguiente pleamar sería hacia las 17:17 (estimada). El aguaje de máxima intensidad va del miércoles 23 al sábado 26 dic (INOCAR), con las mareas más altas en la noche: 4,47 m el 23 a las 18:53, 4,57 m el 24 a las 19:46, 4,64 m el 25 a las 20:35 y 4,68 m el 26 a las 21:21. Pueden superarse por la lluvia y el caudal del río. Mar de fondo hasta el 26 dic.",
     "horas": [
       {
-        "dia": "Lun 21",
-        "hora": "16:04 (3,80 m)"
-      },
-      {
         "dia": "Mar 22",
-        "hora": "~17:15 (estimada)"
+        "hora": "madrugada (4,17 m) y ~17:17 (estimada)"
       },
       {
         "dia": "Mié 23",
         "hora": "06:05 (4,34 m) y 18:53 (4,47 m), inicio del aguaje"
+      },
+      {
+        "dia": "Jue 24",
+        "hora": "19:46 (4,57 m)"
       }
     ],
-    "nota": "Pleamar del 21 dic: 3,80 m a las 16:04 (El Universo 21 dic). Hora del 22 dic estimada (~) según Amaru (Studiofutbol 21 dic). Pleamares del 23 al 26 dic: INOCAR (El Comercio y El Universo 21 dic). El nivel observado puede ser mayor por lluvia y caudal del río. Evitar zonas bajas y esteros unas 2 h antes y después de la pleamar.",
+    "nota": "Pleamar de la madrugada del 22 dic: 4,17 m, gráfica del COE Nacional (Metro Ecuador 21 dic 22:04); hora exacta no publicada. Hora de la tarde del 22 estimada (~) según Amaru (Studiofutbol 21 dic). Pleamares del 23 al 26 dic: INOCAR (El Comercio y El Universo 21 dic). Evitar zonas bajas y esteros unas 2 h antes y después de la pleamar.",
     "zonas": [
       {
         "lat": -2.23,
@@ -74,7 +74,7 @@
         "titulo": "Puerto Bolívar y costa de El Oro"
       }
     ],
-    "zonas_texto": "Zona baja o cercana a esteros. Sin aguaje hoy, pero el aguaje de máxima intensidad va del 23 al 26 dic con pleamares nocturnas de hasta 4,68 m, y rige la advertencia de lluvias fuertes N.º 94. Con ríos desbordados en Balao, Tenguel y Milagro: precaución en Taura, Puná, Puerto Bolívar, el sur de Guayaquil y las riberas de Samborondón y Durán."
+    "zonas_texto": "Zona baja o cercana a esteros. Aún sin aguaje, pero la pleamar de esta madrugada llegó a 4,17 m con lluvia, y el aguaje de máxima intensidad va del 23 al 26 dic con pleamares nocturnas de hasta 4,68 m. Con ríos desbordados en Balao, Tenguel y Milagro: precaución en Taura, Puná, Puerto Bolívar, el sur de Guayaquil y las riberas de Samborondón y Durán."
   },
   "tramos": [
     {
@@ -82,7 +82,7 @@
       "riesgo": "alto",
       "nombre": "Troncal Sur: Durán – Machala – Arenillas",
       "clientes": "AQ1 y Biomar",
-      "situacion": "SNGR (21 dic, 07:00): siguen desbordados los ríos Balao y Tenguel, el río Milagro, el estero Los Monos y el río Venecia (Milagro) y el río Tixay (Naranjal); el río Yaguachi en aumento. En El Oro no hay ríos desbordados; colapso de alcantarilla en el km 26 de Arenillas–Las Lajas. INAMHI N.º 94: lluvias moderadas a fuertes en Guayas y El Oro hasta el 25 dic. Sin cierres de la Troncal reportados.",
+      "situacion": "SNGR (21 dic, 07:00): siguen desbordados los ríos Balao y Tenguel, el río Milagro, el estero Los Monos y el río Venecia (Milagro) y el río Tixay (Naranjal); el río Yaguachi en aumento. En El Oro no hay ríos desbordados; colapso de alcantarilla en el km 26 de Arenillas–Las Lajas. INAMHI: lluvias fuertes hoy en Balao, Naranjal y Tenguel, y alerta roja en El Guabo; Advertencia N.º 94 hasta el 25 dic. Sin cierres de la Troncal reportados.",
       "recomendacion": "Salir y circular con precaución; reducir la velocidad entre Taura, Naranjal, Balao, Tenguel y Machala, y en El Guabo, Pasaje y Arenillas; atención en los puentes de los ríos Balao y Tenguel; evitar los recintos de Jesús María y los bordes de esteros; no cruzar tramos con agua."
     },
     {
@@ -90,7 +90,7 @@
       "riesgo": "medio",
       "nombre": "Guayaquil, Samborondón y Durán",
       "clientes": "AQ1 y Biomar",
-      "situacion": "Guayaquil: lunes 21 con calzadas mojadas en la av. del Bombero, la vía a Daule (Santa Priscila, Mabe) y la Perimetral (ATM), sin calles anegadas reportadas. Samborondón: emergencia cantonal por lluvias (COE, 18 dic), sin calles anegadas reportadas. Durán: sin calles anegadas reportadas. INAMHI N.º 94: lluvias fuertes y tormentas en Guayaquil hasta el 25 dic. Aguaje fuerte del 23 al 26 dic con pleamares nocturnas de hasta 4,68 m.",
+      "situacion": "Guayaquil: sin calles anegadas reportadas en las últimas 36 h; el COE cantonal recomendó el 21 dic declarar la emergencia por 90 días. Samborondón: emergencia cantonal por lluvias (COE, 18 dic), sin calles anegadas reportadas. Durán: sin calles anegadas reportadas. El COE Nacional incluyó a Guayaquil, Durán y Samborondón en la alerta por lluvia y pleamar (4,17 m) de esta madrugada. Aguaje fuerte del 23 al 26 dic con pleamares nocturnas de hasta 4,68 m.",
       "recomendacion": "Salir y circular con precaución; si llueve, evitar Pascuales, Sauces, Bastión, la Perimetral, la av. 25 de Julio y el Guasmo en Guayaquil; en Samborondón, La Puntilla (Los Arcos, Entre Ríos, Diana Quintana) y Ciudad Celeste; en Durán, El Recreo y Primavera; desde el miércoles, atención a las zonas bajas en la noche por el aguaje; no cruzar calles, túneles ni pasos a desnivel con agua."
     },
     {
@@ -106,15 +106,15 @@
       "riesgo": "alto",
       "nombre": "Guayaquil – Manabí hasta Pedernales",
       "clientes": "AQ1 y Biomar",
-      "situacion": "ECU 911 / MTOP (21 dic): cerrada la E15 en La Rinconada (Ayampe) por calzada hundida y en Cinco Cerros (Puerto Cayo–Puerto López) por socavón, sin vía alterna; cerrada Bahía–San Vicente en Alcatraz (alternas Canoa–Jama y San Vicente–San Antonio). Pasos parciales en Tosagua–Bahía, Rocafuerte–Tosagua, Puerto Cayo–Manta, Canuto–Calceta, Santa Ana–Olmedo y Chamanga–Pedernales. Al norte, Luz y Libertad (Chamanga) reabierto; colapso de alcantarilla en el km 282 (Sálima, Muisne). INAMHI N.º 94: lluvias fuertes en Manabí y Esmeraldas.",
-      "recomendacion": "Salir y circular con precaución; no usar la ruta costera por Puerto Cayo, Puerto López y Ayampe; entre Bahía y San Vicente usar Canoa–Jama o San Vicente–San Antonio; reducir la velocidad en Tosagua, Rocafuerte, Calceta y Santa Ana; hacia Pedernales preferir la E383 o la E15 Jama–Pedernales; no cruzar quebradas ni tramos con agua."
+      "situacion": "Madrugada 22 dic: Manta activó sirenas por desborde inminente del río Burro y pidió evacuar zonas bajas; corrientes de agua en las av. 15 de Abril y Guayaquil (Portoviejo), sectores inundados en El Carmen, acumulación en Pedernales, afluente desbordado sobre la vía Briceño–Canoa y deslizamiento que bloquea parcialmente San Lorenzo–El Aromo. Siguen cerradas (21 dic) la E15 en La Rinconada (Ayampe) y Cinco Cerros (Puerto Cayo–Puerto López) y Bahía–San Vicente en Alcatraz; pasos parciales en Tosagua–Bahía, Rocafuerte–Tosagua, Puerto Cayo–Manta, Canuto–Calceta, Santa Ana–Olmedo y Chamanga–Pedernales. INAMHI: lluvias fuertes hoy en toda la costa de Manabí.",
+      "recomendacion": "Salir y circular con precaución; no usar la ruta costera por Puerto Cayo, Puerto López y Ayampe; entre Bahía y San Vicente usar San Vicente–San Antonio (Briceño–Canoa con agua); en Manta evitar las riberas del río Burro y las zonas bajas; reducir la velocidad en Portoviejo, Tosagua, Rocafuerte, Calceta y Santa Ana; hacia Pedernales preferir la E383 o la E15 Jama–Pedernales; no cruzar quebradas ni tramos con agua."
     },
     {
       "id": "quevedo",
       "riesgo": "alto",
       "nombre": "Guayaquil – Quevedo – Santo Domingo",
       "clientes": "AQ1",
-      "situacion": "SNGR (21 dic, 07:00): río Daule desbordado en Colimes, Palestina y Santa Lucía, río Pula (Daule), ríos Chicompe, Puca y Pucón (Balzar), Dos Bocas y estero Venega (Pedro Carbo); en Los Ríos, Caracol, San Pablo, Babahoyo, Chilintomo, Catarama y estero Hondo; en aumento los ríos Vinces y Baba. Acumulación de agua en Laurel (Daule). E25 Babahoyo–Jujan con 15 cm de agua en San Pedro (km 55): solo livianos y buses, puente Gemelo cerrado hacia Jujan. Cerrada Alóag–Santo Domingo en el km 83. INAMHI N.º 94: tormentas en Los Ríos y Santo Domingo.",
+      "situacion": "SNGR (21 dic, 07:00): río Daule desbordado en Colimes, Palestina y Santa Lucía (agua en el malecón y calles aledañas de Santa Lucía y Laurel), río Pula (Daule), ríos Chicompe, Puca y Pucón (Balzar), Dos Bocas y estero Venega (Pedro Carbo); en Los Ríos, Caracol, San Pablo, Babahoyo, Chilintomo, Catarama y estero Hondo. E25 Babahoyo–Jujan con agua: solo livianos y buses. Alóag–Santo Domingo cerrada en el km 83; el Gobierno prevé reabrirla el 24 dic. INAMHI: lluvias fuertes hoy en Quevedo, Buena Fe, Mocache, Valencia, Ventanas, El Empalme y Santo Domingo.",
       "recomendacion": "Salir y circular con precaución; reducir la velocidad entre Daule, Santa Lucía, Palestina, Colimes, Balzar, El Empalme, Buena Fe, Quevedo y Santo Domingo; evitar las riberas del Daule y Laurel con vehículos livianos; hacia Quito usar Santo Domingo–Los Bancos o La Concordia–Puerto Quito; no cruzar tramos con agua."
     }
   ],
@@ -258,6 +258,20 @@
       "lugar": "Río Babahoyo (Babahoyo)",
       "detalle": "Desbordado (SNGR 21 dic, 07:00) (ubicación aproximada).",
       "fuente": "SNGR, corte 07:00 21 dic (El Universo 21 dic 07:56; El Comercio 21 dic)"
+    },
+    {
+      "lat": -0.955,
+      "lon": -80.72,
+      "lugar": "Río Burro (Manta)",
+      "detalle": "22 dic, madrugada: el Municipio activó sirenas por desbordamiento inminente y pidió evacuar zonas cercanas al cauce y zonas bajas; también alerta por crecida del río Manta. Ya se desbordó el 18 dic (ubicación aproximada).",
+      "fuente": "Municipio de Manta (El Diario 22 dic 00:40)"
+    },
+    {
+      "lat": -0.53,
+      "lon": -80.44,
+      "lugar": "Afluente en Briceño, vía Briceño–Canoa (San Vicente)",
+      "detalle": "22 dic, madrugada: desbordamiento de un afluente que inunda la vía y complica la movilidad (ubicación aproximada).",
+      "fuente": "El Diario 22 dic 00:19"
     }
   ],
   "inundaciones": [
@@ -265,15 +279,15 @@
       "lat": -2.1355,
       "lon": -79.863,
       "lugar": "Entre Ríos, La Puntilla (Samborondón)",
-      "detalle": "21 dic, 18:05: sin calles anegadas reportadas en Samborondón; emergencia cantonal por lluvias hasta por 90 días (COE, 18 dic); aguaje fuerte del 23 al 26 dic. Último reporte con agua: desborde del río Daule en la ciudadela (SNGR, corte 30 nov) (ubicación aproximada).",
-      "fuente": "Búsqueda en medios 21 dic 18:05 sin reportes; COE de Samborondón (Extra, 18 dic 16:25); último con agua: SNGR, corte 30 nov 23:00 (Teleamazonas, 1 dic)"
+      "detalle": "22 dic, 06:15: sin calles anegadas reportadas en Samborondón; el COE Nacional lo incluyó en la alerta por lluvia y pleamar de 4,17 m de esta madrugada; emergencia cantonal por lluvias (COE, 18 dic); aguaje fuerte del 23 al 26 dic. Último reporte con agua: desborde del río Daule en la ciudadela (SNGR, corte 30 nov) (ubicación aproximada).",
+      "fuente": "Búsqueda en medios 22 dic 06:15 sin reportes; COE Nacional (Metro Ecuador 21 dic 22:04); COE de Samborondón (Extra, 18 dic); último con agua: SNGR, corte 30 nov 23:00 (Teleamazonas, 1 dic)"
     },
     {
       "lat": -2.165,
       "lon": -79.828,
       "lugar": "El Recreo (Durán)",
-      "detalle": "21 dic, 18:05: sin calles anegadas reportadas en Durán. Último reporte con calles anegadas en El Recreo: segunda etapa bajo el agua (13 nov); contraflujo en el alcantarillado por la crecida del Guayas (5 dic) (ubicación aproximada).",
-      "fuente": "Búsqueda en medios 21 dic 18:05 sin reportes; Metro Ecuador, 5 dic; último con calles: Radiocentro, 13 nov"
+      "detalle": "22 dic, 06:15: sin calles anegadas reportadas en Durán; el COE Nacional lo incluyó en la alerta por lluvia y pleamar de 4,17 m de esta madrugada. Último reporte con calles anegadas en El Recreo: segunda etapa bajo el agua (13 nov); contraflujo en el alcantarillado por la crecida del Guayas (5 dic) (ubicación aproximada).",
+      "fuente": "Búsqueda en medios 22 dic 06:15 sin reportes; COE Nacional (Metro Ecuador 21 dic 22:04); Metro Ecuador, 5 dic; último con calles: Radiocentro, 13 nov"
     },
     {
       "lat": -1.7,
@@ -281,6 +295,48 @@
       "lugar": "Malecón de Laurel (Daule)",
       "detalle": "21 dic: acumulación de agua en las calles cercanas al malecón de la parroquia Laurel, captada por cámaras del ECU 911 (ubicación aproximada).",
       "fuente": "ECU 911 (El Universo 21 dic 14:27)"
+    },
+    {
+      "lat": -1.71,
+      "lon": -79.99,
+      "lugar": "Malecón de Santa Lucía (Santa Lucía)",
+      "detalle": "21 dic: agua en el malecón y calles aledañas por la creciente del río Daule, captada por cámaras del ECU 911 (ubicación aproximada).",
+      "fuente": "ECU 911 (El Comercio 21 dic 08:48)"
+    },
+    {
+      "lat": -1.055,
+      "lon": -80.455,
+      "lugar": "Av. 15 de Abril y av. Guayaquil (Portoviejo)",
+      "detalle": "22 dic, madrugada: corrientes de agua por las calles; acumulación en Picoazá y agua con lodo en Juan Dama (Abdón Calderón) (ubicación aproximada).",
+      "fuente": "El Diario 22 dic 00:19"
+    },
+    {
+      "lat": -0.27,
+      "lon": -79.46,
+      "lugar": "Barrio Bellavista y El Maicito (El Carmen)",
+      "detalle": "22 dic, madrugada: sectores inundados en la parroquia 4 de Diciembre y agua en calles, patios y casas en El Maicito (Wilfrido Loor) (ubicación aproximada).",
+      "fuente": "El Diario 22 dic 00:19"
+    },
+    {
+      "lat": -0.07,
+      "lon": -80.05,
+      "lugar": "Pedernales (Pedernales)",
+      "detalle": "22 dic, madrugada: acumulación de agua en calles y patios (ubicación aproximada).",
+      "fuente": "El Diario 22 dic 00:19"
+    },
+    {
+      "lat": -0.95,
+      "lon": -80.73,
+      "lugar": "Manta (Manta)",
+      "detalle": "22 dic, madrugada: acumulación de agua en diferentes sectores de la ciudad; sin balance consolidado (ubicación aproximada).",
+      "fuente": "El Diario 22 dic 00:40"
+    },
+    {
+      "lat": -1.56,
+      "lon": -80.81,
+      "lugar": "Puerto López (Puerto López)",
+      "detalle": "22 dic, madrugada: calles y viviendas cubiertas de lodo; troncos, ramas y basura en las vías (ubicación aproximada).",
+      "fuente": "El Diario 22 dic 00:19"
     }
   ],
   "vias": [
@@ -351,8 +407,8 @@
       "lat": -0.32,
       "lon": -78.95,
       "lugar": "Alóag–Santo Domingo, km 83 (Santo Domingo)",
-      "detalle": "21 dic: cerrada en el km 83 por deslizamiento de rocas; alternas Santo Domingo–Los Bancos y Santo Domingo–La Concordia–Puerto Quito (ubicación aproximada).",
-      "fuente": "ECU 911 (Extra 21 dic 12:37; El Diario 21 dic 10:09); El Universo 21 dic 11:54"
+      "detalle": "21 dic: cerrada en el km 83 por deslizamiento de rocas; alternas Santo Domingo–Los Bancos y Santo Domingo–La Concordia–Puerto Quito. El Gobierno prevé reabrirla el 24 dic (ubicación aproximada).",
+      "fuente": "ECU 911 (Extra 21 dic 12:37; El Diario 21 dic 10:09); El Universo 21 dic 11:54; El Diario 21 dic"
     },
     {
       "lat": -1.45,
@@ -374,7 +430,21 @@
       "lugar": "E25 Arenillas–Las Lajas, km 26 (Arenillas)",
       "detalle": "21 dic: colapso de alcantarilla en el km 26+000 (ubicación aproximada).",
       "fuente": "El Universo 21 dic 11:54"
+    },
+    {
+      "lat": -1.04,
+      "lon": -80.86,
+      "lugar": "Vía San Lorenzo–El Aromo, hacia Manta (Manta)",
+      "detalle": "22 dic, madrugada: deslizamiento que bloquea parcialmente la vía (ubicación aproximada).",
+      "fuente": "El Diario 22 dic 00:19 y 00:40"
+    },
+    {
+      "lat": -0.5,
+      "lon": -80.45,
+      "lugar": "Vía Briceño–Canoa (San Vicente)",
+      "detalle": "22 dic, madrugada: inundada por el desborde de un afluente; problemas de movilidad (ubicación aproximada).",
+      "fuente": "El Diario 22 dic 00:19"
     }
   ],
-  "fuentes": "INAMHI Advertencia N.º 94 (El Comercio 21 dic 14:57; Vistazo 21 dic), SNGR corte 07:00 21 dic (El Universo y El Comercio 21 dic), ECU 911/MTOP (Extra 21 dic 12:37; El Universo 21 dic 11:54 y 10:42; El Diario 21 dic; Primicias 21 dic), Vistazo 20 dic 11:24, INOCAR (El Comercio y El Universo 21 dic), ATM y ECU 911 (El Universo 21 dic 14:27), COE Samborondón (Extra 18 dic)"
+  "fuentes": "INAMHI Advertencia N.º 94 y pronóstico del 22 dic (Extra 21 dic 17:58; El Diario 21 dic 21:22; Primicias 21 dic 13:27), COE Nacional (Metro Ecuador 21 dic 22:04), SNGR corte 07:00 21 dic (El Universo, El Comercio y El Diario 21 dic), ECU 911/MTOP (El Universo 21 dic 11:54; Primicias 21 dic 08:33; Extra 21 dic), El Diario Manabí y Manta (22 dic 00:19 y 00:40), INOCAR (El Comercio y El Universo 21 dic), COE de Guayaquil (El Diario 21 dic 22:18), COE Samborondón (Extra 18 dic)"
 }
