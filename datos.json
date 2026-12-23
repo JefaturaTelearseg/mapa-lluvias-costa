@@ -1,32 +1,32 @@
 {
-  "actualizado": "2026-12-23T06:15:00-05:00",
-  "actualizado_texto": "miércoles 23 dic 2026, 06:15",
+  "actualizado": "2026-12-23T18:15:00-05:00",
+  "actualizado_texto": "miércoles 23 dic 2026, 18:15",
   "alertas": [
     {
       "tipo": "aviso",
-      "texto": "INAMHI Advertencia N.º 94 vigente hasta las 16:00 del viernes 25 dic: lluvias moderadas a fuertes con tormentas en toda la Costa (Esmeraldas, Santo Domingo, Manabí, Los Ríos, Guayas, Santa Elena y El Oro)."
+      "texto": "INAMHI Advertencia N.º 94 vigente hasta las 16:00 del viernes 25 dic: lluvias fuertes a intensas con tormentas en la Costa; lo más intenso en la tarde, noche y madrugada (amenaza muy alta)."
     },
     {
       "tipo": "desborde",
-      "texto": "SNGR (22 dic, 07:00, último corte publicado): 18 ríos y esteros desbordados (11 en Guayas, 5 en Los Ríos, 1 en Esmeraldas, 1 en Manabí) y 29 en aumento: Daule (Colimes, Palestina, Santa Lucía), Milagro, Tixay (Naranjal), Balzar, Caracol y San Pablo (Babahoyo)."
+      "texto": "SNGR (23 dic): 21 ríos y esteros desbordados, 19 en la Costa (13 en Guayas, 6 en Los Ríos, 1 en Esmeraldas): Daule (Colimes, Palestina, Santa Lucía), Milagro, Tixay y San Jacinto (Naranjal), Balzar, Pedro Carbo y Babahoyo; Yaguachi y Guayas en Santa Ana con tendencia a subir."
     },
     {
       "tipo": "marea",
-      "texto": "Hoy empieza el aguaje fuerte (hasta el 26 dic): pleamar de 4,47 m a las 18:53; mañana 4,57 m a las 19:46; máxima 4,68 m el sábado 26 a las 21:21 (INOCAR). Evitar zonas bajas y esteros en la noche."
+      "texto": "Aguaje fuerte hasta el 26 dic: pleamar de hoy 4,47 m a las 18:53; Nochebuena 4,57 m a las 19:46; Navidad 4,64 m a las 20:35; sábado 4,68 m a las 21:21 (INOCAR). Hoy en la mañana la marea dejó agua en calles del centro y sur de Guayaquil."
     },
     {
       "tipo": "via",
-      "texto": "Noche del 22 dic: 8 vías cerradas, entre ellas Cuenca–Molleturo–Naranjal (km 96 y 103), Alóag–Santo Domingo (km 83) y Canoa–San Vicente; hoy cierre de la E20 Esmeraldas–Quinindé km 45 de 07:30 a 14:30 (MIT/ECU 911)."
+      "texto": "23 dic: 5 vías cerradas: Cuenca–Molleturo–Naranjal (km 96 y 103), ingreso E25 a Caracol–La Unión, Cañitas–Charapotó, San Vicente–Briceño y Alóag–Santo Domingo (km 82-83); Babahoyo–Jujan solo livianos (ECU 911)."
     },
     {
       "tipo": "inundacion",
-      "texto": "Noche del 22 dic: calles con agua en Sauces y Samanes (Guayaquil), en Amazonas y Samuel Cisneros (Durán) y trabajos de Amagua en Los Arcos (Samborondón)."
+      "texto": "Sin reportes nuevos de calles con agua en Durán y Samborondón el 23 dic; último: Amazonas y Samuel Cisneros (Durán) y trabajos de Amagua en Los Arcos (Samborondón), noche del 22 dic."
     }
   ],
   "marea": {
     "titulo": "Aguaje fuerte · pleamar de hoy 4,47 m (18:53)",
     "altura": "4,47 m",
-    "texto": "Hoy miércoles empieza el aguaje de máxima intensidad (INOCAR), que va hasta el sábado 26 dic con ocho pleamares de más de 4 m: hoy 4,34 m a las 06:05 y 4,47 m a las 18:53; jueves 4,38 m (07:01) y 4,57 m (19:46); viernes 4,40 m (07:54) y 4,64 m (20:35); sábado 4,40 m (08:44) y 4,68 m (21:21), la más alta. Las mareas nocturnas son las de mayor riesgo; si llueve en esas horas el agua de las calles tarda más en salir. Pueden superarse por la lluvia y el caudal del río. Oleaje y mar de fondo hasta el 26 dic.",
+    "texto": "Aguaje de máxima intensidad (INOCAR) hasta el sábado 26 dic con ocho pleamares de más de 4 m: hoy 4,34 m a las 06:05 (dejó agua en calles del centro y sur de Guayaquil) y 4,47 m a las 18:53; jueves 24 4,38 m (07:01) y 4,57 m (19:46); viernes 25 4,40 m (07:54) y 4,64 m (20:35); sábado 26 4,40 m (08:44) y 4,68 m (21:21), la más alta. Las mareas nocturnas coinciden con las horas de lluvia más intensa que prevé el INAMHI; si llueve en esas horas el agua de las calles tarda más en salir. Oleaje y mar de fondo hasta el 26 dic.",
     "horas": [
       {
         "dia": "Mié 23",
@@ -41,7 +41,7 @@
         "hora": "07:54 (4,40 m) y 20:35 (4,64 m)"
       }
     ],
-    "nota": "Pleamares del 23 al 26 dic: INOCAR (Extra 22 dic 11:58; El Comercio 22 dic). Anoche la pleamar fue de 4,32 m a las 17:56 (INOCAR, El Universo 22 dic 21:06). Evitar zonas bajas y esteros unas 2 h antes y después de la pleamar.",
+    "nota": "Pleamares del 23 al 26 dic: INOCAR (Extra 22 dic 11:58 y 23 dic 12:21; El Universo 23 dic 07:17). Evitar zonas bajas y esteros unas 2 h antes y después de la pleamar.",
     "zonas": [
       {
         "lat": -2.23,
@@ -82,189 +82,161 @@
       "riesgo": "alto",
       "nombre": "Troncal Sur: Durán – Machala – Arenillas",
       "clientes": "AQ1 y Biomar",
-      "situacion": "SNGR (22 dic, 07:00): siguen desbordados el río Milagro, el estero Los Monos y el río Venecia (Milagro) y el río Tixay (Naranjal); el río Yaguachi y Los Amarillos (Simón Bolívar) con tendencia a subir. Cuenca–Molleturo–Naranjal cerrada en los km 96 y 103 por deslizamientos (noche 22 dic; alternas Cuenca–Girón–Pasaje o El Triunfo–La Troncal–Cochancay). En El Oro, alcantarilla colapsada en el km 26 de Arenillas–Las Lajas. Aguaje fuerte desde hoy en los esteros de Taura y Puerto Bolívar. INAMHI N.º 94 hasta el 25 dic. Sin cierres de la Troncal reportados.",
-      "recomendacion": "Salir y circular con precaución; reducir la velocidad entre Taura, Naranjal, Balao, Tenguel y Machala, y en El Guabo, Pasaje y Arenillas; atención en el paso por Milagro y Yaguachi; no usar Cuenca–Molleturo–Naranjal; evitar los bordes de esteros en las pleamares nocturnas del aguaje; no cruzar tramos con agua."
+      "situacion": "SNGR (23 dic): siguen desbordados el río Milagro, el estero Los Monos y el río Venecia (Milagro) y el río Tixay y el estero San Jacinto (Naranjal); el río Yaguachi y Los Amarillos (Simón Bolívar) con tendencia a subir. Cuenca–Molleturo–Naranjal sigue cerrada en los km 96 y 103 (alterna El Triunfo–La Troncal–Cochancay). En El Oro, paso parcial en Saracay–Balsas (socavón), Balsas–Río Pindo, Cerro Azul–Paccha y Portovelo–Salatí. Aguaje fuerte en los esteros de Taura y Puerto Bolívar hasta el 26 dic. INAMHI N.º 94 hasta el 25 dic. Sin cierres de la Troncal reportados.",
+      "recomendacion": "Salir y circular con precaución; reducir la velocidad entre Taura, Naranjal, Balao, Tenguel y Machala, y en El Guabo, Pasaje y Arenillas; atención en el paso por Milagro y Yaguachi; no usar Cuenca–Molleturo–Naranjal; hacia la parte alta de El Oro circular despacio por Saracay–Balsas; evitar los bordes de esteros en las pleamares nocturnas; no cruzar tramos con agua."
     },
     {
       "id": "urb",
       "riesgo": "medio",
       "nombre": "Guayaquil, Samborondón y Durán",
       "clientes": "AQ1 y Biomar",
-      "situacion": "Guayaquil: en la noche del 22 dic Segura EP reportó agua sobre todo en Sauces y Samanes (34 puntos monitoreados hasta las 19:00); a las 20:03 el ECU 911 vio agua en la calle 26 y la G y en Sauces 6; en la mañana hubo acumulación en Los Ceibos, Urdesa, Miraflores, av. del Bombero y av. Barcelona. Durán: calles con agua en Amazonas y Samuel Cisneros (22 dic, noche). Samborondón: Amagua limpió conductos en Los Arcos; emergencia cantonal por 90 días. Hoy empieza el aguaje fuerte: pleamar de 4,47 m a las 18:53.",
-      "recomendacion": "Salir y circular con precaución; en Guayaquil evitar con lluvia Sauces, Samanes, la av. del Bombero, la av. Barcelona, Urdesa, Los Ceibos, Pascuales y la av. 25 de Julio; en Samborondón, La Puntilla (Los Arcos, Entre Ríos, Diana Quintana) y Ciudad Celeste; en Durán, El Recreo, Primavera y el centro; en las noches del 23 al 26 dic (aguaje) evitar zonas bajas entre las 17:00 y las 23:00; no cruzar calles, túneles ni pasos a desnivel con agua."
+      "situacion": "Guayaquil: hoy 23 dic en la mañana la pleamar de 4,34 m dejó agua en calles del centro y sur (Colón e Ismael Pérez Pazmiño, calle 29 y Capitán Nájera, Malecón y Loja; ECU 911); anoche hubo agua en Sauces y Samanes. Durán: último reporte, agua en Amazonas y Samuel Cisneros (22 dic, noche); hoy el INAMHI previó lluvias moderadas. Samborondón: sin calles anegadas reportadas hoy; Amagua trabajó en Los Arcos el 22 en la noche; emergencia cantonal por 90 días. Pleamares nocturnas: hoy 4,47 m (18:53), jueves 4,57 m (19:46), viernes 4,64 m (20:35).",
+      "recomendacion": "Salir y circular con precaución; en Guayaquil evitar con lluvia o marea alta el Malecón y las calles bajas del centro y sur, Sauces, Samanes, la av. del Bombero, la av. Barcelona, Urdesa y la av. 25 de Julio; en Samborondón, La Puntilla (Los Arcos, Entre Ríos, Diana Quintana) y Ciudad Celeste; en Durán, El Recreo, Primavera y el centro; en las noches del 23 al 26 dic (aguaje) evitar zonas bajas entre las 17:00 y las 23:00; no cruzar calles, túneles ni pasos a desnivel con agua."
     },
     {
       "id": "costa",
       "riesgo": "alto",
       "nombre": "Vía a la Costa y Ruta del Spondylus",
       "clientes": "Biomar (AQ1 hasta Chongón y Cerecita)",
-      "situacion": "E40 Guayaquil–Santa Elena sin cierres reportados. Ruta del Spondylus con paso parcial (ECU 911, 22 dic): deslizamientos en Playa Bruja, donde se perdió el carril del lado del mar, y socavón en Ayangue; en el sur de Manabí, limpieza de deslizamientos entre Puerto Cayo, Puerto López y La Rinconada. INAMHI N.º 94: lluvias en Santa Elena hasta el 25 dic; oleaje y aguaje fuerte hasta el 26 dic.",
-      "recomendacion": "Salir y circular con precaución en la Vía a la Costa, en especial entre Chongón, Cerecita y Progreso; hacia Santa Elena por la E40; en la Ruta del Spondylus circular solo lo necesario y despacio en Playa Bruja y Ayangue; hacia Puerto López tomar la ruta por Jipijapa; no cruzar ríos ni tramos con agua."
+      "situacion": "E40 Guayaquil–Santa Elena sin cierres reportados. En los listados del ECU 911 del 23 dic no figuran vías de Santa Elena; el 22 dic había paso por un carril en Playa Bruja y Ayangue por deslizamientos y socavón. Machalilla–Ayampe–límite con Santa Elena solo para livianos. INAMHI N.º 94: lluvias fuertes en Santa Elena hasta el 25 dic; oleaje y aguaje fuerte hasta el 26 dic.",
+      "recomendacion": "Salir y circular con precaución en la Vía a la Costa, en especial entre Chongón, Cerecita y Progreso; hacia Santa Elena por la E40; en la Ruta del Spondylus circular solo lo necesario y despacio en Playa Bruja y Ayangue; hacia Puerto López con pesados tomar la ruta por Jipijapa; no cruzar ríos ni tramos con agua."
     },
     {
       "id": "manabi",
       "riesgo": "alto",
       "nombre": "Guayaquil – Manabí hasta Pedernales",
       "clientes": "AQ1 y Biomar",
-      "situacion": "MIT/ECU 911 (noche del 22 dic): cerrada Canoa–San Vicente por deslizamiento a la altura del hotel Cielo del Pacífico (alterna E15 Canoa–Jama o E383 San Vicente–San Antonio); en la mañana del 22 también estaban cerradas Bahía–San Vicente (río Napo sobre el puente de Charco) y Charapotó–San Clemente (Carlitas km 9), que ya no figuran en la lista de cierres de la noche. Lodo y palizada en Cañitas–Charapotó. SNGR: río Maicito desbordado en El Carmen; inundaciones en Picoazá (Portoviejo) y por el río El Palmar en Pedernales; río Burro en alerta en Manta.",
-      "recomendacion": "Salir y circular con precaución; no usar la ruta costera por Puerto Cayo, Puerto López y Ayampe; entre Bahía y San Vicente usar la E383 San Vicente–San Antonio y hacia Jama la E15 Canoa–Jama; en Sucre usar Correagua en lugar de Cañitas–Charapotó; en Manta evitar las riberas del río Burro; reducir la velocidad en Portoviejo, Tosagua, Rocafuerte, Calceta y El Carmen; hacia Pedernales preferir la E383 o Jama–Pedernales; no cruzar quebradas ni tramos con agua."
+      "situacion": "ECU 911 (23 dic): cerradas Cañitas–Charapotó (lodo y palizada; alterna Correagua) y San Vicente–Briceño (trabajos preventivos en el puente Alcatraz); Canoa–San Vicente con un carril o cerrada según el reporte (deslizamiento junto al hotel Cielo del Pacífico). Paso parcial por socavones en Tosagua–Bahía (km 5, Verdún), Rocafuerte–Tosagua (km 187), Canuto–Calceta, Santa Ana–Olmedo y Chamanga–Pedernales; Puerto Cayo–Manta restringida por deslizamiento; Machalilla–Ayampe solo livianos.",
+      "recomendacion": "Salir y circular con precaución; no usar la ruta costera entre Puerto Cayo, Puerto López y Ayampe con pesados; entre San Vicente y Canoa usar la E383 San Vicente–San Antonio o la E15 Canoa–Jama; en Sucre usar Correagua en lugar de Cañitas–Charapotó; reducir la velocidad en Tosagua, Rocafuerte, Calceta, Bahía y Santa Ana por socavones; hacia Pedernales preferir la E383 o Jama–Pedernales; no cruzar quebradas ni tramos con agua."
     },
     {
       "id": "quevedo",
       "riesgo": "alto",
       "nombre": "Guayaquil – Quevedo – Santo Domingo",
       "clientes": "AQ1",
-      "situacion": "SNGR (22 dic, 07:00): río Daule desbordado en Colimes, Palestina y Santa Lucía, río Pula (Daule) y ríos Chicompe, Puca y Pucón (Balzar); en Los Ríos, Caracol, San Pablo, Chilintomo y estero El Jobo (Babahoyo) y estero Hondo (Puebloviejo). E25 Babahoyo–Jujan con agua de La Carmela a Jujan; ingreso desde la E25 a Caracol–La Unión cerrado por erosión. Alóag–Santo Domingo cerrada en el km 83 (85 % de escombros retirados; alterna Las Mercedes–Los Bancos); río Ompe desbordado en La Concordia.",
-      "recomendacion": "Salir y circular con precaución; reducir la velocidad entre Daule, Santa Lucía, Palestina, Colimes, Balzar, El Empalme, Buena Fe, Quevedo y Santo Domingo; evitar las riberas del Daule y Laurel con vehículos livianos; hacia Quito usar Las Mercedes–Los Bancos o La Concordia–Puerto Quito; no cruzar tramos con agua."
+      "situacion": "SNGR (23 dic): río Daule desbordado en Colimes (Perinao), Palestina (Las Riberas) y Santa Lucía; ríos Chicompe, Puca, Macul y Pucón (Balzar); río Bachillero (Pedro Carbo); en Los Ríos, Caracol, San Pablo y Chilintomo y estero El Jobo (Babahoyo), Correntoso (Baba) y estero Hondo (Puebloviejo); Vinces y Quinsaloma con tendencia a subir. Babahoyo–Jujan solo livianos (agua en dos carriles); Babahoyo–Montalvo con agua en la calzada; ingreso desde la E25 a Caracol–La Unión cerrado. Alóag–Santo Domingo sigue cerrada en el km 82-83 (alterna Las Mercedes–Los Bancos).",
+      "recomendacion": "Salir y circular con precaución; reducir la velocidad entre Daule, Santa Lucía, Palestina, Colimes, Balzar, El Empalme, Buena Fe, Quevedo y Santo Domingo; en Babahoyo usar los puentes Los Gemelos con livianos; hacia Quito usar Las Mercedes–Los Bancos o La Concordia–Puerto Quito; no cruzar tramos con agua."
     }
   ],
   "desbordes": [
     {
-      "lat": -1.7,
-      "lon": -79.93,
-      "lugar": "Río Pula, Laurel (Daule)",
-      "detalle": "Sigue desbordado (SNGR 22 dic, 07:00) (ubicación aproximada).",
-      "fuente": "SNGR, corte 07:00 22 dic (El Universo 22 dic 07:47; Extra 22 dic 10:20)"
-    },
-    {
       "lat": -2.12,
       "lon": -79.6,
       "lugar": "Estero Los Monos (Milagro)",
-      "detalle": "Sigue desbordado (SNGR 22 dic, 07:00) (ubicación aproximada).",
-      "fuente": "SNGR, corte 07:00 22 dic (El Universo 22 dic 07:47; Extra 22 dic 10:20)"
+      "detalle": "Sigue desbordado (SNGR 23 dic) (ubicación aproximada).",
+      "fuente": "SNGR, informe del 23 dic (Metro Ecuador 23 dic 15:55)"
     },
     {
       "lat": -2.05,
       "lon": -79.52,
       "lugar": "Río Venecia, Roberto Astudillo (Milagro)",
-      "detalle": "Sigue desbordado (SNGR 22 dic, 07:00) (ubicación aproximada).",
-      "fuente": "SNGR, corte 07:00 22 dic (El Universo 22 dic 07:47; Extra 22 dic 10:20)"
-    },
-    {
-      "lat": -2.6,
-      "lon": -79.6,
-      "lugar": "Río Tixay, Jesús María (Naranjal)",
-      "detalle": "Sigue desbordado (SNGR 22 dic, 07:00) (ubicación aproximada).",
-      "fuente": "SNGR, corte 07:00 22 dic (El Universo 22 dic 07:47; Extra 22 dic 10:20)"
-    },
-    {
-      "lat": -1.76,
-      "lon": -79.49,
-      "lugar": "Río San Pablo, Clemente Baquerizo (Babahoyo)",
-      "detalle": "Sigue desbordado (SNGR 22 dic, 07:00) (ubicación aproximada).",
-      "fuente": "SNGR, corte 07:00 22 dic (El Universo 22 dic 07:47; Extra 22 dic 10:20)"
-    },
-    {
-      "lat": -1.94,
-      "lon": -79.55,
-      "lugar": "Río Chilintomo, Febres Cordero (Babahoyo)",
-      "detalle": "Sigue desbordado (SNGR 22 dic, 07:00) (ubicación aproximada).",
-      "fuente": "SNGR, corte 07:00 22 dic (El Universo 22 dic 07:47; Extra 22 dic 10:20)"
-    },
-    {
-      "lat": -1.55,
-      "lon": -79.53,
-      "lugar": "Estero Hondo, Puerto Pechiche (Puebloviejo)",
-      "detalle": "Sigue desbordado (SNGR 22 dic, 07:00) (ubicación aproximada).",
-      "fuente": "SNGR, corte 07:00 22 dic (El Universo 22 dic 07:47; Extra 22 dic 10:20)"
+      "detalle": "Sigue desbordado (SNGR 23 dic) (ubicación aproximada).",
+      "fuente": "SNGR, informe del 23 dic (Metro Ecuador 23 dic 15:55)"
     },
     {
       "lat": -2.13,
       "lon": -79.585,
       "lugar": "Río Milagro (Milagro)",
-      "detalle": "Sigue desbordado (SNGR 22 dic, 07:00) (ubicación aproximada).",
-      "fuente": "SNGR, corte 07:00 22 dic (El Universo 22 dic 07:47; Extra 22 dic 10:20)"
+      "detalle": "Sigue desbordado (SNGR 23 dic) (ubicación aproximada).",
+      "fuente": "SNGR, informe del 23 dic (Metro Ecuador 23 dic 15:55)"
+    },
+    {
+      "lat": -2.6,
+      "lon": -79.6,
+      "lugar": "Río Tixay, Jesús María (Naranjal)",
+      "detalle": "Sigue desbordado (SNGR 23 dic) (ubicación aproximada).",
+      "fuente": "SNGR, informe del 23 dic (Metro Ecuador 23 dic 15:55)"
+    },
+    {
+      "lat": -2.67,
+      "lon": -79.62,
+      "lugar": "Estero San Jacinto (Naranjal)",
+      "detalle": "Desbordado (SNGR 23 dic) (ubicación aproximada).",
+      "fuente": "SNGR, informe del 23 dic (Metro Ecuador 23 dic 15:55)"
     },
     {
       "lat": -1.365,
       "lon": -79.906,
-      "lugar": "Ríos Chicompe, Puca y Pucón (Balzar)",
-      "detalle": "Sigue desbordado (SNGR 22 dic, 07:00) (ubicación aproximada).",
-      "fuente": "SNGR, corte 07:00 22 dic (El Universo 22 dic 07:47; Extra 22 dic 10:20)"
+      "lugar": "Ríos Chicompe, Puca, Macul y Pucón (Balzar)",
+      "detalle": "Sigue desbordado (SNGR 23 dic) (ubicación aproximada).",
+      "fuente": "SNGR, informe del 23 dic (Metro Ecuador 23 dic 15:55)"
     },
     {
       "lat": -1.545,
       "lon": -80.012,
-      "lugar": "Río Daule (Colimes)",
-      "detalle": "Sigue desbordado (SNGR 22 dic, 07:00) (ubicación aproximada).",
-      "fuente": "SNGR, corte 07:00 22 dic (El Universo 22 dic 07:47; Extra 22 dic 10:20)"
+      "lugar": "Río Daule, recinto Perinao (Colimes)",
+      "detalle": "Sigue desbordado (SNGR 23 dic) (ubicación aproximada).",
+      "fuente": "SNGR, informe del 23 dic (Metro Ecuador 23 dic 15:55)"
     },
     {
       "lat": -1.6,
       "lon": -79.98,
-      "lugar": "Río Daule (Palestina)",
-      "detalle": "Sigue desbordado (SNGR 22 dic, 07:00) (ubicación aproximada).",
-      "fuente": "SNGR, corte 07:00 22 dic (El Universo 22 dic 07:47; Extra 22 dic 10:20)"
+      "lugar": "Río Daule, Las Riberas (Palestina)",
+      "detalle": "Sigue desbordado (SNGR 23 dic) (ubicación aproximada).",
+      "fuente": "SNGR, informe del 23 dic (Metro Ecuador 23 dic 15:55)"
     },
     {
       "lat": -1.71,
       "lon": -79.99,
       "lugar": "Río Daule (Santa Lucía)",
-      "detalle": "Sigue desbordado (SNGR 22 dic, 07:00) (ubicación aproximada).",
-      "fuente": "SNGR, corte 07:00 22 dic (El Universo 22 dic 07:47; Extra 22 dic 10:20)"
+      "detalle": "Sigue desbordado (SNGR 23 dic) (ubicación aproximada).",
+      "fuente": "SNGR, informe del 23 dic (Metro Ecuador 23 dic 15:55)"
+    },
+    {
+      "lat": -1.82,
+      "lon": -80.23,
+      "lugar": "Río Bachillero, Sabanilla (Pedro Carbo)",
+      "detalle": "Desbordado (SNGR 23 dic) (ubicación aproximada).",
+      "fuente": "SNGR, informe del 23 dic (Metro Ecuador 23 dic 15:55)"
     },
     {
       "lat": -1.69,
       "lon": -79.55,
-      "lugar": "Río Caracol, La Uva y Cañaveral (Babahoyo)",
-      "detalle": "Sigue desbordado (SNGR 22 dic, 07:00) (ubicación aproximada).",
-      "fuente": "SNGR, corte 07:00 22 dic (El Universo 22 dic 07:47; Extra 22 dic 10:20)"
+      "lugar": "Río Caracol (Babahoyo)",
+      "detalle": "Sigue desbordado (SNGR 23 dic) (ubicación aproximada).",
+      "fuente": "SNGR, informe del 23 dic (Metro Ecuador 23 dic 15:55)"
     },
     {
-      "lat": -1.8,
-      "lon": -79.53,
-      "lugar": "Río Babahoyo (Babahoyo)",
-      "detalle": "Sigue desbordado (SNGR 22 dic, 07:00) (ubicación aproximada).",
-      "fuente": "SNGR, corte 07:00 22 dic (El Universo 22 dic 07:47; Extra 22 dic 10:20)"
+      "lat": -1.76,
+      "lon": -79.49,
+      "lugar": "Río San Pablo (Babahoyo)",
+      "detalle": "Sigue desbordado (SNGR 23 dic) (ubicación aproximada).",
+      "fuente": "SNGR, informe del 23 dic (Metro Ecuador 23 dic 15:55)"
     },
     {
-      "lat": -0.955,
-      "lon": -80.72,
-      "lugar": "Río Burro (Manta)",
-      "detalle": "22 dic, madrugada: el Municipio activó sirenas por desbordamiento inminente y pidió evacuar zonas cercanas al cauce y zonas bajas; también alerta por crecida del río Manta. Ya se desbordó el 18 dic (ubicación aproximada).",
-      "fuente": "Municipio de Manta (El Diario 22 dic 00:40)"
-    },
-    {
-      "lat": -0.53,
-      "lon": -80.44,
-      "lugar": "Río Napo, puente de Charco, vía Bahía–San Vicente–Canoa (San Vicente)",
-      "detalle": "22 dic: el río Napo se desbordó sobre el puente de Charco; la vía Bahía–San Vicente–Canoa está cerrada (ubicación aproximada).",
-      "fuente": "ECU 911 (El Universo 22 dic 12:26; Notimundo 22 dic)"
+      "lat": -1.94,
+      "lon": -79.55,
+      "lugar": "Río Chilintomo (Babahoyo)",
+      "detalle": "Sigue desbordado (SNGR 23 dic) (ubicación aproximada).",
+      "fuente": "SNGR, informe del 23 dic (Metro Ecuador 23 dic 15:55)"
     },
     {
       "lat": -1.83,
       "lon": -79.5,
       "lugar": "Estero El Jobo (Babahoyo)",
-      "detalle": "Desbordado (SNGR 22 dic, 07:00) (ubicación aproximada).",
-      "fuente": "SNGR, corte 07:00 22 dic (El Universo 22 dic 07:47; Extra 22 dic 10:20)"
+      "detalle": "Sigue desbordado (SNGR 23 dic) (ubicación aproximada).",
+      "fuente": "SNGR, informe del 23 dic (Metro Ecuador 23 dic 15:55)"
     },
     {
-      "lat": -0.27,
-      "lon": -79.46,
-      "lugar": "Río Maicito (El Carmen)",
-      "detalle": "Desbordado (SNGR 22 dic, 07:00); en la madrugada inundó El Maicito (ubicación aproximada).",
-      "fuente": "SNGR, corte 07:00 22 dic (El Universo 22 dic 07:47; Extra 22 dic 10:20)"
+      "lat": -1.78,
+      "lon": -79.67,
+      "lugar": "Río Correntoso, El Guayabo (Baba)",
+      "detalle": "Desbordado (SNGR 23 dic) (ubicación aproximada).",
+      "fuente": "SNGR, informe del 23 dic (Metro Ecuador 23 dic 15:55)"
     },
     {
-      "lat": 0.33,
-      "lon": -79.47,
-      "lugar": "Río Mache, Crisanto Vera (Quinindé)",
-      "detalle": "Desbordado (SNGR 22 dic, 07:00); inundó el sector Crisanto Vera (ubicación aproximada).",
-      "fuente": "SNGR, corte 07:00 22 dic (El Universo 22 dic 07:47; Extra 22 dic 10:20); Metro Ecuador 22 dic 07:42"
+      "lat": -1.55,
+      "lon": -79.53,
+      "lugar": "Estero Hondo, Puerto Pechiche (Puebloviejo)",
+      "detalle": "Sigue desbordado (SNGR 23 dic) (ubicación aproximada).",
+      "fuente": "SNGR, informe del 23 dic (Metro Ecuador 23 dic 15:55)"
     },
     {
-      "lat": -0.07,
-      "lon": -80.04,
-      "lugar": "Río El Palmar (Pedernales)",
-      "detalle": "Noche del 21 al 22 dic: desborde que provocó una inundación (ubicación aproximada).",
-      "fuente": "SNGR (Metro Ecuador 22 dic 07:42)"
-    },
-    {
-      "lat": 0.0,
-      "lon": -79.39,
-      "lugar": "Río Ompe, La Villegas (La Concordia)",
-      "detalle": "Noche del 21 al 22 dic: desborde en el sector La Villegas (ubicación aproximada).",
-      "fuente": "SNGR (Metro Ecuador 22 dic 07:42)"
+      "lat": 1.07,
+      "lon": -79.41,
+      "lugar": "Río Rioverde, sector Palestina (Rioverde)",
+      "detalle": "Desbordado (SNGR 23 dic) (ubicación aproximada).",
+      "fuente": "SNGR, informe del 23 dic (Metro Ecuador 23 dic 15:55)"
     }
   ],
   "inundaciones": [
@@ -272,71 +244,22 @@
       "lat": -2.1405,
       "lon": -79.8655,
       "lugar": "Los Arcos, La Puntilla (Samborondón)",
-      "detalle": "22 dic, noche: con la lluvia, Amagua limpió conductos en el sector Los Arcos, punto crítico de inundación; no se reportan calles intransitables. Emergencia cantonal por 90 días; aguaje fuerte del 23 al 26 dic (ubicación aproximada).",
-      "fuente": "Amagua (El Universo 22 dic 21:06); COE de Samborondón (Extra 22 dic 10:20)"
+      "detalle": "Último reporte: 22 dic, noche, Amagua limpió conductos en Los Arcos, punto crítico de inundación; sin calles anegadas reportadas en Samborondón el 23 dic (búsqueda 18:15). Emergencia cantonal por 90 días; aguaje fuerte hasta el 26 dic (ubicación aproximada).",
+      "fuente": "Amagua (El Universo 22 dic 21:06); COE de Samborondón (Extra 18 dic)"
     },
     {
       "lat": -2.172,
       "lon": -79.83,
       "lugar": "Amazonas y Samuel Cisneros (Durán)",
-      "detalle": "22 dic, noche: calles con agua en Amazonas y Samuel Cisneros tras la lluvia; aguaje fuerte del 23 al 26 dic (ubicación aproximada).",
-      "fuente": "El Universo 22 dic 21:06"
+      "detalle": "Último reporte: 22 dic, noche, calles con agua tras la lluvia (ECU 911); sin reportes nuevos en Durán el 23 dic (búsqueda 18:15); aguaje fuerte hasta el 26 dic (ubicación aproximada).",
+      "fuente": "ECU 911 (El Universo 22 dic 21:06)"
     },
     {
-      "lat": -1.055,
-      "lon": -80.455,
-      "lugar": "Picoazá y av. 15 de Abril (Portoviejo)",
-      "detalle": "Noche del 21 al 22 dic: inundación en Picoazá por desborde de una quebrada (SNGR); corrientes de agua por las av. 15 de Abril y Guayaquil (ubicación aproximada).",
-      "fuente": "SNGR (Metro Ecuador 22 dic 07:42); El Diario 22 dic 00:19"
-    },
-    {
-      "lat": -0.27,
-      "lon": -79.46,
-      "lugar": "Barrio Bellavista y El Maicito (El Carmen)",
-      "detalle": "22 dic, madrugada: sectores inundados en la parroquia 4 de Diciembre y agua en calles, patios y casas en El Maicito (Wilfrido Loor) (ubicación aproximada).",
-      "fuente": "El Diario 22 dic 00:19"
-    },
-    {
-      "lat": -0.07,
-      "lon": -80.05,
-      "lugar": "Pedernales (Pedernales)",
-      "detalle": "22 dic, madrugada: acumulación de agua en calles y patios (ubicación aproximada).",
-      "fuente": "El Diario 22 dic 00:19"
-    },
-    {
-      "lat": -0.95,
-      "lon": -80.73,
-      "lugar": "Manta (Manta)",
-      "detalle": "22 dic, madrugada: acumulación de agua en diferentes sectores de la ciudad; sin balance consolidado (ubicación aproximada).",
-      "fuente": "El Diario 22 dic 00:40"
-    },
-    {
-      "lat": -1.56,
-      "lon": -80.81,
-      "lugar": "Puerto López (Puerto López)",
-      "detalle": "22 dic, madrugada: calles y viviendas cubiertas de lodo; troncos, ramas y basura en las vías (ubicación aproximada).",
-      "fuente": "El Diario 22 dic 00:19"
-    },
-    {
-      "lat": -2.17,
-      "lon": -79.93,
-      "lugar": "Los Ceibos, Urdesa, Miraflores y av. del Bombero (Guayaquil)",
-      "detalle": "22 dic, mañana y mediodía: lluvia persistente con acumulación de agua en la av. Leopoldo Carrera (Los Ceibos), av. del Rotarismo y V. E. Estrada (Urdesa), Miraflores, av. del Bombero y av. Barcelona (túnel San Eduardo y puente de la 17); congestión vehicular (ubicación aproximada).",
-      "fuente": "Segura EP (El Comercio 22 dic 13:10; El Universo 22 dic 12:31)"
-    },
-    {
-      "lat": 0.96,
-      "lon": -79.65,
-      "lugar": "Propicia 2 (Esmeraldas)",
-      "detalle": "Noche del 21 al 22 dic: inundación en el sector; deslizamiento cerca del Club Unión (ubicación aproximada).",
-      "fuente": "SNGR (Metro Ecuador 22 dic 07:42)"
-    },
-    {
-      "lat": -1.8,
-      "lon": -79.53,
-      "lugar": "Barreiro Viejo (Babahoyo)",
-      "detalle": "Noche del 21 al 22 dic: vendaval con inundaciones y árboles caídos (ubicación aproximada).",
-      "fuente": "SNGR (Metro Ecuador 22 dic 07:42)"
+      "lat": -2.195,
+      "lon": -79.895,
+      "lugar": "Centro y sur, Malecón y calle Loja, calle 29 y Capitán Nájera (Guayaquil)",
+      "detalle": "23 dic, mañana: con la pleamar de 4,34 m (06:05) hubo acumulación de agua en Colón e Ismael Pérez Pazmiño, calle 29 y Capitán Nájera y el Malecón a la altura de la calle Loja (ubicación aproximada).",
+      "fuente": "ECU 911 (El Universo 23 dic 07:33)"
     },
     {
       "lat": -2.118,
@@ -344,114 +267,156 @@
       "lugar": "Sauces y Samanes (Guayaquil)",
       "detalle": "22 dic, noche: la mayoría de los reportes de agua se concentraron en Sauces y Samanes (34 puntos monitoreados hasta las 19:00); a las 20:03, agua en Antonio Parra Velasco y Gabriel Roldós (Sauces 6) y en la calle 26 y la G (suroeste) (ubicación aproximada).",
       "fuente": "Segura EP y ECU 911 (El Universo 22 dic 21:06)"
+    },
+    {
+      "lat": -2.17,
+      "lon": -79.93,
+      "lugar": "Los Ceibos, Urdesa, Miraflores y av. del Bombero (Guayaquil)",
+      "detalle": "22 dic, mañana y mediodía: lluvia persistente con acumulación de agua en la av. Leopoldo Carrera (Los Ceibos), av. del Rotarismo y V. E. Estrada (Urdesa), Miraflores, av. del Bombero y av. Barcelona (túnel San Eduardo y puente de la 17); congestión vehicular (ubicación aproximada).",
+      "fuente": "Segura EP (El Comercio 22 dic 13:10; El Universo 22 dic 12:31)"
     }
   ],
   "vias": [
     {
-      "lat": -0.6,
-      "lon": -80.41,
-      "lugar": "E15 Bahía–San Vicente–Canoa (San Vicente)",
-      "detalle": "22 dic, mañana: cerrada por el desborde del río Napo sobre el puente de Charco y deslizamientos; en la lista de cierres de la noche del 22 ya solo figura Canoa–San Vicente. Circular con precaución; alternas E15 Canoa–Jama y E383 San Vicente–San Antonio (ubicación aproximada).",
-      "fuente": "ECU 911 (El Universo 22 dic 12:26); MIT/ECU 911 (Primicias 22 dic 19:26)"
-    },
-    {
-      "lat": -1.79,
-      "lon": -80.757,
-      "lugar": "E15, Playa Bruja, Valdivia–Libertador Bolívar (Santa Elena)",
-      "detalle": "22 dic: deslizamientos en dos puntos y socavón que hizo perder el carril del lado del mar; un carril habilitado (ubicación aproximada).",
-      "fuente": "ECU 911 (El Universo 22 dic 12:26; Radio Pichincha 22 dic 12:47)"
-    },
-    {
-      "lat": -2.0,
-      "lon": -80.73,
-      "lugar": "E15, Ayangue (Santa Elena)",
-      "detalle": "22 dic: socavón; un carril habilitado (ubicación aproximada).",
-      "fuente": "ECU 911 (El Universo 22 dic 12:26)"
-    },
-    {
-      "lat": -1.6,
-      "lon": -80.74,
-      "lugar": "E15, La Rinconada, Ayampe (Puerto López)",
-      "detalle": "22 dic: limpieza de deslizamientos en Puerto Cayo–Puerto López–La Rinconada (Salango, Machalilla, Ayampe); el 21 dic estaba cerrada en La Rinconada por calzada hundida (ubicación aproximada).",
-      "fuente": "ECU 911 (El Universo 22 dic 12:26); Primicias 21 dic 08:33"
-    },
-    {
-      "lat": 0.2,
-      "lon": -79.95,
-      "lugar": "E15 Y del Salto–Chamanga, Sálima km 282 (Muisne)",
-      "detalle": "22 dic: alcantarilla colapsada en el sector Sálima; circular con precaución; Chamanga–Pedernales con paso parcial (21 dic) (ubicación aproximada).",
-      "fuente": "ECU 911 (El Universo 22 dic 12:26); Extra 21 dic 12:37"
-    },
-    {
-      "lat": -1.88,
-      "lon": -79.53,
-      "lugar": "E25 Babahoyo–Jujan (Babahoyo / Simón Bolívar)",
-      "detalle": "22 dic: agua sobre la calzada de La Carmela a Jujan; livianos y buses por los puentes Gemelos; puente Gemelo cerrado en sentido La Chorrera–Jujan; pesados con paso controlado (ubicación aproximada).",
-      "fuente": "ECU 911 (El Universo 22 dic 12:26)"
-    },
-    {
-      "lat": -0.32,
-      "lon": -78.95,
-      "lugar": "Alóag–Santo Domingo, km 83, Unión del Toachi (Santo Domingo)",
-      "detalle": "Noche del 22 dic: sigue cerrada por inestabilidad del talud y deslizamiento; se ha retirado el 85 % de los escombros; alterna Santo Domingo–Las Mercedes–Los Bancos (ubicación aproximada).",
-      "fuente": "MIT/ECU 911 (Primicias 22 dic 19:26)"
-    },
-    {
-      "lat": -3.62,
-      "lon": -80.1,
-      "lugar": "E25 Arenillas–Las Lajas, km 26 (Arenillas)",
-      "detalle": "22 dic: alcantarilla colapsada en el km 26+000; circular con precaución (ubicación aproximada).",
-      "fuente": "ECU 911 (El Universo 22 dic 12:26)"
-    },
-    {
-      "lat": -1.04,
-      "lon": -80.86,
-      "lugar": "Vía San Lorenzo–El Aromo, hacia Manta (Manta)",
-      "detalle": "22 dic, madrugada: deslizamiento que bloquea parcialmente la vía (ubicación aproximada).",
-      "fuente": "El Diario 22 dic 00:19 y 00:40"
-    },
-    {
       "lat": -0.5,
       "lon": -80.45,
       "lugar": "Vía Canoa–San Vicente, hotel Cielo del Pacífico (San Vicente)",
-      "detalle": "Noche del 22 dic: cerrada por deslizamiento a la altura del hotel Cielo del Pacífico; alterna E15 Canoa–Jama (ubicación aproximada).",
-      "fuente": "MIT/ECU 911 (Primicias 22 dic 19:26); Notimundo 22 dic"
+      "detalle": "23 dic: deslizamiento a la altura del hotel Cielo del Pacífico; cerrada según El Universo (08:49) y con un carril según el listado de la tarde; alterna E15 Canoa–Jama (ubicación aproximada).",
+      "fuente": "ECU 911 (El Universo 23 dic 08:49; Qué Noticias 23 dic 11:54)"
     },
     {
-      "lat": -0.77,
-      "lon": -80.49,
-      "lugar": "E15 Charapotó–San Clemente, Carlitas km 9 (Sucre)",
-      "detalle": "22 dic, mañana: cerrada en el sector Carlitas, km 9; ya no figura en la lista de cierres de la noche del 22; circular con precaución (ubicación aproximada).",
-      "fuente": "ECU 911 (El Universo 22 dic 12:26); MIT/ECU 911 (Primicias 22 dic 19:26)"
+      "lat": -0.55,
+      "lon": -80.43,
+      "lugar": "Vía San Vicente–Briceño, puente Alcatraz (San Vicente)",
+      "detalle": "23 dic: cerrada por trabajos preventivos en el puente Alcatraz, sin alterna indicada (ubicación aproximada).",
+      "fuente": "ECU 911/MIT (Vistazo 23 dic 15:11; Qué Noticias 23 dic 11:54)"
     },
     {
       "lat": -0.74,
       "lon": -80.45,
       "lugar": "Vía Cañitas–Charapotó (Sucre)",
-      "detalle": "22 dic: lodo y palizada sobre la vía; alterna por Correagua (ubicación aproximada).",
-      "fuente": "ECU 911 (Notimundo 22 dic)"
+      "detalle": "23 dic: cerrada por lodo y palizada; alterna por Correagua (ubicación aproximada).",
+      "fuente": "ECU 911 (El Universo 23 dic 08:49; Vistazo 23 dic 15:11)"
+    },
+    {
+      "lat": -0.76,
+      "lon": -80.28,
+      "lugar": "Tosagua–Bahía, km 5, Verdún (Tosagua)",
+      "detalle": "23 dic: paso parcial por socavón (ubicación aproximada).",
+      "fuente": "ECU 911/MIT (Vistazo 23 dic 15:11; Qué Noticias 23 dic 11:54)"
+    },
+    {
+      "lat": -0.89,
+      "lon": -80.37,
+      "lugar": "Rocafuerte–Tosagua, km 187 (Rocafuerte)",
+      "detalle": "23 dic: paso parcial por socavón; alterna Canuto–Calceta (ubicación aproximada).",
+      "fuente": "ECU 911/MIT (Vistazo 23 dic 15:11; Qué Noticias 23 dic 11:54)"
+    },
+    {
+      "lat": -0.85,
+      "lon": -80.17,
+      "lugar": "Canuto–Calceta (Chone / Bolívar)",
+      "detalle": "23 dic: paso parcial por socavón; alterna San Plácido–San Sebastián (ubicación aproximada).",
+      "fuente": "ECU 911/MIT (Vistazo 23 dic 15:11; Qué Noticias 23 dic 11:54)"
+    },
+    {
+      "lat": -1.24,
+      "lon": -80.3,
+      "lugar": "Santa Ana–Olmedo (Santa Ana)",
+      "detalle": "23 dic: paso parcial por socavón (ubicación aproximada).",
+      "fuente": "ECU 911/MIT (Vistazo 23 dic 15:11; Qué Noticias 23 dic 11:54)"
+    },
+    {
+      "lat": -1.2,
+      "lon": -80.76,
+      "lugar": "Puerto Cayo–Manta (Jipijapa / Manta)",
+      "detalle": "23 dic: paso restringido por deslizamiento (ubicación aproximada).",
+      "fuente": "ECU 911/MIT (Vistazo 23 dic 15:11; Qué Noticias 23 dic 11:54)"
+    },
+    {
+      "lat": -1.6,
+      "lon": -80.74,
+      "lugar": "E15, La Rinconada, Ayampe (Puerto López)",
+      "detalle": "23 dic: Machalilla–Ayampe–límite Manabí/Santa Elena solo para vehículos livianos (ubicación aproximada).",
+      "fuente": "ECU 911/MIT (Vistazo 23 dic 15:11; Qué Noticias 23 dic 11:54)"
+    },
+    {
+      "lat": 0.2,
+      "lon": -79.95,
+      "lugar": "E15 Y del Salto–Chamanga, Sálima km 282 (Muisne)",
+      "detalle": "23 dic: alcantarilla colapsada en Sálima, paso parcial; San José de Chamanga–Pedernales también parcial por socavón (ubicación aproximada).",
+      "fuente": "ECU 911/MIT (Vistazo 23 dic 15:11; Qué Noticias 23 dic 11:54)"
+    },
+    {
+      "lat": 0.63,
+      "lon": -79.53,
+      "lugar": "San Mateo–Chinca–Chucaple–Cube–Viche (Esmeraldas / Quinindé)",
+      "detalle": "23 dic: pérdida de mesa en Chinca (km 32) y Chucaple (km 60) y hundimiento junto al cementerio de Viche; alterna Chamanga–Esmeraldas (ubicación aproximada).",
+      "fuente": "ECU 911/MIT (Vistazo 23 dic 15:11; Qué Noticias 23 dic 11:54)"
+    },
+    {
+      "lat": -1.79,
+      "lon": -80.757,
+      "lugar": "E15, Playa Bruja, Valdivia–Libertador Bolívar (Santa Elena)",
+      "detalle": "22 dic: deslizamientos y socavón que hizo perder el carril del lado del mar; un carril habilitado. No figura en los listados del ECU 911 del 23 dic; circular con precaución (ubicación aproximada).",
+      "fuente": "ECU 911 (El Universo 22 dic 12:26)"
+    },
+    {
+      "lat": -2.0,
+      "lon": -80.73,
+      "lugar": "E15, Ayangue (Santa Elena)",
+      "detalle": "22 dic: socavón con un carril habilitado. No figura en los listados del 23 dic; circular con precaución (ubicación aproximada).",
+      "fuente": "ECU 911 (El Universo 22 dic 12:26)"
+    },
+    {
+      "lat": -1.88,
+      "lon": -79.53,
+      "lugar": "E25 Babahoyo–Jujan (Babahoyo / Simón Bolívar)",
+      "detalle": "23 dic: solo livianos por agua en dos carriles; puente Los Gemelos para livianos y buses (ubicación aproximada).",
+      "fuente": "ECU 911/MIT (Vistazo 23 dic 15:11; Qué Noticias 23 dic 11:54)"
+    },
+    {
+      "lat": -1.79,
+      "lon": -79.42,
+      "lugar": "E491 Babahoyo–Montalvo, sector del basurero (Babahoyo)",
+      "detalle": "23 dic: agua en los dos carriles, paso parcial (ubicación aproximada).",
+      "fuente": "ECU 911/MIT (Vistazo 23 dic 15:11; Qué Noticias 23 dic 11:54)"
     },
     {
       "lat": -1.69,
       "lon": -79.55,
       "lugar": "Ingreso desde la E25 a Caracol–La Unión (Babahoyo)",
-      "detalle": "Noche del 22 dic: cerrado por erosión hídrica, sin alterna (ubicación aproximada).",
-      "fuente": "MIT/ECU 911 (Primicias 22 dic 19:26); Notimundo 22 dic"
+      "detalle": "23 dic: cerrado por erosión hídrica, sin alterna (ubicación aproximada).",
+      "fuente": "ECU 911/MIT (Vistazo 23 dic 15:11; Qué Noticias 23 dic 11:54)"
+    },
+    {
+      "lat": -0.32,
+      "lon": -78.95,
+      "lugar": "Alóag–Santo Domingo, km 83, Unión del Toachi (Santo Domingo)",
+      "detalle": "23 dic: sigue cerrada en el km 82-83 por talud inestable y deslizamiento; alterna Santo Domingo–Las Mercedes–Los Bancos (ubicación aproximada).",
+      "fuente": "ECU 911/MIT (Vistazo 23 dic 15:11; Qué Noticias 23 dic 11:54)"
     },
     {
       "lat": -2.72,
       "lon": -79.5,
       "lugar": "Cuenca–Molleturo–Naranjal, km 96 y 103 (Naranjal / Cuenca)",
-      "detalle": "Noche del 22 dic: cerrada por deslizamientos; maquinaria espera condiciones del clima. Alternas: Cuenca–Girón–Pasaje (E59) o El Triunfo–La Troncal–Cochancay (ubicación aproximada).",
-      "fuente": "MIT/ECU 911 (Primicias 22 dic 19:26)"
+      "detalle": "23 dic: sigue cerrada en los km 96 y 103; alterna El Triunfo–La Troncal–Cochancay (ubicación aproximada).",
+      "fuente": "ECU 911/MIT (Vistazo 23 dic 15:11; Qué Noticias 23 dic 11:54)"
     },
     {
-      "lat": 0.62,
-      "lon": -79.6,
-      "lugar": "E20 Esmeraldas–Quinindé, km 45 (Esmeraldas)",
-      "detalle": "Hoy 23 dic: cierre total de 07:30 a 14:30 por cambio de alcantarilla (ubicación aproximada).",
-      "fuente": "MTOP (Primicias 22 dic 19:26)"
+      "lat": -3.7,
+      "lon": -79.85,
+      "lugar": "Saracay–Balsas, Las Acacias (Piñas / Balsas)",
+      "detalle": "23 dic: un carril por socavón; alterna Balsas–Río Pindo (ubicación aproximada).",
+      "fuente": "ECU 911/MIT (Vistazo 23 dic 15:11; Qué Noticias 23 dic 11:54)"
+    },
+    {
+      "lat": -3.62,
+      "lon": -80.1,
+      "lugar": "E25 Arenillas–Las Lajas, km 26 (Arenillas)",
+      "detalle": "22 dic: alcantarilla colapsada en el km 26; no figura en los listados del 23 dic; circular con precaución (ubicación aproximada).",
+      "fuente": "ECU 911 (El Universo 22 dic 12:26)"
     }
   ],
-  "fuentes": "INAMHI Advertencia N.º 94 (Extra 22 dic 11:58; Primicias 22 dic 07:08), SNGR corte 07:00 22 dic (Extra 22 dic 10:20; Prensa Latina 22 dic), MIT/ECU 911 (Primicias 22 dic 19:26; El Universo 22 dic 12:26; Notimundo 22 dic), Segura EP, ECU 911 y Amagua (El Universo 22 dic 21:06), INOCAR (Extra 22 dic 11:58; El Comercio 22 dic), SNGR eventos (Metro Ecuador 22 dic 07:42), El Diario Manabí (22 dic)"
+  "fuentes": "INAMHI Advertencia N.º 94 (Extra 23 dic 12:21; Ecuadorinmediato 23 dic 06:46), SNGR informe 23 dic (Metro Ecuador 23 dic 15:55), ECU 911/MIT (Vistazo 23 dic 15:11; Qué Noticias 23 dic 11:54; El Universo 23 dic 08:49), ECU 911 Guayaquil (El Universo 23 dic 07:33 y 22 dic 21:06), INOCAR (Extra 22 y 23 dic; El Universo 23 dic 07:17)"
 }

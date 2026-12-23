@@ -1,28 +1,28 @@
 {
-  "actualizado": "2026-12-23T06:15:00-05:00",
-  "actualizado_texto": "miércoles 23 dic 2026, 06:15",
+  "actualizado": "2026-12-23T18:15:00-05:00",
+  "actualizado_texto": "miércoles 23 dic 2026, 18:15",
   "alertas": [
     {
-      "tipo": "inundacion",
-      "texto": "Noche del 22 dic: agua en calles de Sauces y Samanes, en Sauces 6 (Antonio Parra Velasco y Gabriel Roldós) y en la calle 26 y la G (Segura EP, ECU 911). En la mañana hubo acumulación en Los Ceibos, Urdesa, Miraflores, av. del Bombero y av. Barcelona."
-    },
-    {
-      "tipo": "aviso",
-      "texto": "Durán: calles con agua en Amazonas y Samuel Cisneros (22 dic, noche). Samborondón: Amagua limpió conductos en Los Arcos; emergencia cantonal por 90 días."
-    },
-    {
       "tipo": "marea",
-      "texto": "Hoy empieza el aguaje fuerte: pleamar de 4,47 m a las 18:53; jueves 4,57 m (19:46); viernes 4,64 m (20:35); sábado 4,68 m (21:21). Si llueve en la noche el agua tardará más en bajar (INOCAR)."
+      "texto": "Aguaje fuerte: hoy la pleamar de las 06:05 (4,34 m) dejó agua en calles del centro y sur (Malecón y Loja, calle 29 y Capitán Nájera, Colón e Ismael Pérez Pazmiño). Próximas pleamares: hoy 4,47 m (18:53), jueves 4,57 m (19:46), viernes 4,64 m (20:35), sábado 4,68 m (21:21)."
+    },
+    {
+      "tipo": "inundacion",
+      "texto": "Noche del 22 dic: agua en calles de Sauces y Samanes, Sauces 6 y la calle 26 y la G (Segura EP, ECU 911)."
     },
     {
       "tipo": "aviso",
-      "texto": "INAMHI Advertencia N.º 94: lluvias moderadas a fuertes en Guayas hasta las 16:00 del viernes 25 dic."
+      "texto": "Durán: último reporte, agua en Amazonas y Samuel Cisneros (22 dic, noche). Samborondón: sin calles anegadas reportadas hoy; emergencia cantonal por 90 días."
+    },
+    {
+      "tipo": "aviso",
+      "texto": "INAMHI Advertencia N.º 94: lluvias fuertes a intensas en Guayas hasta las 16:00 del viernes 25 dic, sobre todo en la tarde, noche y madrugada; coincide con las pleamares nocturnas."
     }
   ],
   "marea": {
     "titulo": "Aguaje fuerte · pleamar de hoy 4,47 m (18:53)",
     "altura": "4,47 m",
-    "texto": "Hoy miércoles empieza el aguaje de máxima intensidad (INOCAR), que va hasta el sábado 26 dic con ocho pleamares de más de 4 m: hoy 4,34 m a las 06:05 y 4,47 m a las 18:53; jueves 4,38 m (07:01) y 4,57 m (19:46); viernes 4,40 m (07:54) y 4,64 m (20:35); sábado 4,40 m (08:44) y 4,68 m (21:21), la más alta. Las mareas nocturnas son las de mayor riesgo; si llueve en esas horas el agua de las calles tarda más en salir. Pueden superarse por la lluvia y el caudal del río. Oleaje y mar de fondo hasta el 26 dic.",
+    "texto": "Aguaje de máxima intensidad (INOCAR) hasta el sábado 26 dic con ocho pleamares de más de 4 m: hoy 4,34 m a las 06:05 (dejó agua en calles del centro y sur de Guayaquil) y 4,47 m a las 18:53; jueves 24 4,38 m (07:01) y 4,57 m (19:46); viernes 25 4,40 m (07:54) y 4,64 m (20:35); sábado 26 4,40 m (08:44) y 4,68 m (21:21), la más alta. Las mareas nocturnas coinciden con las horas de lluvia más intensa que prevé el INAMHI; si llueve en esas horas el agua de las calles tarda más en salir. Oleaje y mar de fondo hasta el 26 dic.",
     "horas": [
       {
         "dia": "Mié 23",
@@ -37,9 +37,39 @@
         "hora": "07:54 (4,40 m) y 20:35 (4,64 m)"
       }
     ],
-    "nota": "Pleamares del 23 al 26 dic: INOCAR (Extra 22 dic 11:58; El Comercio 22 dic). Anoche la pleamar fue de 4,32 m a las 17:56 (INOCAR, El Universo 22 dic 21:06). Evitar zonas bajas y esteros unas 2 h antes y después de la pleamar."
+    "nota": "Pleamares del 23 al 26 dic: INOCAR (Extra 22 dic 11:58 y 23 dic 12:21; El Universo 23 dic 07:17). Evitar zonas bajas y esteros unas 2 h antes y después de la pleamar."
   },
   "puntos": [
+    {
+      "lat": -2.191,
+      "lon": -79.879,
+      "lugar": "Malecón Simón Bolívar y calle Loja",
+      "canton": "Guayaquil",
+      "nivel": "acumulacion",
+      "detalle": "Acumulación de agua con la pleamar de 4,34 m de las 06:05 (ubicación aproximada).",
+      "fuente": "ECU 911 (El Universo 23 dic 07:33)",
+      "fecha": "23 dic, mañana"
+    },
+    {
+      "lat": -2.205,
+      "lon": -79.918,
+      "lugar": "Calle 29 y Capitán Nájera",
+      "canton": "Guayaquil",
+      "nivel": "acumulacion",
+      "detalle": "Acumulación de agua con la marea alta (ubicación aproximada).",
+      "fuente": "ECU 911 (El Universo 23 dic 07:33)",
+      "fecha": "23 dic, mañana"
+    },
+    {
+      "lat": -2.2,
+      "lon": -79.9,
+      "lugar": "Colón e Ismael Pérez Pazmiño",
+      "canton": "Guayaquil",
+      "nivel": "acumulacion",
+      "detalle": "Acumulación de agua con la marea alta (ubicación aproximada).",
+      "fuente": "ECU 911 (El Universo 23 dic 07:33)",
+      "fecha": "23 dic, mañana"
+    },
     {
       "lat": -2.172,
       "lon": -79.942,
@@ -195,7 +225,7 @@
       "lon": -79.863,
       "lugar": "Entre Ríos (La Puntilla)",
       "canton": "Samborondón",
-      "detalle": "Punto crítico de inundación identificado por el Municipio (COE cantonal: emergencia por lluvias por 90 días y control reforzado en marea alta); sin anegación reportada del 18 al 23 dic (06:15); el 22 en la noche Amagua trabajó en Los Arcos. Último reporte: la SNGR ubicó el desborde del río Daule en la ciudadela (corte 30 nov 23:00; el corte del 2 dic ya no lo lista). Antes, anegaciones en varias vías con la pleamar de 4,42 m (24 nov) y calles sin distinguir veredas ni calzadas (27 oct).",
+      "detalle": "Punto crítico de inundación identificado por el Municipio (COE cantonal: emergencia por lluvias por 90 días y control reforzado en marea alta); sin anegación reportada del 18 al 23 dic (18:15); el 22 en la noche Amagua trabajó en Los Arcos. Último reporte: la SNGR ubicó el desborde del río Daule en la ciudadela (corte 30 nov 23:00; el corte del 2 dic ya no lo lista). Antes, anegaciones en varias vías con la pleamar de 4,42 m (24 nov) y calles sin distinguir veredas ni calzadas (27 oct).",
       "fuente": "COE de Samborondón (Extra, 18 dic 16:25); SNGR (Teleamazonas, 1 dic); Última Hora Ecuador (El Comercio, 24 nov); Municipio de Samborondón (Diario Extra, 27 oct)"
     },
     {
@@ -203,7 +233,7 @@
       "lon": -79.871,
       "lugar": "Parque Histórico (La Puntilla)",
       "canton": "Samborondón",
-      "detalle": "Punto crítico de inundación identificado por el Municipio (COE cantonal: emergencia por lluvias por 90 días y control reforzado en marea alta); sin anegación reportada del 18 al 23 dic (06:15); el 22 en la noche Amagua trabajó en Los Arcos. Último reporte: Av. Río Esmeraldas, junto al Parque Histórico, volvió a anegarse.",
+      "detalle": "Punto crítico de inundación identificado por el Municipio (COE cantonal: emergencia por lluvias por 90 días y control reforzado en marea alta); sin anegación reportada del 18 al 23 dic (18:15); el 22 en la noche Amagua trabajó en Los Arcos. Último reporte: Av. Río Esmeraldas, junto al Parque Histórico, volvió a anegarse.",
       "fuente": "COE de Samborondón (Extra, 18 dic 16:25); Municipio de Samborondón (Diario Extra, 27 oct)"
     },
     {
@@ -211,7 +241,7 @@
       "lon": -79.86,
       "lugar": "Av. Diana Quintana (La Puntilla)",
       "canton": "Samborondón",
-      "detalle": "Punto crítico de inundación identificado por el Municipio (COE cantonal: emergencia por lluvias por 90 días y control reforzado en marea alta); sin anegación reportada del 18 al 23 dic (06:15); el 22 en la noche Amagua trabajó en Los Arcos. Último reporte: Volvió a anegarse con la lluvia y la marea alta.",
+      "detalle": "Punto crítico de inundación identificado por el Municipio (COE cantonal: emergencia por lluvias por 90 días y control reforzado en marea alta); sin anegación reportada del 18 al 23 dic (18:15); el 22 en la noche Amagua trabajó en Los Arcos. Último reporte: Volvió a anegarse con la lluvia y la marea alta.",
       "fuente": "COE de Samborondón (Extra, 18 dic 16:25); Municipio de Samborondón (Diario Extra, 27 oct)"
     },
     {
@@ -219,7 +249,7 @@
       "lon": -79.7245,
       "lugar": "Mercado Municipal (cabecera cantonal)",
       "canton": "Samborondón",
-      "detalle": "Punto crítico de inundación identificado por el Municipio (COE cantonal: emergencia por lluvias por 90 días y control reforzado en marea alta); sin anegación reportada del 18 al 23 dic (06:15); el 22 en la noche Amagua trabajó en Los Arcos. Último reporte: Alrededores del mercado volvieron a anegarse.",
+      "detalle": "Punto crítico de inundación identificado por el Municipio (COE cantonal: emergencia por lluvias por 90 días y control reforzado en marea alta); sin anegación reportada del 18 al 23 dic (18:15); el 22 en la noche Amagua trabajó en Los Arcos. Último reporte: Alrededores del mercado volvieron a anegarse.",
       "fuente": "COE de Samborondón (Extra, 18 dic 16:25); Municipio de Samborondón (Diario Extra, 27 oct)"
     },
     {
@@ -227,7 +257,7 @@
       "lon": -79.7255,
       "lugar": "Plaza Cívica (cabecera cantonal)",
       "canton": "Samborondón",
-      "detalle": "Punto crítico de inundación identificado por el Municipio (COE cantonal: emergencia por lluvias por 90 días y control reforzado en marea alta); sin anegación reportada del 18 al 23 dic (06:15); el 22 en la noche Amagua trabajó en Los Arcos. Último reporte: Volvió a anegarse con la lluvia y la marea alta.",
+      "detalle": "Punto crítico de inundación identificado por el Municipio (COE cantonal: emergencia por lluvias por 90 días y control reforzado en marea alta); sin anegación reportada del 18 al 23 dic (18:15); el 22 en la noche Amagua trabajó en Los Arcos. Último reporte: Volvió a anegarse con la lluvia y la marea alta.",
       "fuente": "COE de Samborondón (Extra, 18 dic 16:25); Municipio de Samborondón (Diario Extra, 27 oct)"
     },
     {
@@ -259,8 +289,8 @@
       "lon": -79.828,
       "lugar": "El Recreo, etapas 1 a 4",
       "canton": "Durán",
-      "detalle": "Se inunda con frecuencia. 16 al 23 dic (06:15): sin anegaciones reportadas en El Recreo; el 22 en la noche hubo agua en Amazonas y Samuel Cisneros. 5 dic: contraflujo en el alcantarillado por la crecida del Guayas. Último reporte con calles: segunda etapa bajo el agua (13 nov); antes, agua sobre las aceras en las etapas 1 a 4 (19 oct).",
-      "fuente": "Búsqueda en medios 23 dic 06:15; El Universo 22 dic 21:06; Metro Ecuador, 5 dic; Radiocentro, 13 nov; Expreso y El Universo, 19 oct"
+      "detalle": "Se inunda con frecuencia. 16 al 23 dic (18:15): sin anegaciones reportadas en El Recreo; el 22 en la noche hubo agua en Amazonas y Samuel Cisneros. 5 dic: contraflujo en el alcantarillado por la crecida del Guayas. Último reporte con calles: segunda etapa bajo el agua (13 nov); antes, agua sobre las aceras en las etapas 1 a 4 (19 oct).",
+      "fuente": "Búsqueda en medios 23 dic 18:15; El Universo 22 dic 21:06; Metro Ecuador, 5 dic; Radiocentro, 13 nov; Expreso y El Universo, 19 oct"
     },
     {
       "lat": -2.178,
@@ -303,5 +333,5 @@
       "fuente": "El Universo, 9 nov"
     }
   ],
-  "fuentes": "Segura EP, ECU 911, Interagua y Amagua (El Universo 22 dic 21:06; El Comercio 22 dic 13:10; El Universo 22 dic 12:31), ATM (Centro TV 22 dic), INAMHI Advertencia N.º 94 (Extra 22 dic 11:58), INOCAR (Extra 22 dic 11:58; El Comercio 22 dic), COE de Samborondón (Extra 18 y 22 dic)"
+  "fuentes": "ECU 911 (El Universo 23 dic 07:33), Segura EP, ECU 911, Interagua y Amagua (El Universo 22 dic 21:06; El Comercio 22 dic 13:10; El Universo 22 dic 12:31), ATM (Centro TV 22 dic), INAMHI Advertencia N.º 94 (Extra 23 dic 12:21; Ecuadorinmediato 23 dic 06:46), INOCAR (Extra 22 y 23 dic; El Universo 23 dic 07:17), COE de Samborondón (Extra 18 dic)"
 }
