@@ -1,33 +1,29 @@
 {
-  "actualizado": "2026-12-24T18:05:00-05:00",
-  "actualizado_texto": "jueves 24 dic 2026, 18:05",
+  "actualizado": "2026-12-25T06:20:00-05:00",
+  "actualizado_texto": "viernes 25 dic 2026, 06:20",
   "alertas": [
     {
       "tipo": "marea",
-      "texto": "Aguaje fuerte: hoy pleamar de 4,57 m a las 19:46; Navidad 4,64 m (20:35); sábado 4,68 m (21:21). Hoy en la mañana la marea dejó agua en el centro (10 de Agosto, Malecón y Loja)."
+      "texto": "Aguaje fuerte: hoy pleamares de 4,40 m (07:54) y 4,64 m (20:35); sábado 4,68 m (21:21), la más alta. Con la marea pueden salir aguas por las alcantarillas aunque no llueva."
     },
     {
       "tipo": "aviso",
-      "texto": "INAMHI: esta noche (19:00 a 07:00) lluvia fuerte en Durán y Samborondón, en la misma hora de la pleamar; Advertencia N.º 94 hasta las 16:00 del viernes 25 dic."
+      "texto": "INAMHI: Advertencia N.º 94 de lluvias y tormentas en Guayas vigente hasta las 16:00 de hoy viernes 25 dic."
     },
     {
       "tipo": "inundacion",
-      "texto": "Samborondón: último reporte, tramos anegados y congestión en La Puntilla y la av. Samborondón (23 dic, noche). Durán: sin reportes nuevos desde el 22 dic (Amazonas y Samuel Cisneros)."
+      "texto": "Samborondón: La Puntilla (Entre Ríos) amaneció el 24 con agua en varios sectores; plazas pusieron pasarelas. Durán: sin reportes nuevos desde el 22 dic (Amazonas y Samuel Cisneros)."
     },
     {
       "tipo": "aviso",
-      "texto": "Tarde del 24: lluvia en el centro, la Bahía, San Eduardo, la Juan Tanca Marengo, la Pradera y Chongón, sin calles anegadas reportadas hasta las 16:00."
+      "texto": "Noche de Nochebuena (24 dic): sin reportes de calles anegadas en Guayaquil, Samborondón ni Durán hasta las 06:20."
     }
   ],
   "marea": {
-    "titulo": "Aguaje fuerte · pleamar de hoy 4,57 m (19:46)",
-    "altura": "4,57 m",
-    "texto": "Aguaje de máxima intensidad (INOCAR) hasta el sábado 26 dic: hoy jueves 24 pleamares de 4,38 m (07:01) y 4,57 m (19:46); viernes 25 4,40 m (07:54) y 4,64 m (20:35); sábado 26 4,40 m (08:44) y 4,68 m (21:21), la más alta. Hoy en la mañana la pleamar dejó acumulación de agua en Santa Elena y 10 de Agosto, Malecón y Loja y la calle 13 y 10 de Agosto (centro de Guayaquil). Esta noche el INAMHI prevé lluvia fuerte en Durán y Samborondón, justo en la hora de la pleamar.",
+    "titulo": "Aguaje fuerte · pleamar de hoy 4,64 m (20:35)",
+    "altura": "4,64 m",
+    "texto": "Aguaje de máxima intensidad (INOCAR) hasta el sábado 26 dic: hoy viernes 25 pleamares de 4,40 m (07:54) y 4,64 m (20:35); sábado 26 4,40 m (08:44) y 4,68 m (21:21), la más alta; domingo 27 empieza a bajar (horas estimadas). El 24 en la mañana la pleamar dejó agua en Santa Elena y 10 de Agosto, Malecón y Loja y la 13 y 10 de Agosto (centro de Guayaquil) y en La Puntilla (Samborondón).",
     "horas": [
-      {
-        "dia": "Jue 24",
-        "hora": "07:01 (4,38 m) y 19:46 (4,57 m)"
-      },
       {
         "dia": "Vie 25",
         "hora": "07:54 (4,40 m) y 20:35 (4,64 m)"
@@ -35,9 +31,13 @@
       {
         "dia": "Sáb 26",
         "hora": "08:44 (4,40 m) y 21:21 (4,68 m)"
+      },
+      {
+        "dia": "Dom 27",
+        "hora": "~09:30 y ~22:05 (~4,6 m)"
       }
     ],
-    "nota": "Pleamares del 24 al 26 dic: INOCAR (Primicias 24 dic 16:36; El Comercio 24 dic; Extra 24 dic 10:57). Evitar zonas bajas y esteros unas 2 h antes y después de la pleamar."
+    "nota": "Pleamares del 25 y 26 dic: INOCAR (El Comercio 21 y 24 dic; Extra 24 dic; Teleamazonas 24 dic 10:11). Las del 27 dic (~) son estimadas. Evitar zonas bajas y esteros unas 2 h antes y después de la pleamar."
   },
   "puntos": [
     {
@@ -56,8 +56,8 @@
       "lugar": "Malecón Simón Bolívar y calle Loja",
       "canton": "Guayaquil",
       "nivel": "acumulacion",
-      "detalle": "Acumulación de agua con la marea alta, según redes sociales; ya se había anegado el 23 en la mañana (ubicación aproximada).",
-      "fuente": "Extra 24 dic 10:57; ECU 911 (El Universo 23 dic 07:33)",
+      "detalle": "Acumulación de agua con la marea alta, según redes sociales (ubicación aproximada).",
+      "fuente": "Extra 24 dic 10:57",
       "fecha": "24 dic, mañana"
     },
     {
@@ -69,26 +69,6 @@
       "detalle": "Acumulación de agua con la marea alta, según redes sociales (ubicación aproximada).",
       "fuente": "Extra 24 dic 10:57",
       "fecha": "24 dic, mañana"
-    },
-    {
-      "lat": -2.205,
-      "lon": -79.918,
-      "lugar": "Calle 29 y Capitán Nájera",
-      "canton": "Guayaquil",
-      "nivel": "acumulacion",
-      "detalle": "Acumulación de agua con la marea alta (ubicación aproximada).",
-      "fuente": "ECU 911 (El Universo 23 dic 07:33)",
-      "fecha": "23 dic, mañana"
-    },
-    {
-      "lat": -2.2,
-      "lon": -79.9,
-      "lugar": "Colón e Ismael Pérez Pazmiño",
-      "canton": "Guayaquil",
-      "nivel": "acumulacion",
-      "detalle": "Acumulación de agua con la marea alta (ubicación aproximada).",
-      "fuente": "ECU 911 (El Universo 23 dic 07:33)",
-      "fecha": "23 dic, mañana"
     },
     {
       "lat": -2.14,
@@ -109,6 +89,16 @@
       "detalle": "Tramos con agua y circulación afectada en una de las principales vías del cantón; las autoridades piden circular con precaución (ubicación aproximada).",
       "fuente": "Teleamazonas 23 dic 19:23",
       "fecha": "23 dic, noche"
+    },
+    {
+      "lat": -2.1355,
+      "lon": -79.863,
+      "lugar": "Ciudadela Entre Ríos y plazas comerciales (La Puntilla)",
+      "canton": "Samborondón",
+      "nivel": "acumulacion",
+      "detalle": "La Puntilla amaneció nuevamente con acumulación de agua en varios sectores, entre ellos Entre Ríos; algunas plazas comerciales pusieron pequeños puentes para los peatones (reporte de canales públicos, sin detalle de calles) (ubicación aproximada).",
+      "fuente": "NewsAgent Data 24 dic 16:01",
+      "fecha": "24 dic, mañana"
     }
   ],
   "recurrentes": [
@@ -125,8 +115,8 @@
       "lon": -79.863,
       "lugar": "Entre Ríos (La Puntilla)",
       "canton": "Samborondón",
-      "detalle": "Punto crítico de inundación identificado por el Municipio (COE cantonal: emergencia por lluvias por 90 días y control reforzado en marea alta); 23 dic, noche: tramos anegados en La Puntilla y la av. Samborondón por lluvia y marea alta (Teleamazonas), sin detalle por ciudadela; el 22 en la noche Amagua trabajó en Los Arcos. Último reporte: la SNGR ubicó el desborde del río Daule en la ciudadela (corte 30 nov 23:00; el corte del 2 dic ya no lo lista). Antes, anegaciones en varias vías con la pleamar de 4,42 m (24 nov) y calles sin distinguir veredas ni calzadas (27 oct).",
-      "fuente": "Teleamazonas 23 dic 19:23; COE de Samborondón (Extra, 18 dic 16:25); SNGR (Teleamazonas, 1 dic); Última Hora Ecuador (El Comercio, 24 nov); Municipio de Samborondón (Diario Extra, 27 oct)"
+      "detalle": "Punto crítico de inundación identificado por el Municipio (COE cantonal: emergencia por lluvias por 90 días y control reforzado en marea alta). 24 dic, mañana: La Puntilla amaneció con acumulación de agua en varios sectores, entre ellos Entre Ríos; plazas comerciales pusieron pasarelas. 23 dic, noche: tramos anegados en La Puntilla y la av. Samborondón. Antes, la SNGR ubicó el desborde del río Daule en la ciudadela (corte 30 nov) y hubo anegaciones con la pleamar de 4,42 m (24 nov).",
+      "fuente": "NewsAgent Data 24 dic 16:01; Teleamazonas 23 dic 19:23; COE de Samborondón (Extra, 18 dic 16:25); SNGR (Teleamazonas, 1 dic); El Comercio, 24 nov"
     },
     {
       "lat": -2.129,
@@ -189,8 +179,8 @@
       "lon": -79.828,
       "lugar": "El Recreo, etapas 1 a 4",
       "canton": "Durán",
-      "detalle": "Se inunda con frecuencia. 16 al 24 dic (18:05): sin anegaciones reportadas en El Recreo; el 22 en la noche hubo agua en Amazonas y Samuel Cisneros; INAMHI prevé lluvia fuerte en Durán la noche del 24. 5 dic: contraflujo en el alcantarillado por la crecida del Guayas. Último reporte con calles: segunda etapa bajo el agua (13 nov); antes, agua sobre las aceras en las etapas 1 a 4 (19 oct).",
-      "fuente": "Búsqueda en medios 24 dic 18:05; El Universo 22 dic 21:06; Metro Ecuador, 5 dic; Radiocentro, 13 nov; Expreso y El Universo, 19 oct"
+      "detalle": "Se inunda con frecuencia. 16 al 25 dic (06:20): sin anegaciones reportadas en El Recreo; el 22 en la noche hubo agua en Amazonas y Samuel Cisneros. 5 dic: contraflujo en el alcantarillado por la crecida del Guayas. Último reporte con calles: segunda etapa bajo el agua (13 nov); antes, agua sobre las aceras en las etapas 1 a 4 (19 oct).",
+      "fuente": "Búsqueda en medios 25 dic 06:20; El Universo 22 dic 21:06; Metro Ecuador, 5 dic; Radiocentro, 13 nov; Expreso y El Universo, 19 oct"
     },
     {
       "lat": -2.178,
@@ -233,5 +223,5 @@
       "fuente": "El Universo, 9 nov"
     }
   ],
-  "fuentes": "Segura EP e INOCAR (Extra 24 dic 10:57), El Comercio 24 dic 16:01 (lluvia en Guayaquil, C5 y Amaru), INOCAR (Primicias 24 dic 16:36), INAMHI pronóstico nocturno 24-25 dic (El Comercio 24 dic 13:31) y Advertencia N.º 94, Teleamazonas 23 dic 19:23 (Samborondón), ECU 911 (El Universo 23 dic 07:33 y 22 dic 21:06), COE de Samborondón (Extra 18 dic)"
+  "fuentes": "INOCAR (El Comercio 21 y 24 dic; Extra 24 dic 10:57; Teleamazonas 24 dic 10:11), Segura EP (Extra 24 dic 10:57), El Comercio 24 dic 16:01 (lluvia en Guayaquil, C5 y Amaru), INAMHI Advertencia N.º 94 (Extra 23 dic), NewsAgent Data 24 dic 16:01 (La Puntilla), Teleamazonas 23 dic 19:23 (Samborondón), ECU 911 (El Universo 22 dic 21:06), COE de Samborondón (Extra 18 dic)"
 }
