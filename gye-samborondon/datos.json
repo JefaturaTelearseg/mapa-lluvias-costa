@@ -1,18 +1,18 @@
 {
-  "actualizado": "2026-12-25T18:15:00-05:00",
-  "actualizado_texto": "viernes 25 dic 2026, 18:15",
+  "actualizado": "2026-12-26T06:15:00-05:00",
+  "actualizado_texto": "sábado 26 dic 2026, 06:15",
   "alertas": [
     {
-      "tipo": "inundacion",
-      "texto": "Guayaquil amaneció el 25 dic con agua en una veintena de sectores por lluvia y marea alta: Atarazana, Sauces 6, Kennedy Vieja, La Floresta, 4 de Noviembre, centro y Malecón."
+      "tipo": "marea",
+      "texto": "Último día de aguaje fuerte: hoy pleamar de 4,40 m a las 08:44 y 4,68 m a las 21:21, la más alta. Con marea alta el agua sale por las alcantarillas en zonas bajas; evitar el Malecón y el sur de 19:00 a 23:30."
     },
     {
       "tipo": "aviso",
-      "texto": "INAMHI: esta noche (19:00 a 07:00) lluvia moderada en Guayaquil, Durán y Samborondón; fuerte en Puná, Tenguel y Playas."
+      "texto": "INAMHI, hoy sábado 26 (07:00 a 19:00): lluvia leve en Guayaquil, Durán y Samborondón; fuerte en Puná y Tenguel."
     },
     {
-      "tipo": "marea",
-      "texto": "Aguaje fuerte: hoy pleamar de 4,64 m a las 20:35; sábado 4,68 m a las 21:21, la más alta. Con lluvia y marea alta el agua sale por las alcantarillas en zonas bajas."
+      "tipo": "inundacion",
+      "texto": "Sin reportes nuevos de calles con agua en la madrugada del 26 dic (06:15). Los puntos del mapa son del 25 dic en la madrugada y mañana (lluvia y marea alta)."
     },
     {
       "tipo": "inundacion",
@@ -20,14 +20,10 @@
     }
   ],
   "marea": {
-    "titulo": "Aguaje fuerte · pleamar de hoy 4,64 m (20:35)",
-    "altura": "4,64 m",
-    "texto": "Aguaje de máxima intensidad (INOCAR) hasta el sábado 26 dic: hoy viernes 25 pleamar de 4,64 m a las 20:35 (bajamar 0,44 m a las 15:08); sábado 26 4,40 m (08:44) y 4,68 m (21:21), la más alta; domingo 27 empieza a bajar (horas estimadas). El 25 en la mañana la marea alta cubrió aceras en la av. Benjamín Rosales, el barrio Garay y el Malecón.",
+    "titulo": "Aguaje fuerte (último día) · pleamar de hoy 4,68 m (21:21)",
+    "altura": "4,68 m",
+    "texto": "Hoy sábado 26 dic es el último día del aguaje de máxima intensidad (INOCAR): pleamar de 4,40 m a las 08:44, bajamar de 0,40 m a las 15:56 y pleamar de 4,68 m a las 21:21, la más alta. Domingo 27 y lunes 28 empieza a bajar (horas estimadas). El 25 en la mañana la marea alta cubrió aceras en la av. Benjamín Rosales, el barrio Garay y el Malecón.",
     "horas": [
-      {
-        "dia": "Vie 25",
-        "hora": "07:54 (4,40 m) y 20:35 (4,64 m)"
-      },
       {
         "dia": "Sáb 26",
         "hora": "08:44 (4,40 m) y 21:21 (4,68 m)"
@@ -35,9 +31,13 @@
       {
         "dia": "Dom 27",
         "hora": "~09:30 y ~22:05 (~4,6 m)"
+      },
+      {
+        "dia": "Lun 28",
+        "hora": "~10:15 y ~22:50 (~4,4 m)"
       }
     ],
-    "nota": "Pleamares del 25 y 26 dic: INOCAR (El Universo 25 dic 08:31; El Comercio 24 dic; Extra 25 dic). Las del 27 dic (~) son estimadas. Evitar zonas bajas y esteros unas 2 h antes y después de la pleamar."
+    "nota": "Pleamares del 26 dic: INOCAR (Extra 25 dic 10:28). Las del 27 y 28 dic (~) son estimadas. Evitar zonas bajas y esteros unas 2 h antes y después de la pleamar."
   },
   "puntos": [
     {
@@ -219,16 +219,6 @@
       "detalle": "Acumulación de agua vista en cámaras del ECU 911 (ubicación aproximada).",
       "fuente": "ECU 911 (El Comercio 25 dic 10:03)",
       "fecha": "25 dic, mañana"
-    },
-    {
-      "lat": -2.1355,
-      "lon": -79.863,
-      "lugar": "Ciudadela Entre Ríos y plazas comerciales (La Puntilla)",
-      "canton": "Samborondón",
-      "nivel": "acumulacion",
-      "detalle": "La Puntilla amaneció nuevamente con acumulación de agua en varios sectores, entre ellos Entre Ríos; algunas plazas comerciales pusieron pequeños puentes para los peatones (reporte de canales públicos, sin detalle de calles) (ubicación aproximada).",
-      "fuente": "NewsAgent Data 24 dic 16:01",
-      "fecha": "24 dic, mañana"
     }
   ],
   "recurrentes": [
@@ -353,5 +343,5 @@
       "fuente": "El Universo, 9 nov"
     }
   ],
-  "fuentes": "El Comercio 25 dic 10:03 (lluvia y marea alta en Guayaquil, cámaras ECU 911), El Universo 25 dic 08:31 y 12:33, INOCAR (El Universo 25 dic 08:31; Extra 25 dic), INAMHI pronóstico 25 dic 19:00–07:00 (El Diario 25 dic 15:09; Vistazo 25 dic), NewsAgent Data 24 dic 16:01 (La Puntilla), ECU 911 (El Universo 22 dic 21:06, Durán), COE de Samborondón (Extra 18 dic)"
+  "fuentes": "El Comercio 25 dic 10:03 (lluvia y marea alta en Guayaquil, cámaras ECU 911), El Universo 25 dic 08:31, INOCAR (Extra 25 dic 10:28), INAMHI pronóstico 26 dic 07:00–19:00 (El Universo 25 dic 21:00), NewsAgent Data 24 dic 16:01 (La Puntilla), ECU 911 (El Universo 22 dic 21:06, Durán), COE de Samborondón (Extra 18 dic)"
 }

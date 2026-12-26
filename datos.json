@@ -1,37 +1,33 @@
 {
-  "actualizado": "2026-12-25T18:15:00-05:00",
-  "actualizado_texto": "viernes 25 dic 2026, 18:15",
+  "actualizado": "2026-12-26T06:15:00-05:00",
+  "actualizado_texto": "sábado 26 dic 2026, 06:15",
   "alertas": [
     {
       "tipo": "aviso",
-      "texto": "INAMHI (25 dic, 15:00): esta noche de 19:00 a 07:00 del sábado lluvias fuertes en El Oro (Machala, Santa Rosa, Arenillas, El Guabo, Huaquillas), Balao, Naranjal, Tenguel, Puná, Playas, Santa Elena y Jama, Puerto López, San Vicente y Sucre (Manabí); moderadas en Guayaquil, Durán, Samborondón, Los Ríos y Santo Domingo."
-    },
-    {
-      "tipo": "desborde",
-      "texto": "SNGR (25 dic, 15:00): Esmeraldas con ríos Atacames, Esmeraldas, Teaone, Sálima y Viche y estero Same desbordados; víctimas por deslizamientos. Guayas y Los Ríos: último corte (24 dic) con 15 ríos y esteros desbordados (Daule, Milagro, Naranjal, Balzar, Babahoyo)."
-    },
-    {
-      "tipo": "inundacion",
-      "texto": "Guayaquil amaneció el 25 dic con agua en una veintena de sectores (Atarazana, Sauces 6, Kennedy Vieja, La Floresta, centro y suroeste) y en Progreso, donde se abrió un socavón. Samborondón: último, La Puntilla (Entre Ríos) el 24 dic. Durán: sin reportes nuevos desde el 22 dic."
+      "texto": "INAMHI, hoy sábado 26 (07:00 a 19:00): lluvia fuerte en Machala, El Guabo, Santa Rosa y Huaquillas, y en Balao, Naranjal, Tenguel, Puná, El Triunfo, Balzar, El Empalme y Pedro Carbo; moderada en Santa Elena, Santo Domingo, Babahoyo, Buena Fe, Manta, Jipijapa, Puerto López y Pedernales; leve en Guayaquil, Durán y Samborondón."
     },
     {
       "tipo": "marea",
-      "texto": "Aguaje fuerte: hoy pleamar de 4,64 m a las 20:35; sábado 26 4,68 m a las 21:21, la más alta (INOCAR). Evitar zonas bajas y esteros de 18:30 a 23:30."
+      "texto": "Último día de aguaje fuerte: pleamar de 4,40 m a las 08:44 y de 4,68 m a las 21:21, la más alta del periodo (INOCAR). Evitar zonas bajas y esteros de 19:00 a 23:30."
+    },
+    {
+      "tipo": "desborde",
+      "texto": "SNGR (25 dic, 15:00): en Esmeraldas siguen desbordados los ríos Atacames, Esmeraldas, Teaone, Sálima y Viche y el estero Same. Para Guayas y Los Ríos no hay corte nuevo publicado desde el 24 dic (15 ríos y esteros desbordados)."
     },
     {
       "tipo": "via",
-      "texto": "Esmeraldas: E15 cerrada en Pines, Colope y Flor de Azalea (Atacames); paso alterno en La Victoria. Siguen restricciones en Manabí y Santa Elena (Cañitas–Charapotó, San Vicente–Briceño, San Pablo, Ancón). Alóag–Santo Domingo: km 83 de 06:00 a 12:00."
+      "texto": "ECU 911/MIT (26 dic, 05:00): cerradas San Vicente–Canoa en Briceño (alternas Canoa–Jama y San Vicente–Chone) y la E15 San Mateo–San Lorenzo en Piedra Larga (Manta); Cuenca–Molleturo–El Empalme con un carril en el km 96. Esmeraldas: E15 cerrada en Pines, Colope y Flor de Azalea (25 dic)."
+    },
+    {
+      "tipo": "inundacion",
+      "texto": "Guayaquil: últimas anegaciones el 25 dic en la mañana (Atarazana, Sauces 6, Kennedy Vieja, La Floresta, centro y Progreso). Samborondón: último, La Puntilla (Entre Ríos) el 24 dic. Durán: sin reportes nuevos desde el 22 dic."
     }
   ],
   "marea": {
-    "titulo": "Aguaje fuerte · pleamar de hoy 4,64 m (20:35)",
-    "altura": "4,64 m",
-    "texto": "Aguaje de máxima intensidad (INOCAR) hasta el sábado 26 dic: hoy viernes 25 pleamar de 4,64 m a las 20:35 (bajamar 0,44 m a las 15:08); sábado 26 4,40 m (08:44) y 4,68 m (21:21), la más alta del periodo; domingo 27 empieza a bajar (horas estimadas). El 25 en la mañana la marea alta dejó agua en la av. Benjamín Rosales, el barrio Garay y el Malecón de Guayaquil. Con la lluvia moderada prevista esta noche, el nivel real puede superar la marea astronómica.",
+    "titulo": "Aguaje fuerte (último día) · pleamar de hoy 4,68 m (21:21)",
+    "altura": "4,68 m",
+    "texto": "Hoy sábado 26 dic es el último día del aguaje de máxima intensidad (INOCAR): pleamar de 4,40 m a las 08:44, bajamar de 0,40 m a las 15:56 y pleamar de 4,68 m a las 21:21, la más alta del periodo. Domingo 27 y lunes 28 la marea empieza a bajar (horas estimadas). El 25 en la mañana la marea alta cubrió aceras en la av. Benjamín Rosales, el barrio Garay y el Malecón de Guayaquil. Con lluvia, el nivel real puede superar la marea astronómica.",
     "horas": [
-      {
-        "dia": "Vie 25",
-        "hora": "07:54 (4,40 m) y 20:35 (4,64 m)"
-      },
       {
         "dia": "Sáb 26",
         "hora": "08:44 (4,40 m) y 21:21 (4,68 m)"
@@ -39,9 +35,13 @@
       {
         "dia": "Dom 27",
         "hora": "~09:30 y ~22:05 (~4,6 m)"
+      },
+      {
+        "dia": "Lun 28",
+        "hora": "~10:15 y ~22:50 (~4,4 m)"
       }
     ],
-    "nota": "Pleamares del 25 y 26 dic: INOCAR (El Universo 25 dic 08:31; El Comercio 24 dic; Extra 25 dic). Las del 27 dic (~) son estimadas. Oleaje de hasta 1,30 m el 25 y 26 y 1,40 m el 27 y 28 dic (INOCAR). Evitar zonas bajas y esteros unas 2 h antes y después de la pleamar.",
+    "nota": "Pleamares del 26 dic: INOCAR (Extra 25 dic 10:28). Las del 27 y 28 dic (~) son estimadas. Oleaje de hasta 1,30 m hoy y 1,40 m el 27 y 28 dic (INOCAR, Primicias 25 dic). Evitar zonas bajas y esteros unas 2 h antes y después de la pleamar.",
     "zonas": [
       {
         "lat": -2.23,
@@ -74,7 +74,7 @@
         "titulo": "Puerto Bolívar y costa de El Oro"
       }
     ],
-    "zonas_texto": "Zona baja o cercana a esteros. Aguaje de máxima intensidad hasta el 26 dic, con pleamares nocturnas de 4,64 m (hoy, 20:35) y 4,68 m (sábado 26, 21:21). Precaución en Taura, Puná, Puerto Bolívar, el sur de Guayaquil y las riberas de Samborondón y Durán, sobre todo con la lluvia prevista esta noche."
+    "zonas_texto": "Zona baja o cercana a esteros. Hoy 26 dic es el último día del aguaje fuerte, con pleamar nocturna de 4,68 m a las 21:21, la más alta del periodo. Precaución en Taura, Puná, Puerto Bolívar, el sur de Guayaquil y las riberas de Samborondón y Durán."
   },
   "tramos": [
     {
@@ -82,127 +82,43 @@
       "riesgo": "alto",
       "nombre": "Troncal Sur: Durán – Machala – Arenillas",
       "clientes": "AQ1 y Biomar",
-      "situacion": "INAMHI prevé lluvias fuertes esta noche (19:00 a 07:00) en Balao, Naranjal, Tenguel, Machala, El Guabo, Santa Rosa, Arenillas y Huaquillas. SNGR (24 dic): desbordados el río Milagro, el estero Los Monos, el río Venecia, el río Tixay y el estero San Jacinto (Naranjal). Cuenca–Molleturo–Naranjal cerrada (km 96 y 103; alterna El Triunfo–La Troncal–Cochancay). En El Oro, paso parcial en Zaracay–Balsas y Atahualpa–San Juan de Cerro Azul (24 dic). Aguaje en Taura y Puerto Bolívar hasta el 26 dic. Sin cierres de la Troncal reportados.",
-      "recomendacion": "Salir y circular con precaución; esta noche reducir la velocidad entre Taura, Naranjal, Balao, Tenguel y Machala, y en El Guabo, Santa Rosa y Arenillas, donde se espera lluvia fuerte; atención en Milagro y Yaguachi; no usar Cuenca–Molleturo–Naranjal; evitar los bordes de esteros en las pleamares nocturnas; no cruzar tramos con agua."
+      "situacion": "INAMHI prevé hoy (07:00 a 19:00) lluvia fuerte en Balao, Naranjal, Tenguel, El Triunfo, Machala, El Guabo, Santa Rosa y Huaquillas, y moderada en Arenillas, Piñas y Balsas; leve en Durán y Milagro. Último corte SNGR para Guayas (24 dic): desbordados el río Milagro, el estero Los Monos, el río Venecia, el río Tixay y el estero San Jacinto (Naranjal). Cuenca–Molleturo habilitada a un carril en el km 96 (26 dic, 05:00). Último día de aguaje fuerte en Taura y Puerto Bolívar (pleamar 21:21). Sin cierres de la Troncal reportados.",
+      "recomendacion": "Salir y circular con precaución; hoy reducir la velocidad entre Taura, Naranjal, Balao, Tenguel y Machala, y en El Guabo, Santa Rosa y Huaquillas, donde se espera lluvia fuerte durante el día; atención en Milagro y Yaguachi; en Cuenca–Molleturo circular despacio por el paso a un carril del km 96; evitar los bordes de esteros en la pleamar de la noche; no cruzar tramos con agua."
     },
     {
       "id": "urb",
       "riesgo": "medio",
       "nombre": "Guayaquil, Samborondón y Durán",
       "clientes": "AQ1 y Biomar",
-      "situacion": "Guayaquil: en la madrugada y mañana del 25 dic, lluvia y marea alta anegaron una veintena de sectores: Atarazana, av. Pedro Menéndez Gilbert, Julián Coronel y Córdoba, Sauces 6, Kennedy Vieja, La Floresta, 4 de Noviembre, Tungurahua y Quisquís, av. Quito y Letamendi, av. de las Américas; la marea cubrió aceras en la av. Benjamín Rosales, el barrio Garay y el Malecón; socavón en Progreso. Samborondón: último, La Puntilla (Entre Ríos) con agua el 24 dic en la mañana; emergencia cantonal vigente. Durán: sin reportes nuevos; último, agua en Amazonas y Samuel Cisneros (22 dic, noche). INAMHI: lluvia moderada esta noche en los tres cantones; pleamar de 4,64 m a las 20:35 y 4,68 m el sábado (21:21).",
-      "recomendacion": "Salir y circular con precaución; en Guayaquil evitar con lluvia o marea alta la Atarazana, Sauces, Kennedy Vieja, La Floresta, el Malecón, la av. Benjamín Rosales y las calles bajas del centro y suroeste; en Samborondón, La Puntilla (Los Arcos, Entre Ríos, Diana Quintana), la av. Samborondón y Ciudad Celeste; en Durán, El Recreo, Primavera y el centro; en las noches del 25 y 26 dic evitar zonas bajas entre las 18:30 y las 23:30; no cruzar calles, túneles ni pasos a desnivel con agua."
+      "situacion": "Guayaquil: última anegación generalizada el 25 dic en la madrugada y mañana (Atarazana, av. Pedro Menéndez Gilbert, Sauces 6, Kennedy Vieja, La Floresta, 4 de Noviembre, centro, Malecón, Garay y av. Benjamín Rosales); socavón en Progreso. Samborondón: último, La Puntilla (Entre Ríos) con agua el 24 dic en la mañana; emergencia cantonal vigente. Durán: sin reportes nuevos; último, agua en Amazonas y Samuel Cisneros (22 dic, noche). INAMHI prevé hoy lluvia leve en los tres cantones. Último día de aguaje: pleamar de 4,68 m a las 21:21.",
+      "recomendacion": "Salir y circular con precaución; en Guayaquil evitar con lluvia o marea alta la Atarazana, Sauces, Kennedy Vieja, La Floresta, el Malecón, la av. Benjamín Rosales y las calles bajas del centro y suroeste; en Samborondón, La Puntilla (Los Arcos, Entre Ríos, Diana Quintana), la av. Samborondón y Ciudad Celeste; en Durán, El Recreo, Primavera y el centro; esta noche evitar zonas bajas entre las 19:00 y las 23:30; no cruzar calles, túneles ni pasos a desnivel con agua."
     },
     {
       "id": "costa",
       "riesgo": "alto",
       "nombre": "Vía a la Costa y Ruta del Spondylus",
       "clientes": "Biomar (AQ1 hasta Chongón y Cerecita)",
-      "situacion": "25 dic: socavón en la vía hacia el recinto Sabana Grande e inundaciones en la vía principal, la vía San Juan y barrios de Progreso; agua en el km 79 de la Vía a la Costa. INAMHI prevé lluvia fuerte esta noche en Playas y Santa Elena y moderada en La Libertad y Salinas. ECU 911/MIT (24 dic): cerradas la E15 en San Pablo (desvío por la av. Francisco de Asís) y la E40-1 en Ancón; paso parcial en Libertador Bolívar, Capaez, Playa Bruja, Ayangue, Playa Rosada y Manglaralto–La Rinconada. Aguaje y oleaje hasta el 26 dic.",
-      "recomendacion": "Salir y circular con precaución en la Vía a la Costa, en especial en Progreso (socavón en el desvío a Sabana Grande), Chongón y Cerecita; hacia Santa Elena por la E40; en San Pablo tomar el desvío por la av. Francisco de Asís y evitar Ancón; en la Ruta del Spondylus circular solo lo necesario y despacio, sobre todo esta noche; no cruzar ríos ni tramos con agua."
+      "situacion": "INAMHI prevé hoy lluvia moderada en toda Santa Elena y leve en Playas. 25 dic: socavón en el desvío al recinto Sabana Grande e inundaciones en la vía principal, la vía San Juan y barrios de Progreso; agua en el km 79 de la Vía a la Costa. Último reporte ECU 911/MIT de la Ruta del Spondylus (24 dic): E15 cerrada en San Pablo (desvío por la av. Francisco de Asís) y E40-1 cerrada en Ancón; paso parcial en Libertador Bolívar, Capaez, Playa Bruja, Ayangue, Playa Rosada y Manglaralto–La Rinconada. Último día de aguaje; oleaje de hasta 1,30 m.",
+      "recomendacion": "Salir y circular con precaución en la Vía a la Costa, en especial en Progreso (socavón en el desvío a Sabana Grande), Chongón y Cerecita; hacia Santa Elena por la E40; en San Pablo tomar el desvío por la av. Francisco de Asís y evitar Ancón; en la Ruta del Spondylus circular solo lo necesario y despacio; no cruzar ríos ni tramos con agua."
     },
     {
       "id": "manabi",
       "riesgo": "alto",
       "nombre": "Guayaquil – Manabí hasta Pedernales",
       "clientes": "AQ1 y Biomar",
-      "situacion": "INAMHI prevé lluvia fuerte esta noche en Jama, Puerto López, San Vicente y Sucre, y moderada en Chone, Manta, El Carmen y Pedernales. ECU 911/MIT (24 dic): cerradas la T de Rocafuerte–Cañitas–Charapotó y San Vicente–Briceño (puente Alcatraz); paso parcial en Canoa–San Vicente, Ayampe–La Rinconada (solo livianos), Ayampe–Puerto López, Cinco Cerros, Puerto Cayo–Manta, Tosagua–Bahía, Rocafuerte–Tosagua, Canuto–Calceta, Santa Ana–Olmedo y San José de Chamanga–Pedernales. Al norte, en Esmeraldas, la E15 está cerrada en Pines, Colope y Flor de Azalea (25 dic).",
-      "recomendacion": "Salir y circular con precaución; no usar la ruta costera entre Puerto Cayo, Puerto López y Ayampe con pesados; en Sucre usar Correagua en lugar de Cañitas–Charapotó; evitar San Vicente–Briceño; reducir la velocidad en Tosagua, Rocafuerte, Calceta, Bahía, Canoa y Santa Ana por socavones; no continuar de Pedernales hacia Esmeraldas por la E15; no cruzar quebradas ni tramos con agua."
+      "situacion": "26 dic (05:00, ECU 911/MIT): cerradas San Vicente–Canoa en Briceño (alternas E15 Canoa–Jama y E383A San Vicente–Chone) y la E15 San Mateo–San Lorenzo en Piedra Larga, Manta (alternas Manta–El Aromo y Manta–Colisa); limpieza en Manta–San Mateo. INAMHI prevé hoy lluvia moderada en Jipijapa, Manta, Montecristi, Puerto López, Paján, 24 de Mayo, El Carmen y Pedernales, y leve en Portoviejo, Chone, Bahía (Sucre) y San Vicente. Último reporte (24 dic): cerrada Cañitas–Charapotó; pasos parciales en Ayampe–Puerto López, Puerto Cayo–Manta, Tosagua–Bahía, Rocafuerte–Tosagua, Canuto–Calceta, Santa Ana–Olmedo y Chamanga–Pedernales. Al norte, E15 cerrada en Esmeraldas (Pines, Colope, Flor de Azalea, 25 dic).",
+      "recomendacion": "Salir y circular con precaución; entre San Vicente y Canoa usar Canoa–Jama o San Vicente–Chone; en Manta no usar la costanera San Mateo–San Lorenzo y tomar Manta–El Aromo o Manta–Colisa; no usar la ruta costera entre Puerto Cayo, Puerto López y Ayampe con pesados; en Sucre usar Correagua en lugar de Cañitas–Charapotó; reducir la velocidad en Tosagua, Rocafuerte, Calceta y Santa Ana por socavones; no continuar de Pedernales hacia Esmeraldas por la E15; no cruzar quebradas ni tramos con agua."
     },
     {
       "id": "quevedo",
       "riesgo": "alto",
       "nombre": "Guayaquil – Quevedo – Santo Domingo",
       "clientes": "AQ1",
-      "situacion": "SNGR (24 dic): río Daule desbordado en Colimes, Palestina y Santa Lucía; ríos de Balzar; río Chilintomo (Babahoyo) y estero Hondo (Puebloviejo). INAMHI prevé lluvia moderada esta noche en Los Ríos (Babahoyo, Quevedo, Buena Fe, Ventanas, Valencia) y en Santo Domingo. En Babahoyo, paso parcial en la E25 hacia Jujan y en la E491 hacia Montalvo; cerrado el ingreso a Caracol–La Unión (24 dic). Alóag–Santo Domingo km 83 habilitada de 06:00 a 12:00 (MIT, 25 dic).",
-      "recomendacion": "Salir y circular con precaución; reducir la velocidad entre Daule, Santa Lucía, Palestina, Colimes, Balzar, El Empalme, Buena Fe, Quevedo y Santo Domingo; en Babahoyo circular despacio por la E25 hacia Jujan; hacia Quito usar Alóag–Santo Domingo solo de 06:00 a 12:00, o Los Bancos o La Concordia–Puerto Quito; no cruzar tramos con agua."
+      "situacion": "INAMHI prevé hoy lluvia fuerte en Balzar, El Empalme, Pedro Carbo y Alfredo Baquerizo Moreno; moderada en Babahoyo, Buena Fe, Mocache, Puebloviejo, Urdaneta y toda Santo Domingo; leve en Daule, Santa Lucía, Palestina, Colimes, Quevedo, Ventanas y Valencia. Último corte SNGR (24 dic): río Daule desbordado en Colimes, Palestina y Santa Lucía; ríos de Balzar; río Chilintomo (Babahoyo) y estero Hondo (Puebloviejo). Último reporte vial (24 dic): paso parcial en la E25 hacia Jujan y la E491 hacia Montalvo; cerrado el ingreso a Caracol–La Unión. Alóag–Santo Domingo km 83: pesados de 06:00 a 12:00 (MIT, 25 dic).",
+      "recomendacion": "Salir y circular con precaución; reducir la velocidad entre Daule, Santa Lucía, Palestina, Colimes, Balzar, El Empalme, Buena Fe, Quevedo y Santo Domingo, sobre todo en Balzar y El Empalme, donde se espera lluvia fuerte; en Babahoyo circular despacio por la E25 hacia Jujan; hacia Quito usar Alóag–Santo Domingo solo de 06:00 a 12:00, o Los Bancos o La Concordia–Puerto Quito; no cruzar tramos con agua."
     }
   ],
   "desbordes": [
-    {
-      "lat": -2.12,
-      "lon": -79.6,
-      "lugar": "Estero Los Monos (Milagro)",
-      "detalle": "Desbordado en el último corte de Guayas y Los Ríos (SNGR 24 dic, 11:00) (ubicación aproximada).",
-      "fuente": "SNGR, corte 24 dic 11:00 (El Comercio 24 dic 12:59)"
-    },
-    {
-      "lat": -2.05,
-      "lon": -79.52,
-      "lugar": "Río Venecia, Roberto Astudillo (Milagro)",
-      "detalle": "Desbordado en el último corte de Guayas y Los Ríos (SNGR 24 dic, 11:00) (ubicación aproximada).",
-      "fuente": "SNGR, corte 24 dic 11:00 (El Comercio 24 dic 12:59)"
-    },
-    {
-      "lat": -2.13,
-      "lon": -79.585,
-      "lugar": "Río Milagro (Milagro)",
-      "detalle": "Desbordado en el último corte de Guayas y Los Ríos (SNGR 24 dic, 11:00) (ubicación aproximada).",
-      "fuente": "SNGR, corte 24 dic 11:00 (El Comercio 24 dic 12:59)"
-    },
-    {
-      "lat": -2.6,
-      "lon": -79.6,
-      "lugar": "Río Tixay, recinto San Francisco (Naranjal)",
-      "detalle": "Desbordado en el último corte de Guayas y Los Ríos (SNGR 24 dic, 11:00) (ubicación aproximada).",
-      "fuente": "SNGR, corte 24 dic 11:00 (El Comercio 24 dic 12:59)"
-    },
-    {
-      "lat": -2.67,
-      "lon": -79.62,
-      "lugar": "Estero San Jacinto (Naranjal)",
-      "detalle": "Desbordado en el último corte de Guayas y Los Ríos (SNGR 24 dic, 11:00) (ubicación aproximada).",
-      "fuente": "SNGR, corte 24 dic 11:00 (El Comercio 24 dic 12:59)"
-    },
-    {
-      "lat": -1.365,
-      "lon": -79.906,
-      "lugar": "Ríos Chicompe, Puca, Macul y Pucón (Balzar)",
-      "detalle": "Desbordado en el último corte de Guayas y Los Ríos (SNGR 24 dic, 11:00) (ubicación aproximada).",
-      "fuente": "SNGR, corte 24 dic 11:00 (El Comercio 24 dic 12:59)"
-    },
-    {
-      "lat": -1.545,
-      "lon": -80.012,
-      "lugar": "Río Daule, recinto Perinao (Colimes)",
-      "detalle": "Desbordado en el último corte de Guayas y Los Ríos (SNGR 24 dic, 11:00) (ubicación aproximada).",
-      "fuente": "SNGR, corte 24 dic 11:00 (El Comercio 24 dic 12:59)"
-    },
-    {
-      "lat": -1.6,
-      "lon": -79.98,
-      "lugar": "Río Daule, Las Riberas (Palestina)",
-      "detalle": "Desbordado en el último corte de Guayas y Los Ríos (SNGR 24 dic, 11:00) (ubicación aproximada).",
-      "fuente": "SNGR, corte 24 dic 11:00 (El Comercio 24 dic 12:59)"
-    },
-    {
-      "lat": -1.71,
-      "lon": -79.99,
-      "lugar": "Río Daule (Santa Lucía)",
-      "detalle": "Desbordado en el último corte de Guayas y Los Ríos (SNGR 24 dic, 11:00) (ubicación aproximada).",
-      "fuente": "SNGR, corte 24 dic 11:00 (El Comercio 24 dic 12:59)"
-    },
-    {
-      "lat": -1.82,
-      "lon": -80.23,
-      "lugar": "Río Bachillero, Sabanilla (Pedro Carbo)",
-      "detalle": "Desbordado en el último corte de Guayas y Los Ríos (SNGR 24 dic, 11:00) (ubicación aproximada).",
-      "fuente": "SNGR, corte 24 dic 11:00 (El Comercio 24 dic 12:59)"
-    },
-    {
-      "lat": -1.94,
-      "lon": -79.55,
-      "lugar": "Río Chilintomo, La Golconda (Babahoyo)",
-      "detalle": "Desbordado en el último corte de Guayas y Los Ríos (SNGR 24 dic, 11:00) (ubicación aproximada).",
-      "fuente": "SNGR, corte 24 dic 11:00 (El Comercio 24 dic 12:59)"
-    },
-    {
-      "lat": -1.55,
-      "lon": -79.53,
-      "lugar": "Estero Hondo, Puerto Pechiche (Puebloviejo)",
-      "detalle": "Desbordado en el último corte de Guayas y Los Ríos (SNGR 24 dic, 11:00) (ubicación aproximada).",
-      "fuente": "SNGR, corte 24 dic 11:00 (El Comercio 24 dic 12:59)"
-    },
     {
       "lat": 0.87,
       "lon": -79.85,
@@ -251,15 +167,15 @@
       "lat": -2.1355,
       "lon": -79.863,
       "lugar": "La Puntilla, Entre Ríos y av. Samborondón (Samborondón)",
-      "detalle": "Último reporte: 24 dic, mañana, La Puntilla amaneció con acumulación de agua en varios sectores, entre ellos Entre Ríos; algunas plazas pusieron pasarelas. Sin reportes nuevos el 25 dic (búsqueda 18:15); INAMHI prevé lluvia moderada esta noche y pleamar de 4,64 m a las 20:35 (ubicación aproximada).",
-      "fuente": "NewsAgent Data 24 dic 16:01; búsqueda en medios 25 dic 18:15"
+      "detalle": "Último reporte: 24 dic, mañana, La Puntilla amaneció con acumulación de agua en varios sectores, entre ellos Entre Ríos; algunas plazas pusieron pasarelas. Sin reportes nuevos el 25 ni la madrugada del 26 dic (búsqueda 06:15); hoy último día de aguaje, pleamar de 4,68 m a las 21:21 (ubicación aproximada).",
+      "fuente": "NewsAgent Data 24 dic 16:01; búsqueda en medios 26 dic 06:15"
     },
     {
       "lat": -2.172,
       "lon": -79.83,
       "lugar": "Amazonas y Samuel Cisneros (Durán)",
-      "detalle": "Último reporte: 22 dic, noche, calles con agua tras la lluvia (ECU 911); sin reportes nuevos en Durán del 23 al 25 dic (búsqueda 18:15); INAMHI prevé lluvia moderada esta noche y hay aguaje hasta el 26 dic (ubicación aproximada).",
-      "fuente": "ECU 911 (El Universo 22 dic 21:06); búsqueda en medios 25 dic 18:15"
+      "detalle": "Último reporte: 22 dic, noche, calles con agua tras la lluvia (ECU 911); sin reportes nuevos en Durán del 23 al 26 dic (búsqueda 06:15); INAMHI prevé hoy lluvia leve y hay pleamar de 4,68 m a las 21:21 (ubicación aproximada).",
+      "fuente": "ECU 911 (El Universo 22 dic 21:06); búsqueda en medios 26 dic 06:15"
     },
     {
       "lat": -2.175,
@@ -306,158 +222,11 @@
   ],
   "vias": [
     {
-      "lat": -0.55,
-      "lon": -80.43,
-      "lugar": "Vía San Vicente–Briceño, puente Alcatraz (San Vicente)",
-      "detalle": "24 dic: sigue cerrada a la altura del puente Alcatraz por trabajos preventivos, sin alterna indicada (ubicación aproximada).",
-      "fuente": "ECU 911 07:04 (Teleamazonas 24 dic 07:47)"
-    },
-    {
-      "lat": -0.74,
-      "lon": -80.45,
-      "lugar": "T de Rocafuerte–Cañitas–Charapotó (Sucre)",
-      "detalle": "24 dic: cerrada; el 23 la alterna era por Correagua (ubicación aproximada).",
-      "fuente": "CTE/ECU 911 (El Universo 24 dic 10:41)"
-    },
-    {
-      "lat": -0.76,
-      "lon": -80.28,
-      "lugar": "Tosagua–Bahía, km 5, Verdún (Tosagua)",
-      "detalle": "24 dic: paso parcial por socavón (ubicación aproximada).",
-      "fuente": "ECU 911/MIT (Extra 24 dic 11:13)"
-    },
-    {
-      "lat": -0.89,
-      "lon": -80.37,
-      "lugar": "Rocafuerte–Tosagua, km 187 (Rocafuerte)",
-      "detalle": "24 dic: paso parcial por socavón; alterna Canuto–Calceta (ubicación aproximada).",
-      "fuente": "ECU 911/MIT (Extra 24 dic 11:13)"
-    },
-    {
-      "lat": -0.85,
-      "lon": -80.17,
-      "lugar": "Canuto–Calceta (Chone / Bolívar)",
-      "detalle": "24 dic: paso parcial por socavón; alterna San Plácido–San Sebastián (ubicación aproximada).",
-      "fuente": "ECU 911/MIT (Extra 24 dic 11:13)"
-    },
-    {
-      "lat": -1.24,
-      "lon": -80.3,
-      "lugar": "Santa Ana–Olmedo (Santa Ana)",
-      "detalle": "24 dic: paso parcial por socavón (ubicación aproximada).",
-      "fuente": "ECU 911/MIT (Extra 24 dic 11:13)"
-    },
-    {
-      "lat": -1.2,
-      "lon": -80.76,
-      "lugar": "Puerto Cayo–Manta (Jipijapa / Manta)",
-      "detalle": "24 dic: paso restringido por deslizamiento (ubicación aproximada).",
-      "fuente": "ECU 911/MIT (Extra 24 dic 11:13)"
-    },
-    {
-      "lat": -1.6,
-      "lon": -80.74,
-      "lugar": "E15 Ayampe–Puerto López y Cinco Cerros (Puerto López)",
-      "detalle": "24 dic: paso parcial en Ayampe–Puerto López, Ayampe–La Rinconada (solo livianos) y Cinco Cerros (Puerto López–Santa Elena) (ubicación aproximada).",
-      "fuente": "ECU 911/MIT (Extra 24 dic 11:13)"
-    },
-    {
-      "lat": -1.79,
-      "lon": -80.757,
-      "lugar": "E15, Playa Bruja, Valdivia–Libertador Bolívar (Santa Elena)",
-      "detalle": "24 dic: paso parcial en Playa Bruja y Libertador Bolívar (ubicación aproximada).",
-      "fuente": "CTE/ECU 911 (El Universo 24 dic 10:41)"
-    },
-    {
-      "lat": -2.0,
-      "lon": -80.73,
-      "lugar": "E15, Ayangue y Playa Rosada (Santa Elena)",
-      "detalle": "24 dic: paso parcial en Ayangue y Playa Rosada (ubicación aproximada).",
-      "fuente": "CTE/ECU 911 (El Universo 24 dic 10:41)"
-    },
-    {
-      "lat": -1.88,
-      "lon": -79.53,
-      "lugar": "E25 Babahoyo–Jujan (Babahoyo / Simón Bolívar)",
-      "detalle": "24 dic: paso parcial en la E25 hacia Jujan, km 53 (San José, piladora de los Ledesma), km 54,4 (piladora San Eduardo) y km 56,4 (cruce La Carmela) (ubicación aproximada).",
-      "fuente": "CTE/ECU 911 (El Universo 24 dic 10:41)"
-    },
-    {
-      "lat": -1.79,
-      "lon": -79.42,
-      "lugar": "E491 Babahoyo–Montalvo, sector del basurero (Babahoyo)",
-      "detalle": "24 dic: paso parcial en el km 206, sector El Basurero (ubicación aproximada).",
-      "fuente": "CTE/ECU 911 (El Universo 24 dic 10:41)"
-    },
-    {
-      "lat": -1.69,
-      "lon": -79.55,
-      "lugar": "Ingreso desde la E25 a Caracol–La Unión (Babahoyo)",
-      "detalle": "24 dic: sigue cerrado por erosión hídrica, sin alterna (ubicación aproximada).",
-      "fuente": "ECU 911 07:04 (Teleamazonas 24 dic 07:47)"
-    },
-    {
       "lat": -0.32,
       "lon": -78.95,
       "lugar": "Alóag–Santo Domingo, km 83, Unión del Toachi (Santo Domingo)",
       "detalle": "25 dic: habilitada con restricción horaria en el km 83, de 06:00 a 12:00 (MIT); puede volver a cerrarse si llueve (ubicación aproximada).",
       "fuente": "MIT (El Universo 25 dic 13:08)"
-    },
-    {
-      "lat": -2.72,
-      "lon": -79.5,
-      "lugar": "Cuenca–Molleturo–Naranjal, km 96 y 103 (Naranjal / Cuenca)",
-      "detalle": "24 dic: sigue cerrada en los km 96 y 103; alterna El Triunfo–La Troncal–Cochancay (ubicación aproximada).",
-      "fuente": "ECU 911 07:04 (Teleamazonas 24 dic 07:47)"
-    },
-    {
-      "lat": -3.7,
-      "lon": -79.85,
-      "lugar": "Saracay–Balsas, Las Acacias (Piñas / Balsas)",
-      "detalle": "24 dic: paso parcial en Balsas–El Pindo, sector Las Acacias (ubicación aproximada).",
-      "fuente": "CTE/ECU 911 (El Universo 24 dic 10:41)"
-    },
-    {
-      "lat": -2.14,
-      "lon": -80.77,
-      "lugar": "E15, comuna San Pablo (Santa Elena)",
-      "detalle": "24 dic: cerrada; desvío por las cabañas y la av. Francisco de Asís; paso parcial también en el sector Capaez (ubicación aproximada).",
-      "fuente": "CTE/ECU 911 (El Universo 24 dic 10:41)"
-    },
-    {
-      "lat": -2.33,
-      "lon": -80.85,
-      "lugar": "E40-1, Ancón (Santa Elena)",
-      "detalle": "24 dic: cerrada (ubicación aproximada).",
-      "fuente": "CTE/ECU 911 (El Universo 24 dic 10:41)"
-    },
-    {
-      "lat": -1.87,
-      "lon": -80.745,
-      "lugar": "E15 Manglaralto–La Rinconada, km 70 (Santa Elena)",
-      "detalle": "24 dic: paso parcial (ubicación aproximada).",
-      "fuente": "CTE/ECU 911 (El Universo 24 dic 10:41)"
-    },
-    {
-      "lat": -3.58,
-      "lon": -79.72,
-      "lugar": "E585 Atahualpa–San Juan de Cerro Azul, vía Pacha km 34 (Atahualpa)",
-      "detalle": "24 dic: paso parcial (ubicación aproximada).",
-      "fuente": "CTE/ECU 911 (El Universo 24 dic 10:41)"
-    },
-    {
-      "lat": 0.27,
-      "lon": -79.97,
-      "lugar": "San José de Chamanga–Pedernales (Muisne / Pedernales)",
-      "detalle": "24 dic: paso parcial por socavón (ubicación aproximada).",
-      "fuente": "ECU 911/MIT (Extra 24 dic 11:13)"
-    },
-    {
-      "lat": -0.47,
-      "lon": -80.45,
-      "lugar": "Canoa–San Vicente (San Vicente)",
-      "detalle": "24 dic: paso parcial; el 22 dic estaba cerrada (ubicación aproximada).",
-      "fuente": "ECU 911/MIT (Extra 24 dic 11:13)"
     },
     {
       "lat": -2.41,
@@ -493,7 +262,28 @@
       "lugar": "E15 Rioverde, Tipo C y Chumundé–Meribe (Rioverde)",
       "detalle": "25 dic: paso parcial en Tipo C por deslizamiento; cerrada Chumundé–Meribe; pérdida parcial de calzada en Cevicangre (ubicación aproximada).",
       "fuente": "ECU 911 (Teleamazonas 25 dic 11:18; El Comercio 25 dic 12:18)"
+    },
+    {
+      "lat": -0.55,
+      "lon": -80.43,
+      "lugar": "San Vicente–Canoa, sector Briceño (San Vicente)",
+      "detalle": "26 dic, 05:00: cerrada; alternas E15 Canoa–Jama y E383A San Vicente–Chone (ubicación aproximada).",
+      "fuente": "ECU 911/MIT (Si Se Puede Ecuador 26 dic 05:04)"
+    },
+    {
+      "lat": -1.03,
+      "lon": -80.86,
+      "lugar": "E15 San Mateo–San Lorenzo, sector Piedra Larga (Manta)",
+      "detalle": "26 dic, 05:00: cierre total; alternas E15 Manta–El Aromo y Manta–Colisa; limpieza en Manta–San Mateo (ubicación aproximada).",
+      "fuente": "ECU 911/MIT (Si Se Puede Ecuador 26 dic 05:04)"
+    },
+    {
+      "lat": -2.72,
+      "lon": -79.5,
+      "lugar": "Cuenca–Molleturo–El Empalme, km 96 (Naranjal / Cuenca)",
+      "detalle": "26 dic, 05:00: parcialmente habilitada, a un carril en la variante del km 96 (ubicación aproximada).",
+      "fuente": "ECU 911/MIT (Si Se Puede Ecuador 26 dic 05:04)"
     }
   ],
-  "fuentes": "INAMHI pronóstico 25 dic 19:00–07:00 (El Diario 25 dic 15:09; Vistazo 25 dic 16:00; Primicias 25 dic 10:48), Advertencia N.º 94 (Extra 24 dic), SNGR corte 25 dic 15:00 (Primicias 25 dic) y 24 dic 11:00 (El Comercio 24 dic), ECU 911/MIT (Teleamazonas 25 dic 11:18; El Comercio 25 dic 12:18; Extra 24 y 25 dic; El Universo 25 dic 13:08), INOCAR (El Universo 25 dic 08:31; Primicias 25 dic), El Comercio 25 dic 10:03 y El Universo 25 dic 08:31 y 12:33 (Guayaquil y Progreso), NewsAgent Data 24 dic (La Puntilla), El Universo 22 dic (Durán)"
+  "fuentes": "INAMHI pronóstico 26 dic 07:00–19:00 (El Universo 25 dic 21:00) y 25 dic 19:00–07:00 (El Diario 25 dic 15:09), SNGR corte 25 dic 15:00 (Primicias 25 dic 15:23) y 24 dic 11:00 (El Comercio 24 dic), ECU 911/MIT (Si Se Puede Ecuador 26 dic 05:04; Teleamazonas 25 dic 11:18; El Diario 25 dic; El Universo 25 dic 13:08; Extra 24 dic), INOCAR (Extra 25 dic 10:28; Primicias 25 dic), El Comercio 25 dic 10:03 y El Universo 25 dic 08:31 y 12:33 (Guayaquil y Progreso), NewsAgent Data 24 dic (La Puntilla), El Universo 22 dic (Durán)"
 }
