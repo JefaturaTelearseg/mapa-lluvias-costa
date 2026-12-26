@@ -1,28 +1,28 @@
 {
-  "actualizado": "2026-12-26T06:15:00-05:00",
-  "actualizado_texto": "sábado 26 dic 2026, 06:15",
+  "actualizado": "2026-12-26T18:30:00-05:00",
+  "actualizado_texto": "sábado 26 dic 2026, 18:30",
   "alertas": [
     {
       "tipo": "marea",
-      "texto": "Último día de aguaje fuerte: hoy pleamar de 4,40 m a las 08:44 y 4,68 m a las 21:21, la más alta. Con marea alta el agua sale por las alcantarillas en zonas bajas; evitar el Malecón y el sur de 19:00 a 23:30."
+      "texto": "Aguaje sigue: pleamar de 4,68 m hoy a las 21:21, 4,72 m el domingo a las 22:07 y 4,74 m el lunes a las 22:52 (INOCAR). Segura EP alerta posibles acumulaciones esta noche en el Malecón, Santa Elena y 10 de Agosto, calle Aguirre, Benjamín Rosales y El Oro y calle 46."
+    },
+    {
+      "tipo": "inundacion",
+      "texto": "26 dic, mañana: la marea alta dejó al menos 10 puntos con agua en Guayaquil (Malecón, Benjamín Rosales, Pedro Menéndez Gilbert, Sauces 4, Floresta 2, Cisne 2, suroeste) (ECU 911). Ningún punto reportado como intransitable."
+    },
+    {
+      "tipo": "inundacion",
+      "texto": "Samborondón: calles con agua junto a Village Plaza y en Entre Ríos (La Puntilla) el 26 dic en la mañana. Durán: la SNGR reporta el río Guayas desbordado en Eloy Alfaro (calle Suiza, Roberto Gilbert)."
     },
     {
       "tipo": "aviso",
-      "texto": "INAMHI, hoy sábado 26 (07:00 a 19:00): lluvia leve en Guayaquil, Durán y Samborondón; fuerte en Puná y Tenguel."
-    },
-    {
-      "tipo": "inundacion",
-      "texto": "Sin reportes nuevos de calles con agua en la madrugada del 26 dic (06:15). Los puntos del mapa son del 25 dic en la madrugada y mañana (lluvia y marea alta)."
-    },
-    {
-      "tipo": "inundacion",
-      "texto": "Samborondón: último reporte, La Puntilla (Entre Ríos) con agua el 24 dic en la mañana. Durán: sin reportes nuevos desde el 22 dic (Amazonas y Samuel Cisneros)."
+      "texto": "INAMHI, noche del 26 y madrugada del 27 dic: lluvia leve en Guayaquil, Durán y Samborondón, sin tormentas eléctricas previstas."
     }
   ],
   "marea": {
-    "titulo": "Aguaje fuerte (último día) · pleamar de hoy 4,68 m (21:21)",
+    "titulo": "Aguaje fuerte continúa · pleamar de hoy 4,68 m (21:21)",
     "altura": "4,68 m",
-    "texto": "Hoy sábado 26 dic es el último día del aguaje de máxima intensidad (INOCAR): pleamar de 4,40 m a las 08:44, bajamar de 0,40 m a las 15:56 y pleamar de 4,68 m a las 21:21, la más alta. Domingo 27 y lunes 28 empieza a bajar (horas estimadas). El 25 en la mañana la marea alta cubrió aceras en la av. Benjamín Rosales, el barrio Garay y el Malecón.",
+    "texto": "Hoy sábado 26 dic: pleamar de 4,40 m a las 08:44, bajamar de 0,40 m a las 15:56 y pleamar de 4,68 m a las 21:21 (INOCAR). El aguaje continúa y la pleamar nocturna sube: 4,72 m el domingo 27 y 4,74 m el lunes 28, la más alta de diciembre. En la mañana del 26 la marea alta dejó agua en el Malecón, Benjamín Rosales, el suroeste y La Puntilla.",
     "horas": [
       {
         "dia": "Sáb 26",
@@ -30,55 +30,135 @@
       },
       {
         "dia": "Dom 27",
-        "hora": "~09:30 y ~22:05 (~4,6 m)"
+        "hora": "09:32 (4,39 m) y 22:07 (4,72 m)"
       },
       {
         "dia": "Lun 28",
-        "hora": "~10:15 y ~22:50 (~4,4 m)"
+        "hora": "10:21 (4,38 m) y 22:52 (4,74 m)"
       }
     ],
-    "nota": "Pleamares del 26 dic: INOCAR (Extra 25 dic 10:28). Las del 27 y 28 dic (~) son estimadas. Evitar zonas bajas y esteros unas 2 h antes y después de la pleamar."
+    "nota": "Pleamares según la tabla de INOCAR (Extra 25 dic 10:28; Mediato, calendario de aguajes). El nivel real puede superar la marea astronómica con lluvia o creciente. Evitar zonas bajas unas 2 h antes y después de la pleamar."
   },
   "puntos": [
     {
-      "lat": -2.1835,
-      "lon": -79.884,
-      "lugar": "Av. Julián Coronel y Córdoba",
+      "lat": -2.192,
+      "lon": -79.879,
+      "lugar": "Malecón Simón Bolívar (centro)",
       "canton": "Guayaquil",
       "nivel": "acumulacion",
-      "detalle": "Anegación tras la lluvia de la madrugada (ubicación aproximada).",
-      "fuente": "El Comercio 25 dic 10:03; El Universo 25 dic 08:31",
-      "fecha": "25 dic, madrugada"
+      "detalle": "Marea alta: agua sobre la acera en algunos tramos; Segura EP alerta nuevas acumulaciones esta noche (ubicación aproximada).",
+      "fuente": "ECU 911 Samborondón (El Universo 26 dic 09:54; Ecuador 221 26 dic 11:57); Segura EP (El Universo 26 dic 17:43)",
+      "fecha": "26 dic, mañana"
     },
     {
-      "lat": -2.199,
-      "lon": -79.889,
-      "lugar": "6 de Marzo y Alcedo",
+      "lat": -2.196,
+      "lon": -79.892,
+      "lugar": "Santa Elena (10ma) y 10 de Agosto",
       "canton": "Guayaquil",
       "nivel": "acumulacion",
-      "detalle": "Anegación tras la lluvia de la madrugada (ubicación aproximada).",
-      "fuente": "El Comercio 25 dic 10:03; El Universo 25 dic 08:31",
-      "fecha": "25 dic, madrugada"
+      "detalle": "Acumulación con la marea alta; la SNGR reporta el estero Salado desbordado en Décima y 10 de Agosto (ubicación aproximada).",
+      "fuente": "ECU 911 Samborondón (El Universo 26 dic 09:54; Ecuador 221 26 dic 11:57); SNGR, corte 26 dic 07:01 (El Universo 26 dic 09:16; Teleamazonas 26 dic 09:48)",
+      "fecha": "26 dic, mañana"
     },
     {
-      "lat": -2.2,
-      "lon": -79.893,
-      "lugar": "Calicuchima y Lizardo García",
+      "lat": -2.16,
+      "lon": -79.885,
+      "lugar": "Av. Benjamín Rosales",
       "canton": "Guayaquil",
       "nivel": "acumulacion",
-      "detalle": "Anegación tras la lluvia de la madrugada (ubicación aproximada).",
-      "fuente": "El Comercio 25 dic 10:03; El Universo 25 dic 08:31",
-      "fecha": "25 dic, madrugada"
+      "detalle": "Acumulación con la marea alta; Segura EP alerta nuevas acumulaciones esta noche (ubicación aproximada).",
+      "fuente": "ECU 911 Samborondón (El Universo 26 dic 09:54; Ecuador 221 26 dic 11:57)",
+      "fecha": "26 dic, mañana"
+    },
+    {
+      "lat": -2.172,
+      "lon": -79.886,
+      "lugar": "Av. Pedro Menéndez Gilbert",
+      "canton": "Guayaquil",
+      "nivel": "acumulacion",
+      "detalle": "Acumulación con la marea alta (ubicación aproximada).",
+      "fuente": "ECU 911 Samborondón (El Universo 26 dic 09:54; Ecuador 221 26 dic 11:57)",
+      "fecha": "26 dic, mañana"
+    },
+    {
+      "lat": -2.118,
+      "lon": -79.9,
+      "lugar": "Sauces 4",
+      "canton": "Guayaquil",
+      "nivel": "acumulacion",
+      "detalle": "Calles con agua (ubicación aproximada).",
+      "fuente": "ECU 911 Samborondón (El Universo 26 dic 09:54; Ecuador 221 26 dic 11:57)",
+      "fecha": "26 dic, mañana"
+    },
+    {
+      "lat": -2.25,
+      "lon": -79.892,
+      "lugar": "Floresta 2",
+      "canton": "Guayaquil",
+      "nivel": "acumulacion",
+      "detalle": "Calles con agua con la marea alta (ubicación aproximada).",
+      "fuente": "ECU 911 Samborondón (El Universo 26 dic 09:54; Ecuador 221 26 dic 11:57)",
+      "fecha": "26 dic, mañana"
+    },
+    {
+      "lat": -2.215,
+      "lon": -79.915,
+      "lugar": "Cisne 2",
+      "canton": "Guayaquil",
+      "nivel": "acumulacion",
+      "detalle": "Calles anegadas con la marea alta (ubicación aproximada).",
+      "fuente": "ECU 911 Samborondón (El Universo 26 dic 09:54; Ecuador 221 26 dic 11:57)",
+      "fecha": "26 dic, mañana"
+    },
+    {
+      "lat": -2.207,
+      "lon": -79.912,
+      "lugar": "Calle 16 y la N (suroeste)",
+      "canton": "Guayaquil",
+      "nivel": "acumulacion",
+      "detalle": "Calles anegadas con la marea alta (ubicación aproximada).",
+      "fuente": "ECU 911 Samborondón (El Universo 26 dic 09:54; Ecuador 221 26 dic 11:57)",
+      "fecha": "26 dic, mañana"
     },
     {
       "lat": -2.205,
-      "lon": -79.894,
-      "lugar": "Av. Quito y Letamendi",
+      "lon": -79.925,
+      "lugar": "Puente de la G (suroeste)",
       "canton": "Guayaquil",
       "nivel": "acumulacion",
-      "detalle": "Anegación tras la lluvia de la madrugada (ubicación aproximada).",
-      "fuente": "El Comercio 25 dic 10:03; El Universo 25 dic 08:31",
-      "fecha": "25 dic, madrugada"
+      "detalle": "Acumulación de agua con la marea alta (ubicación aproximada).",
+      "fuente": "ECU 911 Samborondón (El Universo 26 dic 09:54; Ecuador 221 26 dic 11:57)",
+      "fecha": "26 dic, mañana"
+    },
+    {
+      "lat": -2.143,
+      "lon": -79.866,
+      "lugar": "Village Plaza, La Puntilla",
+      "canton": "Samborondón",
+      "nivel": "acumulacion",
+      "detalle": "Calles anegadas por la marea alta desde la noche del 25 (ubicación aproximada).",
+      "fuente": "ECU 911 Samborondón (El Universo 26 dic 09:54; Ecuador 221 26 dic 11:57)",
+      "fecha": "26 dic, mañana"
+    },
+    {
+      "lat": -2.1355,
+      "lon": -79.863,
+      "lugar": "Ciudadela Entre Ríos, La Puntilla",
+      "canton": "Samborondón",
+      "nivel": "acumulacion",
+      "detalle": "Calles anegadas por la marea alta; la SNGR reporta el río Daule desbordado en la ciudadela (ubicación aproximada).",
+      "fuente": "ECU 911 Samborondón (El Universo 26 dic 09:54; Ecuador 221 26 dic 11:57); SNGR, corte 26 dic 07:01 (El Universo 26 dic 09:16; Teleamazonas 26 dic 09:48)",
+      "fecha": "26 dic, mañana"
+    },
+    {
+      "lat": -2.172,
+      "lon": -79.832,
+      "lugar": "Eloy Alfaro: calle Suiza y Roberto Gilbert",
+      "canton": "Durán",
+      "nivel": "acumulacion",
+      "detalle": "La SNGR reporta el río Guayas desbordado en varios sectores de Eloy Alfaro; sin reporte de calles cerradas (ubicación aproximada).",
+      "fuente": "SNGR, corte 26 dic 07:01 (El Universo 26 dic 09:16; Teleamazonas 26 dic 09:48)",
+      "fecha": "26 dic, 07:01"
     },
     {
       "lat": -2.188,
@@ -86,7 +166,7 @@
       "lugar": "Tungurahua y Quisquís",
       "canton": "Guayaquil",
       "nivel": "acumulacion",
-      "detalle": "Anegación con la lluvia y la marea alta (ubicación aproximada).",
+      "detalle": "Anegación con la lluvia y la marea alta; sin reporte nuevo el 26 dic (ubicación aproximada).",
       "fuente": "El Comercio 25 dic 10:03; El Universo 25 dic 08:31",
       "fecha": "25 dic, mañana"
     },
@@ -96,19 +176,9 @@
       "lugar": "Tungurahua y Ayacucho",
       "canton": "Guayaquil",
       "nivel": "acumulacion",
-      "detalle": "Acumulación de agua vista en cámaras del ECU 911 (ubicación aproximada).",
+      "detalle": "Acumulación de agua vista en cámaras del ECU 911; sin reporte nuevo el 26 dic (ubicación aproximada).",
       "fuente": "ECU 911 (El Comercio 25 dic 10:03)",
       "fecha": "25 dic, mañana"
-    },
-    {
-      "lat": -2.12,
-      "lon": -79.905,
-      "lugar": "Sauces 6, av. Gabriel Roldós Garcés",
-      "canton": "Guayaquil",
-      "nivel": "acumulacion",
-      "detalle": "Anegación tras la lluvia de la madrugada (ubicación aproximada).",
-      "fuente": "El Comercio 25 dic 10:03; El Universo 25 dic 08:31",
-      "fecha": "25 dic, madrugada"
     },
     {
       "lat": -2.18,
@@ -116,19 +186,9 @@
       "lugar": "Atarazana: Democracia y Sufragio Libre",
       "canton": "Guayaquil",
       "nivel": "acumulacion",
-      "detalle": "Anegación con la lluvia y la marea alta (ubicación aproximada).",
+      "detalle": "Anegación con la lluvia y la marea alta; sin reporte nuevo el 26 dic (ubicación aproximada).",
       "fuente": "El Comercio 25 dic 10:03; El Universo 25 dic 08:31",
       "fecha": "25 dic, mañana"
-    },
-    {
-      "lat": -2.172,
-      "lon": -79.886,
-      "lugar": "Av. Pedro Menéndez Gilbert",
-      "canton": "Guayaquil",
-      "nivel": "acumulacion",
-      "detalle": "Acumulación de agua vista en cámaras del ECU 911 (ubicación aproximada).",
-      "fuente": "ECU 911 (El Comercio 25 dic 10:03; El Universo 25 dic 08:31)",
-      "fecha": "25 dic, madrugada"
     },
     {
       "lat": -2.17,
@@ -136,7 +196,7 @@
       "lugar": "Kennedy Vieja: Francisco Urbina Jado y César Andrade",
       "canton": "Guayaquil",
       "nivel": "acumulacion",
-      "detalle": "Anegación con la lluvia y la marea alta (ubicación aproximada).",
+      "detalle": "Anegación con la lluvia y la marea alta; sin reporte nuevo el 26 dic (ubicación aproximada).",
       "fuente": "El Comercio 25 dic 10:03; El Universo 25 dic 08:31",
       "fecha": "25 dic, mañana"
     },
@@ -146,18 +206,8 @@
       "lugar": "La Floresta: calle 52 y av. 3",
       "canton": "Guayaquil",
       "nivel": "acumulacion",
-      "detalle": "Anegación con la lluvia y la marea alta (ubicación aproximada).",
+      "detalle": "Anegación con la lluvia y la marea alta; sin reporte nuevo el 26 dic (ubicación aproximada).",
       "fuente": "El Comercio 25 dic 10:03; El Universo 25 dic 08:31",
-      "fecha": "25 dic, mañana"
-    },
-    {
-      "lat": -2.25,
-      "lon": -79.892,
-      "lugar": "Av. Roberto Serrano (Floresta 2)",
-      "canton": "Guayaquil",
-      "nivel": "acumulacion",
-      "detalle": "Acumulación de agua vista en cámaras del ECU 911 (ubicación aproximada).",
-      "fuente": "ECU 911 (El Comercio 25 dic 10:03)",
       "fecha": "25 dic, mañana"
     },
     {
@@ -166,7 +216,7 @@
       "lugar": "4 de Noviembre: Carlos Guevara Moreno y calle 15",
       "canton": "Guayaquil",
       "nivel": "acumulacion",
-      "detalle": "Anegación con la lluvia y la marea alta (ubicación aproximada).",
+      "detalle": "Anegación con la lluvia y la marea alta; sin reporte nuevo el 26 dic (ubicación aproximada).",
       "fuente": "El Comercio 25 dic 10:03; El Universo 25 dic 08:31",
       "fecha": "25 dic, mañana"
     },
@@ -176,18 +226,8 @@
       "lugar": "Av. de las Américas",
       "canton": "Guayaquil",
       "nivel": "acumulacion",
-      "detalle": "Anegación con la lluvia y la marea alta (ubicación aproximada).",
+      "detalle": "Anegación con la lluvia y la marea alta; sin reporte nuevo el 26 dic (ubicación aproximada).",
       "fuente": "El Comercio 25 dic 10:03; El Universo 25 dic 08:31",
-      "fecha": "25 dic, mañana"
-    },
-    {
-      "lat": -2.16,
-      "lon": -79.885,
-      "lugar": "Av. Benjamín Rosales",
-      "canton": "Guayaquil",
-      "nivel": "acumulacion",
-      "detalle": "Con la marea alta del aguaje el agua cubrió aceras en algunos tramos (ubicación aproximada).",
-      "fuente": "El Comercio 25 dic 10:03",
       "fecha": "25 dic, mañana"
     },
     {
@@ -196,17 +236,7 @@
       "lugar": "Barrio Garay (suburbio)",
       "canton": "Guayaquil",
       "nivel": "acumulacion",
-      "detalle": "Con la marea alta del aguaje el agua cubrió aceras en algunos tramos (ubicación aproximada).",
-      "fuente": "El Comercio 25 dic 10:03",
-      "fecha": "25 dic, mañana"
-    },
-    {
-      "lat": -2.192,
-      "lon": -79.879,
-      "lugar": "Malecón Simón Bolívar (centro)",
-      "canton": "Guayaquil",
-      "nivel": "acumulacion",
-      "detalle": "Con la marea alta del aguaje el agua cubrió aceras en algunos tramos (ubicación aproximada).",
+      "detalle": "Con la marea alta del aguaje el agua cubrió aceras en algunos tramos; sin reporte nuevo el 26 dic (ubicación aproximada).",
       "fuente": "El Comercio 25 dic 10:03",
       "fecha": "25 dic, mañana"
     },
@@ -216,7 +246,7 @@
       "lugar": "Capitán Nájera y Babahoyo",
       "canton": "Guayaquil",
       "nivel": "acumulacion",
-      "detalle": "Acumulación de agua vista en cámaras del ECU 911 (ubicación aproximada).",
+      "detalle": "Acumulación de agua vista en cámaras del ECU 911; sin reporte nuevo el 26 dic (ubicación aproximada).",
       "fuente": "ECU 911 (El Comercio 25 dic 10:03)",
       "fecha": "25 dic, mañana"
     }
@@ -235,8 +265,8 @@
       "lon": -79.863,
       "lugar": "Entre Ríos (La Puntilla)",
       "canton": "Samborondón",
-      "detalle": "Punto crítico de inundación identificado por el Municipio (COE cantonal: emergencia por lluvias por 90 días y control reforzado en marea alta). 24 dic, mañana: La Puntilla amaneció con acumulación de agua en varios sectores, entre ellos Entre Ríos; plazas comerciales pusieron pasarelas. 23 dic, noche: tramos anegados en La Puntilla y la av. Samborondón. Antes, la SNGR ubicó el desborde del río Daule en la ciudadela (corte 30 nov) y hubo anegaciones con la pleamar de 4,42 m (24 nov).",
-      "fuente": "NewsAgent Data 24 dic 16:01; Teleamazonas 23 dic 19:23; COE de Samborondón (Extra, 18 dic 16:25); SNGR (Teleamazonas, 1 dic); El Comercio, 24 nov"
+      "detalle": "Punto crítico de inundación identificado por el Municipio (COE cantonal: emergencia por lluvias por 90 días y control reforzado en marea alta). 26 dic, mañana: calles anegadas por la marea alta (ECU 911) y río Daule desbordado en la ciudadela (SNGR, 07:01). 24 dic: acumulación en varios sectores de La Puntilla. Antes, desborde del río Daule (corte 30 nov) y anegaciones con la pleamar de 4,42 m (24 nov).",
+      "fuente": "El Universo 26 dic 09:54; SNGR 26 dic 07:01 (El Universo 26 dic 09:16); NewsAgent Data 24 dic; COE de Samborondón (Extra, 18 dic); El Comercio, 24 nov"
     },
     {
       "lat": -2.129,
@@ -343,5 +373,5 @@
       "fuente": "El Universo, 9 nov"
     }
   ],
-  "fuentes": "El Comercio 25 dic 10:03 (lluvia y marea alta en Guayaquil, cámaras ECU 911), El Universo 25 dic 08:31, INOCAR (Extra 25 dic 10:28), INAMHI pronóstico 26 dic 07:00–19:00 (El Universo 25 dic 21:00), NewsAgent Data 24 dic 16:01 (La Puntilla), ECU 911 (El Universo 22 dic 21:06, Durán), COE de Samborondón (Extra 18 dic)"
+  "fuentes": "ECU 911 Samborondón (El Universo 26 dic 09:54; Ecuador 221 26 dic 11:57), Segura EP (El Universo 26 dic 17:43), SNGR corte 26 dic 07:01 (El Universo 26 dic 09:16), INOCAR (Extra 25 dic 10:28; Mediato, calendario de aguajes), INAMHI noche 26–27 dic (El Universo 26 dic 16:00), El Comercio y El Universo 25 dic (lluvia y marea alta en Guayaquil), COE de Samborondón (Extra 18 dic)"
 }
